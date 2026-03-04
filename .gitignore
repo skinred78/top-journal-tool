@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# Editor
+.vscode/
+.idea/
+
+# Raw source data (large binary files — track separately if needed)
+BMJ data/
+ESR Data/
+Source Data/

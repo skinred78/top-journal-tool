@@ -1,0 +1,2626 @@
+[
+  {
+    "comment_text": "Please rephrase your statement on the effect of the WHO SSC on surgical safety.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c001",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please modify your claim that the WHO SSC is only a checklist to confirm the presence of necessary items for the purpose of surgical safety.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c002",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider deleting your statement questioning how or why WHO SSC improves patient outcomes.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c003",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please confirm the intended meaning and rewrite the last sentence of the sixth paragraph of your Introduction.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c004",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please do not describe your scale as a Likert scale.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c005",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please describe how the WHO SSC was introduced at each hospital.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c006",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please describe how the WHO SSC was received and/or accepted by OR staff at each hospital.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c007",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please replace ‘evaluator’ with ‘subject’ or ‘person evaluated’ in your description of the primary surgeon.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c008",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please explain the disparity in the numbers under each item of your checklist.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c009",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please cite a study that reports that the introduction of the WHO SSC has improved communication within the OR team.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c010",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please explain briefly about the level of adoption and surgeons’ attitudes towards the WHO SSC checklist.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c011",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please discuss the effect of adoption or disregard of the checklist on your results.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c012",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please discuss any perceived reasons for the low involvement of surgeons in pre-closure gauze and instrument count.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c013",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please cite a relevant study for the culturally inappropriate use of first names after introduction of the WHO SSC.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c014",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please acknowledge the age of your data as a study limitation.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c015",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please delete reference No. 16 and reassign all citation numbers as required.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c016",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please clarify that NOTSS was purpose -built for surgeons but NOTECHS has been adapted from the aviation industry.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c017",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider using the term ‘peri-operatively’ in your description of the scope of NOTSS and NOTECHS.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c018",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider replacing the term ‘greeting’ (at the end of the procedure) with a clearer term.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c019",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider giving your scale a formal descriptive name.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c020",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please correct your statement on time of data entry.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c021",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please ensure that item options in your scale are clear and unambiguous.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c022",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider stating percentage values in Table 3 rounded off to one decimal place at least, to match your text.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c023",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider including a comparative count of never events and near-misses across all hospitals before and after introducing the WHO SSC to show its benefit.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c024",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "In the footnotes to Table 3, please mention that the values entered are in ‘number (percentage)’ format.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c025",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "In Table 3, please add a ‘less than’ sign before the p-value of item 8.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c026",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider grouping the terms ‘destructive behavior’, ‘disruptive behavior’ and ‘vandalism’ under the single term ‘disruptive behavior’.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c027",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please correct ‘greeting patients’ to ‘thanking team-members’ in the fourteenth paragraph of your Discussion.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c028",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please use the term ‘surgeon’ consistently throughout your text.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c029",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please add the phrase ‘to our knowledge’ to your claim about your study being the first of its kind.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-188806-Etoh-FS-RF-c030",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please revise the title by replacing the phrase “oral changes” with more specific description of what was examined in this study.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c001",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  revise  the  abstract  to  mention  sex  of  the  included  subjects,  specify  which  gel moisturizer was used, clarify the study design (a pre-post comparison study [one group, which serves as its own control as the data before and after intervention are compared]), and clarify the time points of evaluations.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c002",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please revise the abstract to clarify whether improvements were significant between baseline and any of the remaining time points, or there were additional improvements at each time point relative to the previous time point; state that oral moisture level increased starting at 4 weeks after  intervention;  provide  information  on  “oral  bacterial  count,”  and  revise  the  conclusion  to better respond to the aim of the study.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c003",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please revise Introduction to better highlight the current status in the field and identify gaps in the  literature  more  clearly.  For  example,  specify  whether  there  is  any  discussion  and  lack  of consensus on the effective methods, and list potential methods.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c004",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please clarify whether nurses performed oral care for the patients, or the patients did it alone.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c005",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  specify  how  you  verified  the  presence  of  normal  distribution  and  specify  whether  p values were two-tailed.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c006",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  specify  whether  you  conducted  post  hoc  multiple  comparisons  to  make  individual comparisons  between  each  two  time  points.  Please  also  explain  how  you  controlled  the likelihood of Type I error.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c007",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please support the statements with citations where suggested.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c008",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please reorganize the first paragraph of Introduction as suggested for better flow of the text.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c009",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please specify whether diabetes was an exclusion criterion.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c010",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please specify that hygrometer was used to assess the conditions of indoor environment.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c011",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please specify when oral care was performed (which three times a day).",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c012",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please specify the causes of dysphagia.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c013",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  consider  removing  Table  1  to  avoid  duplication  of  the  content  between  the  text  and tables.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c014",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  consider  checking  whether  bedside  temperature  and  humidity  varied  significantly between the evaluation time points.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c015",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please add the units for BMI to Table 1.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c016",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  specify  that  in  Table  3  the  p  values  refer  to  the  comparisons  of  pre-intervention  to various post-intervention time points.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c017",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "If available, please provide data on aspiration pneumonia in these patients.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c018",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please give support for your claim that “continued oral care may lead to a decrease in tongue coating if saliva secretion is further increased.”",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2401-189014-Sakai-FS-c019",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider rephrasing the title of your study to make it clearer to a wider section of readers.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c001",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "In order to express your study theme more clearly, please consider rephrasing the study aim expressed in the Background section of your Summary.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c002",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider replacing reference no. 1 as it has no relevance to the information cited.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c003",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please define complicated FRNS and SDNS clearly for the benefit of general readers.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c004",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please include some background information about rituximab.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c005",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider using person-first language to refer to your patients.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c006",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider mentioning the information on disadvantages of first-line immunosuppressive treatments for FRNS/SDNS in the introduction instead of the second last paragraph of your main text .",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c007",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please clarify your statement on off-label use of rituximab.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c008",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please explain clearly your statement describing limited trials of rituximab for uncomplicated FRNS/SDNS in children.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c009",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please provide references that represent these limited trials.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c010",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please mention the age range and gender distribution of your patients.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c011",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider replacing the word ‘occurrence’ with ‘incidence’ in the second sentence of your Introduction.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c012",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please clarify whether your patient cohort included adolescents/young adults.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c013",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please include a brief explanation of Kikuchi-Fujimoto disease.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c014",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please elaborate the problems with use of levamisole.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c015",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please expand ‘CTCAE’ to ‘Common Terminology Criteria for Adverse Events’.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c016",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider specifying the ethnicity of your study subjects.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c017",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please correct the spellings of ‘relapse’ (Table 3), ‘infusion’ (Table 7) and ‘Regression’ (Table 9).",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c018",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please note that Nil Ratan Sircar (not Circar) Medical College and Hospital is better known and expressed as NRS Medical College and Hospital, Kolkata.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c019",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please correct the spelling of ‘steroid’ in reference No.7.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c020",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please correct the spelling of the RITURNS study which has been wrongly auto-corrected to RETURNS.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c021",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please note that to name a study in your text, the correct format is ‘the Author (year) study’ [e.g. ‘the Ravani (2015) study’ not ‘the Ravani 2015’].",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189253-Iijima-FS-RF-c022",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Prepare an Abstract of not more than 350 words with the following separate sections: Background, Case presentation, and Conclusions; and provide three to ten keywords representing the main content of the article.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189274-Tatsuki_Rev_a1-FS-CS-c001",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Revise Introduction as follows: Briefly specify why minimally invasive cardiac surgery for repairing mitral regurgitation is challenging, and clarify how your approach tackles the challenge; provide the information as to whether previous studies performed robotically assisted mitral valve repair, whether any of them used robotic-assisted approach combined with the butterfly technique, and whether any of them focused specifically on patients with a narrow chest.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189274-Tatsuki_Rev_a1-FS-CS-c002",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Consider better placing your work in the context of available literature and further emphasize how it contributes to the available literature in the field.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189274-Tatsuki_Rev_a1-FS-CS-c003",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Consider adding information on the patient’s medical and family history.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189274-Tatsuki_Rev_a1-FS-CS-c004",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please be more specific about the place of insertion of the atrial retractor.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189274-Tatsuki_Rev_a1-FS-CS-c005",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please specify the timing of postoperative TEE in the text and ensure that correct and consistent information is presented in both the text and the legend of Video 3.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189274-Tatsuki_Rev_a1-FS-CS-c006",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Consider expanding on the decision-making in such cases to provide a better summary and orientation to the readers.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189274-Tatsuki_Rev_a1-FS-CS-c007",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Consider consulting some of the suggested related papers and integrating some of them into your discussion section to further emphasize the novel aspects of your paper. : Case Report",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189274-Tatsuki_Rev_a1-FS-CS-c008",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Consider mentioning the limitations of the paper.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189274-Tatsuki_Rev_a1-FS-CS-c009",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please add a sentence to the abstract that describes the rationale for focusing on people with hypertension.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c001",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please add the eligibility criteria to the methods section of the abstract.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c002",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please strengthen the argument that there is a relationship between sleep and hypertension, including the direction of the relationship or if there is a cyclical relationship.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c003",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please describe why the length of the intervention varied from one to three days.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c004",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please verify that gymnastics (line 103) is more appropriate than aerobics, calisthenics, or any other type of exercise.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c005",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please define the SF-36 (Short Form Health Survey) abbreviation on line 111.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c006",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please state if use of hypertensive medication was assessed by self-report or medical record review.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c007",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider conducting a repeated measures analysis for the subset of participants who have values on multiple days. If this is not possible, please describe this as a limitation of the study.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c008",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please add footnotes to Table 2 and the figures, which state what tests of significance were conducted to obtain the p-values.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c009",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please test whether the continuous variables were normally distributed. If a continuous variable was not normally distributed, consider conducting a Kruskal Wallis test instead of an analysis of variance (ANOVA).",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c010",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please clarify if participants continued to bathe in hot springs between the intervention and the two follow-up visits.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c011",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please state that the lack of a control group is a limitation of the study.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c012",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Shorten the manuscript to meet the criteria for a brief report in the International Journal of Behavioral Medicine or submit the manuscript to another journal.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c013",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider changing the title.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c014",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please add a reference for the SF-36 (lines 111-112).",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c015",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please add a rationale for focusing on the elderly and people with hypertension.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c016",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please limit the conclusions of your study to people with hypertension, with the exception of suggestions for future research.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2402-189896-YAMASAKI-FS-c017",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider expanding SWI to ‘susceptibility-weighted imaging’ in your title.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c001",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider including the term ‘magnetic resonance imaging’ (or MRI) in your title for the benefit of general readers.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c002",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider clarifying that the sepsis referred to in the title is extracerebral.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c003",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please mention that sepsis is the result of a dysregulated host response to infection in your introductory definition.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c004",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please mention that sepsis associated encephalopathy (SAE) is characterized by the absence of clinical or laboratory evidence of direct brain infection or other types of encephalopathy.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c005",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider including a brief introductory description of susceptibility-weighted imaging.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c006",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "In your study aim, please mention that your study was conducted in patients with extracranial sepsis.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c007",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please explain why the patients with sepsis included in your study underwent brain MRI.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c008",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please list all the parameters on which the SOFA score is based as readers may not know or may need to be reminded of the details.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c009",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please include mean arterial pressure/use of vasopressors in your data as it is essential to calculate the SOFA score.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c010",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please explain the implications of 10 MSLSI as an inclusion criterion rather than a ‘diagnosis’.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c011",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please explain whether the MSLSI count was based on previous research and include a citation if available.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c012",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please explain the logic behind scoring separately for each location and tallying the score rather than tallying all MSLSI individually.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c013",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please provide a reference for this scoring system, if available.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c014",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please use ‘Glasgow Coma Scale’ when referring to the scoring tool and ‘Glasgow Coma Score’ when referring to an individual patient’s scored value.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c015",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please correct all instances of MSLSL and MSLS to MSLSI throughout your manuscript.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c016",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "In Table 1, please include ‘use of vasopressors’ (even if nil) as this is integral to the SOFA score.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c017",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "In Table 1, please replace the variable ‘BP’ with ‘MAP’ (expanded to Mean Arterial Pressure in the footnotes).",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c018",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please withdraw or moderate any claims that MSLSI causes consciousness disorder in your discussion and also in your Conclusion.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c019",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please explain the study limitations regarding case selection and the scoring system in your methodology section.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c020",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please rewrite your conclusion to align with your study design and findings.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c021",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please delete mention of the 3T MRI scanners as they were not part of your study.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c022",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please capitalize ‘Fit’ in the proprietary name of the MRI scanner.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c023",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please expand ‘GRE’ to ‘gradient recalled echo’ on first mention.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c024",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please capitalize the expansion of GCS – ‘Glasgow Coma Scale’ – as it is a proper noun.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c025",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider re-formatting Figure 1 (case selection flowchart) for increased clarity.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c026",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please note that FIO2 is expanded as fraction of inspired oxygen.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2404-191192-Koike-CTM-FS-c027",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  revise  the  abstract  as  follows:  specify  that  the  study  was  a  retrospective  cohort  study; specify  the  patients’  age  and  sex;  specify  whether  these  were  consecutive  patients  and  whether they  were  treated  in  a  single  center;  specify  that  you  assessed  the  correlations  of  patient satisfaction  and  postoperative  scores;  provide  quantitative  data  to  show  the  strength  and significance of correlations.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c001",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please add citations to Introduction to support the claims made.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c002",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  explain  the  basis  for  hypothesizing  that  “the  JOABPEQ  and  other  existing  scoring  systems may not adequately address the primary goal of surgery: patient satisfaction.”",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c003",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  specify  whether  there  were  any  studies  on  that  topic  in  the  past,  in  Japan  and  abroad,  and describe gaps in the literature to help readers appreciate how novel your work is.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c004",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "If available, please provide some data on patient satisfaction after LSS surgery from the literature, or if unavailable, highlight the lack of such data.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c005",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "In  the  methods,  please  specify  the  patients’  age  and  sex  and  whether  these  were  consecutive patients.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c006",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please specify whether there were any exclusion criteria related to other, systemic diseases of the patients.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c007",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  consider  giving  more  information  on  “significant  scoliosis,  or  other  confounding  spinal conditions” as exclusion criteria.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c008",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  consider  describing  the  domains  of  JOABPEQ  in  the  methods.  Consider  specifying  in  the methods  section  for  each  of  the  scoring  systems  whether  higher  values  indicate  better  or  worse condition.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c009",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please describe patient satisfaction survey in more detail. Consider moving the current  description with  reference  to  Table  1,  which  is  located  after  the  statistics  section,  and  place  it  before  the statistics section. Specify the numerical values of the survey and how they were interpreted.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c010",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider specifying in the methods section for each of the scoring systems whether higher values indicate better or worse condition.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c011",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please specify whether and how you tested for data normality.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c012",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  specify  whether  paired-sample  t  test  was  used  for  comparisons  of  preoperative  and postoperative scores.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c013",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Specify whether P values were two-tailed.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c014",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please add citations to support all claims made in Discussion.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c015",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please specify the kind of utility when stating “Recently, the patient-centered JOABPEQ has shown utility,”.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c016",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please clarify the intention of the statement, \"Although scoring systems are not inherently superior or inferior, patient satisfaction assessment is often insufficient, suggesting the utility of separately implementing satisfaction measures,\".",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c017",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please revise the abstract to clearly relate the term “existing lumbar spine scoring systems” to the assessments mentioned in the abstract, and revise the aim of the study to reflect that you included patients who underwent surgery for lumbar spinal stenosis specifically.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c018",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  consider  testing  whether  there  are  any  correlations  between  preoperative  scores  and postoperative patient satisfaction.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c019",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider providing citations to the scoring systems mentioned.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c020",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  ensure  that  “Correlation  Between  Various  Scores  at  One  Year  Post-Surgery  and Recommendation Levels” is made clear already in the methods (statistics) section.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c021",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider moving data from Table 6 to text and deleting the table.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c022",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please avoid duplication of content between the text and Table 2.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c023",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please  consider  adding  P  values  to  the  text  where  suggested.  Consider  adding  a  column  with  P values to Table 3.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c024",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider expanding Table 5.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c025",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider adding P values to support your statements (at least write P > 0.05).",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c026",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please specify in the methods section the patient satisfaction questionnaire independently following lumbar degenerative disease surgery.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2405-192080-IZUMI-FS-RF-c027",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Provide a statement of why such a review is needed.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192237-Matsumoto-RF-FS-c001",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Add more discussion (and literature if available) of how AI has been used to understand semantic networks and how it can contribute to our knowledge of schizophrenia.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192237-Matsumoto-RF-FS-c002",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Add a discussion on future directions and/or ongoing work.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192237-Matsumoto-RF-FS-c003",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Provide examples of the use of the modeling approach in therapeutics/diagnostics. : Review Article",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2405-192237-Matsumoto-RF-FS-c004",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Define abbreviations in the abstract.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2405-192237-Matsumoto-RF-FS-c005",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Clarify how exactly AI was used in the fMRI study.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2405-192237-Matsumoto-RF-FS-c006",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Consider providing a figure of the difference between controls and patients in terms of the network aberrations and how it is related to the “loosening of association” in schizophrenia.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2405-192237-Matsumoto-RF-FS-c007",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please revise your title to mention that the study is a retrospective cohort study, for example: o  “Initial prognosis in type A aortic dissection suggesting a correlation between pulmonary artery adventitial hematoma and early death: a retrospective cohort study”",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2406-192283-Koike-FS-CTM-c001",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider providing a clear explanation of why this additional manuscript is necessary (what specific knowledge gap does this address or what was missing from the first paper that is being provided in this paper?).",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2406-192283-Koike-FS-CTM-c002",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider providing “specific objectives” at the end of the introduction, which might include comparison of “death within first week” and “surviving beyond first week” groups on the following characteristics: o  Presence or absence of PAAH o If PAAH present, presence of Stages 1, 2, and 3 PAAH o  Presence or absence of pericardial hemorrhage, mediastinal hemorrhage, hemothorax, renal ischemia, limb ischemia, intestinal ischemia, brain ischemia, and myocardial ischemia o  Patient characteristics (age, sex, medical history including hypertension, diabetes, renal failure, smoking, anticoagulation therapy)",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2406-192283-Koike-FS-CTM-c003",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider emphasizing what has been added to this secondary analysis in this manuscript, which shares much data with reference 13, or highlight how this analysis differs from that in reference 13.",
+    "source_section": "major",
+    "severity": "major",
+    "category": null,
+    "comment_id": "esr-J2406-192283-Koike-FS-CTM-c004",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider defining at first mention in the introduction “type A” aortic dissection (involving the ascending aorta) versus “type B” (involving the descending aorta). Please consider defining other terminology, depending on the journal you ultimately choose for submission.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2406-192283-Koike-FS-CTM-c005",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "In the figure captions for Figures 2, 3, and 4, there is the possibility of confusion for the general reader about which areas are “higher attenuation area than that of blood” and which areas are the “contrast enhancement” areas. Please consider some additional text in the captions to assist in understanding the figures correctly.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2406-192283-Koike-FS-CTM-c006",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider adding some text that addresses the handling of missing data in the statistical methods section.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2406-192283-Koike-FS-CTM-c007",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider adding a reference to the recent publication of the Lv L et al. article to make your manuscript timelier, add interest to the general discussion and further distinguish this manuscript from your previous publication.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2406-192283-Koike-FS-CTM-c008",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "Please consider emphasizing any aspects of your findings or analytic approach that differentiate your manuscript from previously publications and that can represent a conceptual advance, whether in interpreting the imaging or performing the statistics.",
+    "source_section": "minor",
+    "severity": "minor",
+    "category": null,
+    "comment_id": "esr-J2406-192283-Koike-FS-CTM-c009",
+    "source_type": "esr"
+  },
+  {
+    "comment_text": "First, please revise your paper to respond to all of the comments by the reviewers. Their \nreports are available at the end of this letter. \n\nPlease also respond to these additional comments by the committee:",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c001",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Reviewers raised a couple of important points that should be carefully addressed, for \nexample, a) more information on blinding success evaluation; b) clarity on how centre effects \nare controlled; c) greater detail on dropouts and adherence (poor adherence was defined as \ndosage less than 85% or duration less than 6 weeks, but how exactly this was captured \nusing the \"online tool\"?); d) median and range of supplementation weeks; e) detail of what is \nadjusted for in the analyses (not noted anywhere, even in SAP) and why they should be \nadjusted for (the unadjusted values are so close, even identical, to the adjusted ones, which \nis expected given the randomisation, but then why the adjustment was done?); f) the reason \nwhy 29% approached declined the invitation (is it surprising given the simple and low risk \nintervention?)and whether this biases those included, and g) Supp Tables 3 and 4 should \npresent risk ratios with CIs, rather than p-values only.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c002",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Two reviewers are (probably unnecessarily) concerned about the effect of the higher \nplacebo live birth rate on the study power. Our stats editor is less worried but it’s good to see \nhow the authors might respond. Rather, it's more of a concern that the much higher live birth \nrate in the control group can be a signal that the sample is less representative of the target \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n\fpopulation, which limits the clinical applicability of the findings. It would be helpful to know \nhow the authors think of this.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c003",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Missing outcome data for continuous outcomes was not to be imputed (by SAP). Why \nnot? Which analyses does this impact?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c004",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Reference 20 does not seem appropriate for the fractional polynomial interaction \napproach.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c005",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Table 1 – missing data for last two variables – how many missing within each group?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c006",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "For continuous outcomes, the differences in mean (or median) should be presented with \nconfidence intervals. For example, serum 25-OHD levels. (This includes completing the gaps \nin the tables as well as where cited in the text.)",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c007",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The bars in figure 2 are not described.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c008",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Differences in adverse events (Table S6) should be presented with confidence intervals. \nThis should include those with zero events and summaries for all SAE combined and other \nevents combined.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c009",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The interaction analysis (figure S1) requires more information. What FP models were \ntested for baseline 25-OHD levels and what else was adjusted for in these models? Was the \nlinear trend the best fitting model amongst all those tested, but not significantly better than \nconstant? The interval in the figure needs labelling (prediction or confidence interval for the \nfitted trend?)",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c010",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Table S7: What data was missing that excluded patients from the complete case \nanalysis?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c011",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "A plot of serum 25-OHD levels at triggering against time to triggering (supplementation \nweeks) could be informative, similarly with a plot of values at pregnancy test day in the two \ngroups.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c012",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Another primary outcome, i.e. clinical pregnancy rate, was registered but was reported \nas one of the secondary outcomes. Could the authors clarify this?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c013",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "11 randomised patients were excluded from ITT analysis, which typically should have \nincluded all randomized participants. Could this be clarified?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c014",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "It would be helpful to discuss how definitive these results are, given the live birth rate in \nthe placebo arm was higher than expected.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c015",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "When discussing the power calculation the authors say \"The live birth rate of women \nwith PCOS after the first ET per started cycle was estimated to be 38% at the Women’s \nHospital of Zhejiang University\" – Could this be discussed further as to whether this estimate \nwas similar at other participating sites (especially as the authors had to expand the number \nof sites after the pandemic) and whether any aspects of management and IVF protocol \nchanged since that estimate was done? Currently in the discussion the authors briefly allude \nto a changing profile of patient presenting for IVF during the pandemic. what does this \nmean? How meaningful is this in terms of interpreting the results.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c016",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "With regards to the biologic rationale, the authors say Vitamin D influences metabolic \nfactors that may be awry with PCOS and supplementation may therefore help during IVF. \nBut if that's the case why stop supplementing at trigger day - wouldn't it be helpful to \ncontinue beyond ovulation during conception and pregnancy?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c017",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Please ensure to adhere to our new mandatory data sharing policy for trial data, as \ncommunicated previously by the handling editor. Moredetail could be found here: \nhttps://www.bmj.com/about-bmj/resources-authors/article-types/data-sharing",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c018",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "This is a double-blind placebo-controlled randomized controlled study studying the effects of Vitamin D supplementation in patients with PCOS undergoing IVF and fresh transfer. Women with PCOS were randomized into two groups - both of which were found to have low vitamin D. vitamin D supplementation was started prior to IVF and vitamin D was found to be higher in the group who received supplementation. However, this did not result in improved live birth rates. Recommended edits Page 9: Abstract Objective: Vitamin D supplementation improves live birth rate for women with polycystic ovarian syndrome undergoing IVF with fresh transfer. Participates: 876 women undergoing IVF with fresh transfer Main outcome measure: Report Secondary outcomes; do not state \"safety\" outcomes as that is normal medical terminology Conclusion: remove \"schedule for IVF\" as the treatment has already been introduced Page 11: Introduction PCOS is characterized by at least 2 of the 3: androgen excess, oligo-ovulation or anovulation and/or the presence of polycystic appearing ovaries. Line 144: Women with PCOS undergoing in vitro fertilization have a higher risk of ...\" - this is a controversial statement and not consistently found in IVF studies. I recommend rephrasing this 147: Please name the adverse perinatal outcomes that are higher in women with PCOS 149: Vitamin D deficiency is not thought of as a significant concern; please rephase. Line 162: please edit: It is unknown what metabolic and reproductive outcomes are influenced by vitamin D let alone if the impact would be greater for women with PCOS. Methods: Please include that this trial included women undergoing fresh transfer. Page 14 Line 213: please define the size of a mature follicle (assuming 18 mm or greater). Outcomes page 15 Line 220: Edit natural pregnancies to - pregnancies conceived without fertility treatment and can remove \"if they led to live births.\" Line 222: Unsure what \"pregnancy test day means\" Name all secondary outcomes: singleton and twins pregnancies, biochemical, clinical pregnancy, ongoing pregnancy, and live birth rate. Need to decline biochemical, CPR, ongoing, and live birth rate. Page 18 Line 280: instead of using the word 'balanced' change to \"were similar\" Discussion Line 328: Edit. Vitamin D supplementation did not improve live birth rates in women with PCOS undergoing IVF and fresh embryo transfer or in subsequent frozen embryo transfers despite a significant increase in serum 25-OHD levels.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c019",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "A weakness in the study is that patients were not on a standard protocol. It is know that a GnRH agonist protocol exclusively uses a hCG trigger which is associated with a higher live",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c020",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "birth after fresh transfer versus a lupron trigger which is used in the majority of antagonist cycles. Luteal support was likely different in regards to the trigger used and potentially between fertility centers. 363: Edit: The finding that live birth rates did not improve after vitamin d supplementation may be due to several factors. 376: I don't understand this question: \"What explains the discordance between metabolic benefits of vitamin D and its lack of reproductive efficacy?\" 385: Edit closing statement: In conclusion, ... this does not translate to higher live birth rates in women with PCOS undergoing IVF with fresh transfer or subsequent frozen embryo transfers\"",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c021",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Additional Questions: <strong><em>The BMJ</em> uses compulsory open peer review. Your name and institution will be included with your comments when they are sent to the authors. If the manuscript is accepted, your review, name and institution will be published alongside the article.</strong>",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c022",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "If this manuscript is rejected from <em>The BMJ</em>, it may be",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj1-c023",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Thank you for the opportunity to review this piece of work- and a few comments to hopefully help",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj10-c001",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Would the authors consider - or feel its within scope to speculate whether the existing pay scale \n(Agenda For Change Band 7) can be justified within the parameters of jobs which have evidence of being \nsafe",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj10-c002",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Would the authors consider referencing the scope done by RCP regards General Medicine- and suggest \nwhether that is an appropriate example of scope work that can be done safely based on evidence seen \nso far \n\nAdditional Questions: \n<strong><em>The BMJ</em> uses compulsory open peer review. Your name and institution will be \nincluded with your comments when they are sent to the authors. If the manuscript is accepted, your \nreview, name and institution will be published alongside the article.</strong> \n\nIf this manuscript is rejected from <em>The BMJ</em>, it may be",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj10-c003",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Peer Review of BMJ Manuscript ID BMJ-2025-08571 “Rapid review of the impact of physician associates \nin advanced healthcare systems \n\nI am a Stanford-trained, generalist PA. I practiced family medicine for 25 years in under-resourced areas \nof California, working collegially alongside physicians, residents and interns, nurses, medical assistants, \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\fand nurse practitioners. I have been on admissions committees for PA training programs, and taught a \nwide variety of subjects. In the early 2000s, I worked on early PA-analog prototypes (University of \nPortsmouth, Kingston Hospital in 2002-3), and later with masters’ programmes (at the University of \nWorcester and the Royal College of Physicians Ireland). I have a masters’ degree in law and am a \ndistinguished fellow of the American Academy of PAs. \n\nTragic, high-profile errors, and the lack of proper supervision and oversight, are very concerning, and I \nam fully supportive of evaluation of the PA role in UK healthcare. The status quo is not an option. Robust \nevidence of the benefits and utility of this expansion of the healthcare workforce must be urgently \nsought if the position is to continue. Rigorous evaluation with the participation of all stakeholders is \nneeded, along with clear public information on PA education and training, and the extent of supervisory \nduties from collaborating doctors. \n\nPAs have asked for this , and welcome the latest involvement by the GMC. \n\nI appreciate the rapid review by Cooper et al of the impact of physician associates in advanced \nhealthcare systems, along with Greenhalgh and McKee’s rapid systematic review, published in the BMJ \non 7th March 2025.   \n\nGeneral Comments on the Rapid Review \n\nThis review is important, and valid concerns are raised. The persisting problem of PA oversight and \nsupervision needs urgent attention. As long as current concerns remain unresolved, patients, healthcare \nteams, and practicing and student PAs are in uncomfortable and dangerous limbo. \n\nIt would be useful to clarify why the six broad areas of concern were not addressed during the planning \nphase for the introduction of the PA role into UK healthcare delivery. Despite the different system in the \nUS, there is a vast amount of experience and expertise available from the many years that PAs have \nbeen successfully employed there. \n\nMany of the research studies cited in this review have sparse, outdated data, and are from the US. The \nfew UK studies were almost all performed in the heady early days of PAs’ introduction to the UK \nhealthcare system, and are therefore unfortunately less useful now. Given the dynamic environment of \nmodern healthcare delivery, condensing or eliminating less relevant data, or using it sparingly, would \nenhance clarity and focus. \n\nThe tone occasionally leans towards bias. Frequently, positive assessments are immediately countered \nby negative qualification (‘but’, ‘however’, etc). A more measured approach, and avoidance of \ninflammatory terms such as “doctor substitutes”, would enhance credibility. \n\nThere are several comments about how PAs working in under-resourced areas raises concerns about \nequity. Equitable distribution of the workforce is a structural problem. The care delivered by a PA is the \nsame quality whether it delivered in the leafy suburbs or gritty inner city. Just as it is when provided by \ndoctors. \n\nReview Title and Scope \nAt least 16 countries now work with physician assistants/associates. “Advanced healthcare systems” \nneeds more definition. Is the review only looking at evidence from the UK, the US, and the Netherlands? \nWhat about Canada, Germany, Australia? \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\fThe review search addressed the quality of care provided by PAs “compared with physicians”. Perhaps \nthis comparison exercise should be clearer in the review title. \nComparing PAs and other medical practitioners, such as FY1/2s, residents, and doctors, needs to be \nmore contextually nuanced. \n\nBy the time this review is published, the abolition of NHS England and dissolution of the RCP Faculty of \nPhysician Assistants will probably be well under way. Will this have an impact on the discussion? \n\nSummary Boxes",
+    "source_section": "reviewer_2",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj10-c004",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "What is already known on this topic \nDiscussing the introduction of PAs as a response to the challenges of medical workforce shortages is \nimportant and welcome. It might be helpful to add that it was hoped that the value that PAs bring to the \nUS healthcare system could be replicated in the UK. Using the term ‘doctor substitutes’ at this point sets \nan inflammatory tone that should be avoided.",
+    "source_section": "reviewer_2",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj10-c005",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "What this study adds \nDelete “compared with physician care”. \nDelete “better trained”. PA training is different – not better or worse. \n\nAbstract \nPage 3 \nIntroduction \nLine 14: ‘concerns raised’ – needs citation. \n\nMethods \nThe IOM’s quality definitions should align more closely with the concerns mentioned in the introduction. \n\nResults \nLine 36: Make clear that the limited information about safety and effectiveness relates to the UK PA \nworkforce. There is plenty of evidence from the US. \nLines 37-39: Does the evidence supporting PAs safe and effective practice only when under direct \nsupervision etc come from studies in the UK? It is not always the case in the US. Needs citation. \nLine 41: delete “but … quality” \nLine 41/42: delete “because  … patients” \nLine 44: “necessarily” is vague. \nLine 45: Equitable distribution of the workforce is a structural problem. \n\nDiscussion \nThe first and last sentences of this discussion are a useful summary of needs. However, introduction of \nthe idea that PAs want to act as senior decision-makers or supervisors of residents undermines their \ngoal of team collaboration and collegiality. Is there evidence of this desire? \n\nRapid Review Body \nIntroduction \nPage 5 \nLine 16: “overcrowding” – clarify. In emergency departments \nLine 22: This is confusing – is the context lack of medical staff in the workforce or PAs competing for \nlimited (training) posts? \nLine 32: It might have been the case when PAs were first introduced into the US that they were more \nlikely to work in under-resourced areas, but as Ref 13 reports the number now is 23%. The point of this \nobservation is unclear. \nLine 47: Again, the point of highlighting the fact that PAs work in under-resourced areas unclear. \nLine 48: PAs are not able to “legally” prescribe …? Suggest delete “legally”. \n\nPage 6 \n\n \n \n \n \n \n \n \n \n \n \n\fBox: Useful. (Maybe add IOM reference to the title) \nLine 56: Did the quantitative comparison exclude quality metrics such as patient satisfaction? \n\nPage 7 \nLine 10: Why were studies of PAs being added to teams excluded? \n\nPage 9 \nPrimary Care \nLine 24: Earlier statement indicated that studies where PAs and NPs could not be differentiated were \nexcluded, yet this study (ref 31) and others (necessarily?) includes both groups. The reasons for earlier \nadoption of new drugs by physicians (as opposed to other prescribers) are multifaceted – complexity of \npatients, marketing, formulary – so the utility of this study to the review is unclear. \nLines 33-34: “…analysis required strong assumptions which may not have been met.” What does this \nmean? And why? \nLine 36: Would it be worth mentioning that the cited study is 10 years old. \n\nPage 10 \nSecondary Care \nLine 12: This study is over 20 years old. \nLine 23: Is there a significance to the fact many of this cohort were Medicare beneficiaries? It’s already \nbeen stated that the patients were older. \nLines 26-30: It seems that this huge omission could render the study unhelpful. \nLine 30: This study is over 24 years old \nLine 35: This is a large number of  patient encounters in a “small” study. Worth mentioning the \ntimeframe? \nLine 45 and the whole of this long paragraph: the narrative makes clear that there is no useful data in \nthis study. Could it be condensed? \n\nPage 11 \nLines 20-38: This study makes clear that there is no equivalency between PAs and FY1s. Their patient \nloads and demographics are completely different. It should be condensed, if not eliminated. \nLine 44: Studies in the US or UK? \nLine 45: The oldest (ref 53) is from 2008. There is no study from 1977.(Ref 43 was actually published in",
+    "source_section": "reviewer_2",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj10-c006",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Page 12 \nLine 11: This is an amazing achievement by a physician assistant! \nLine 47: Study timeframe 1996-2000 (but not published until 2009) \nLine 55: These are important observations: a) 24/7 supervision (physical or electronic) by doctors of PAs \nin high acuity situations is important, and b) the stability of the PA presence (as opposed to doctors \nrotating through services) leads to greater efficiency, and likely safer hand-offs. This is a major benefit \nof having PAs on the multidisciplinary team, and might be emphasized more in the review. \nLine 58: Definition of hospitalist should come earlier in the narrative. \n\nPage 13 \nLine 21 and on: This section is nicely structured \nLines 24-26: Is there utility in quoting from studies over 40 years old? \nLine 32: Make clear that this is in the US. UK PAs do not have prescribing privileges. \nLine 40: Prescribing antibiotics for AOM is not always the standard. So the fact that PAs did not “meet” \nthe standard is misleading, since another course of action may have been more prudent, especially in \nthe context of minimizing abx resistance. \nLine 46: Is the inability to report on whether the prescriptions were “appropriate” necessary? Is there an \ninsinuation that perhaps they were not? \n\nPage 14 \nLine 5: Could the authors define “direct” supervision? As opposed to what? \n\n \n \n \n \n \n \n \n \n\fPage 16 \nLine 19: “Quality of care was not assessed”. Why is this here, in the cost-effectiveness section, and why \nonly mentioned in relation to the 3rd and 4th of the six studies? \nLine 57: The assumption should be that PAs are “adequately trained” before they are hired. If not, they \nshould not, obviously, be working in medicine. The adequacy of training has not been mentioned in any \nother parts of the review. \n\nPage 17 \nLine 4: “may take significantly longer …”  There has to be evidence backing up a vague assertion (“may”, \n“significantly”) such as this. \nLine 5: Again, a negative comment hot on the heels of a positive. \nLine 15: North America? Does that include Canada? \nLine 56: “not possible to conclude … better or worse quality of care” is a very strange situation. \nLine 59: “practitioners”? \n\nPage 18 \nLines 4-20: There is a lot to unpack in this paragraph. \na) The sentence “As noted by the authors … anaesthesiologists” is not clear. \nb) The difference in primary care organization and practice in the US vs the UK is quite significant in \nregard to most observations in this review. It might need elucidation earlier in the report. \nc) It is also very important to note, as is done here, that in the early days there were very few PAs \nworking in primary care and about half were trained outside the UK. \nd) “Equivalent care” is not what PAs aspire to. And of course patient mix is going to be different. \n\nDiscussion \nPage 19 \nLine 29 and others: When something is “defined” it is useful to know by whom. \nLine 31: I wonder if there would be more impact if “were” was replaced by “are”, ie PAs are safe … \noutcomes are also favourable. Just a thought! \nLine 34: The 3 studies (ref 32-34) include NPs in the comparisons, and NPs generally use protocols. PAs \nin general do not. \nLine 46: Patients don’t just return to a different provider if there is a problem. Limited access, \navailability or absence factor in as well. \n\nPage 20 \nLine 8: If a scenario is “outside the scope” of a PA’s training (no need to say “limited”), they should not \nbe assigned to that case in the first place. PAs need to be encouraged to state if/when they can’t see a \npatient for whatever reason, and supported in that. \nLines 19-22: Information about the safety of PAs in the UK, etc \nLines 55-60: It is not really fair to lump PAs and NPs into the same conclusion. Their training models are \ndifferent, and their requirements for MD collaboration vary. \n\nPage 21 \nLine 18: This is important but not relevant here. It needs further elaboration elsewhere. \nLine 31: Leave patient satisfaction as is. Patient-centredness should be a separate sentence. \nLine 46: Yes, that could be an interpretation, but it could simply be that adding PAs to teams increases \naccess and timeliness. \nLines 55, 56: repetition of “very different healthcare system”. This topic might need a paragraph all to \nitself, elsewhere. \n\nPage 22 \nLine 9: evidence for the assumption? \nLines 16-29: This is a somewhat inflammatory and unsubstantiated paragraph. It reads more as a \nconclusion than as a paragraph on efficiency. \na. Is there a shortage of residents? Are doctors being recruited from other countries? \nb. PAs are equally capable of caring for patients out of hours, and often do (in the US at least). \n\n \n \n \n \n \n \n \n\fc. Residents are not necessarily “better qualified” to deliver care. It very much depends on age and \nexperience. Expectations need to be managed. \nd. A 10 year old study, performed at the beginning of PA introduction into the NHS, showed that GPs \nwere more efficient. Has this changed as the PA role becomes more established and effective. \ne. Again “better trained” is not an appropriate comparison. \nf. Ref 94 is somewhat skewed. The bulk of the article sings the praises of PAs as safe, cost-effective, \nefficient members of a healthcare team, working with physicians to their respective strengths. In the UK \nit is incumbent on collaborating physicians and system managers to ensure that PAs are appropriately \nsupervised. \nLine 57: There is strong implicit bias here. Clinicians who work in under-resourced areas are not more \nlikely to be part of an inequitable system. \n\nPage 23 \nStrengths and Limitations \nLine 9: Reiterate the original remit of the review. \n\nImplications \nLine 25: National guidance is extremely important, and in my mind there is no doubt that PAs would \nsupport this. \nLine 27: Is there any evidence that members of this new and currently inadequately regulated \nprofession want to act “as senior decision-makers” or supervise residents? \nLines 30-33: it is not clear what this paragraph adds to a review of the impact of PAs. All and every \neffort to expand the workforce is welcome. \n\nUnanswered questions and future research \nLine 44: What are “other comparable professional groups”? Presumably, doctors? No other professional \ngroup undertakes the same tasks as PAs. \n\nPage 24 \nConclusions \nLine 6: Reiterate that information on safety and effectiveness is limited in the UK. \nLine 10: PAs are generalists. They are clinicians who are trained in all aspects of medical care. Being a \ngeneralist is not a limitation contradicted by the need to work with a supervising physician. \nLines 12-16: It is true that PAs offer patient-centred care, increase access, and reduce waiting times. \nThere is no need to negate these positive attributes with ad hominem speculative arguments. \nLine 17: This is a non-sequitur, but with barely concealed implicit bias against hard-working, \nconscientious PAs. \nLines 19-24: The RCP has issued interim guidance that is thorough and clear.   \n\n• PAs must support – not replace – doctors, have a nationally defined ceiling of practice, and have a \nclearly defined role in the multidisciplinary team (MDT). \n• PAs must never function as a senior decision maker, nor should they decide whether a patient is \nadmitted or discharged from hospital. \n• Resident doctors are not, and must not be expected or asked to be, responsible for the clinical \nsupervision of PAs. PAs should only be supervised by consultants, specialist or associate specialist \ndoctors. \n• PAs cannot prescribe medications regardless of any prior healthcare background while working as a PA. \n• PAs must clearly explain their role to patients, their families and carers, as well as colleagues and \nsupervisors, and provide details of their educational and clinical supervision when required. \n\nReferences \nP25 \nRef 14 has a (very common) typo. Please correct it. \n\nThank you to the authors of this extensive review. It is so important and welcome. I have witnessed the \nstrengths, weaknesses, benefits of, and problems with PAs’ participation in team-based practice, and I \n\n \n \n \n \n \n \n \n \n\fcontinue to believe that PAs are an elegant solution to the healthcare workforce crisis. Recruited from an \nuntapped reservoir of talented individuals, students are trained in the “medical model” with an emphasis \non excellence, humility, acknowledging their limitations, and how to safely and effectively work within \nthose constraints as part of multidisciplinary teams. Training is intense (usually without \nvacations/breaks) and accelerated in order to allow students to avail themselves of educational \nopportunities that might otherwise be out of reach for financial and social reasons. This does not mean \nthat quality is compromised. \n\nMy hope is that regulations and parameters for oversight will be forthcoming without delay, and that in \ntime the physician assistant role will be as accepted and beneficial to the UK healthcare system as it is in \nthe US and elsewhere. \n\nAdditional Questions: \n<strong><em>The BMJ</em> uses compulsory open peer review. Your name and institution will be \nincluded with your comments when they are sent to the authors. If the manuscript is accepted, your \nreview, name and institution will be published alongside the article.</strong> \n\nIf this manuscript is rejected from <em>The BMJ</em>, it may be",
+    "source_section": "reviewer_2",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj10-c007",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "It is no easy task to produce such a scientific analysis in a short period of time. The authors deserve credit for this work. However, I would like to see some aspects further clarified or adjusted, my feedback is therefore in the catergorie “minor revision”.",
+    "source_section": "reviewer_3",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj10-c008",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "I want to divide my feedback into more detail-oriented and more general. In detail: • An important study has been overlooked when discussing safety, namely: De Bruijn-Geraets DP, van Eijk-Hustings YJL, Bessems-Beks MCM, et al. National mixed methods evaluation of the effects of",
+    "source_section": "reviewer_3",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj10-c009",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "removing legal barriers to full practice authority of Dutch nurse practitioners and physician assistants. BMJ Open 2018;8:e019962. doi:10.1136/ bmjopen-2017-019962 • On page 23 lines 9 to 14, here a conclusion is drawn that cannot be traced back from the literature reviewed, this conclusion is overdrawn. • on page 23 line 22 and 23 it says that a resident is better qualified. On what basis is this conclusion drawn? Many residents are put to work without any substantive introduction and thus are certainly not better qualified.",
+    "source_section": "reviewer_3",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj10-c010",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "General: • Methodologically, this review was carefully conducted, although introducing a PA within a health care organization is substantially different from introducing a new drug, for example. Thus, in many cases, a practice where a PA begins work will have an impact on the distribution of patients, including for the cooperating physicians. It also exists described that the introduction of the PA was accompanied by additional interventions such as additional training or further agreements on responsibility. Many of the included studies are thus biased and make a generalizing conclusion difficult. In my opinion, the authors have not sufficiently taken this phenomenon into account. • Although, the research question is broadly and clearly stated, the text always compares PA to residents/physician/medical specialists and GPs. The question is whether this comparison is an accurate one; a PA is not a pelting physician. • Furthermore, I miss the impact on job satisfaction (for PA’s and for others) as a fourth objective formulated by the WHO. In a health care system where it is becoming increasingly difficult to find motivated staff, this is an important phenomenon. Unfortunately, no attention is given to this in this review. • In their economic comparison, the authors did not address the cost of training physicians and compare it to the cost of training a PA. Perhaps understandable, but should be discussed in the discussion section. • The authors included articles that were older than 40 years. In my opinion, this is an issue that should have been mentioned in the discussion or at limitations. • I agree with the conclusion in which completed should also look at the model of training where the field has a very minimal role.",
+    "source_section": "reviewer_3",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj10-c011",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Additional Questions: <strong><em>The BMJ</em> uses compulsory open peer review. Your name and institution will be included with your comments when they are sent to the authors. If the manuscript is accepted, your review, name and institution will be published alongside the article.</strong>",
+    "source_section": "reviewer_3",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj10-c012",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "If this manuscript is rejected from <em>The BMJ</em>, it may be",
+    "source_section": "reviewer_3",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj10-c013",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "I am a survivor of mouth cancer, so this paper felt very important to me. Any advancement in treatments for head and neck cancers could dramatically change peoples lives.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj2-c001",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "It was unfortunate to see that there was a distinct lack of patient and public involvement (PPI). The reason cited was that it was not routine practice in the areas where the trial was",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj2-c002",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "conducted. This made me uncomfortable, it may not be local practice but it is international practice. In this day and age, to not include PPI can be viewed very poorly by international patients. As a Patient Reviewer this gap was a significant disappointment.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj2-c003",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Patients (or carers) could have been recruited to an advisory committee that oversaw the project. They could have acted as a liaison between the patients and the research team. Providing input on how the study would be conducted with the patients - what might be appropriate questions to add to surveys, update both sides on progress, etc. PPI could also help with the dissemination of the results particularly within the patient community. This might be too big of an ask, but if a patient could share their lived-experience story at a conference, on social media, etc, this would be a very powerful way to communicate the results.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj2-c004",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Camrelizumab is also used to treat other cancers outside of NPC, for example, it can be used to treat Hodgkin's Lymphoma (a cancer I had). It might be interesting if there were mentions of the findings of this study impacting research into the treatment of other cancers that respond to camrelizumab.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj2-c005",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The results of the study seemed very promising, with benefits even seen in stage IVa patients. There was caution that time will tell if the early results will translate into overall survival but this is definitely great news for NPC patients and loved ones.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj2-c006",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "It only became clear after reading for a while that camrelizumab is an immunotherapy drug. I know I am a patient not a clinician, but if it was possible to mention immunotherapy earlier in the paper that would be more attention grabbing and set the scene.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj2-c007",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The paper did highlight that the sample was from a region where NPC linked to EBV is endemic. Non EBV endemic NPC populations would require further validation. Given westerns countries are non-endemic this could limit the impact, unfortunately.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj2-c008",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The results of the paper could provide a chance for patients who meet the criteria and thought they were out of options. It is important research that impacts patients and doctors and everyone in between, it also could extend to influence work on other cancers and immunotherapies.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj2-c009",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Well done on the research.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj2-c010",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Additional Questions: <strong><em>The BMJ</em> uses compulsory open peer review. Your name and institution will be included with your comments when they are sent to the authors. If the manuscript is accepted, your review, name and institution will be published alongside the article.</strong>",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj2-c011",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "If this manuscript is rejected from <em>The BMJ</em>, it may be",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj2-c012",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Overall, this paper is very well written and clearly structured. The trial is topical and represents one of the largest sample sizes for assessing telesurgery. However, I do feel that, as an experimental technique, this study is not entirely suitable for publication in the BMJ. Further real-world evidence would be required to demonstrate that telesurgery is feasible within routine practice, rather than merely within the confines of a structured, regimented trial.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj3-c001",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Further specific points: Could the randomisation process be elaborated upon? Was telesurgery offered to all patients? The statement, \"the implementation of telesurgery was linked to two hospitals,\" is unclear.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj3-c002",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Additionally, how was blinding maintained given that \"For patients undergoing telesurgery, remote consultations were also conducted to clarify the specific details of the surgery\"?",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj3-c003",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Regarding the telecommunications infrastructure, could further details be provided? The study authors managed to achieve mean latency times that are considerably lower than those reported by other teams in the literature.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj3-c004",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "It is also noteworthy that workload scores were significantly lower in the telesurgery group. Given the authors' explanation that this is due to unblinded respondents (hence potentially unreliable), these data should perhaps not be reported.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj3-c005",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Additional Questions: <strong><em>The BMJ</em> uses compulsory open peer review. Your name and institution will be included with your comments when they are sent to the authors. If the manuscript is accepted, your review, name and institution will be published alongside the article.</strong>",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj3-c006",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "If this manuscript is rejected from <em>The BMJ</em>, it may be",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj3-c007",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Authors response to the reviewers and editors comments required before making a final \ndecision. \n\nFirst, please revise your paper to respond to all of the comments by the reviewers. Their \nreports are available at the end of this letter. \n\nPlease also respond to these additional comments by the committee: \n\nFrom our statistics editor: \n\nThe SARIMA models seem to assume that the pre pandemic pattern would continue post \npandemic, there might be good reasons for some diseases why this might not be the case. \nThey do seem to have assessed the assumptions of the model, I would recommend \nincluding a line on this in both the methods and results. \n\nFrom other editors:",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c001",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Could the authors propose mechanisms for the findings presented in this paper. They \nrelate the deficits and surge in diagnoses to the pandemic but it is unclear what explains the \nresults e.g. fewer people presenting, changes in clinicians diagnostic patterns.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c002",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Could the authors draw out lessons from this data for policy makers and also how \nclinicians might use this information.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c003",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Could the authors put this in an international context - is there work from other places that \nshows similar trends?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c004",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Our data and code sharing policy is available here:  \n<a \nhref=\"https://www.bmj.com/about-bmj/resources-authors/article-types/data-sharing\">https://\nwww.bmj.com/about-bmj/resources-authors/article-types/data-sharing</a> \nPlease ensure that outstanding items are included with your revision. The code used to \nanalyse the data and produce the results can be uploaded as a Word document to Scholar \nOne, and please also refer to this in your data availability statement, for example, “The code \nused to analyse the data in the paper can be found in the supplemental files.”",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c005",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Please also review the list of requirements at the end of this email under ‘Further \ninformation for submitting your revision’. Please include all outstanding items when you \nsubmit your revision.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c006",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "This manuscript reports a large-scale observational cohort study examining how the \nCOVID-19 pandemic affected the incidence and prevalence of 19 chronic health conditions \nin England. Using the OpenSAFELY-TPP electronic health record platform (over 27 million \nindividuals), the authors tracked monthly age- and sex-standardized diagnosis rates from \nApril 2016 through November 2024. They modeled expected incidence trends (had the \npandemic not occurred) using seasonal ARIMA, and compared these to observed rates after \nMarch 2020. This approach enabled quantification of “missing” diagnoses (deficits) or \nexcess diagnoses for each condition over the pandemic period. \n\nMajor Comments",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c007",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Population Coverage and Generalizability: The study leverages the OpenSAFELY-TPP \ndatabase, which is a major strength given its size and detail. It would be useful to clarify the \npopulation representativeness of this dataset. OpenSAFELY-TPP covers patients from GP \npractices using TPP software (approximately 40% of English practices) and has been shown \nto be broadly representative of the England population. Nonetheless, any residual \ndifferences in demographics or regional coverage (compared to the entire population or \npractices using other software) should be acknowledged. Discussing whether the incidence \ntrends observed might differ in the remaining portion of the population (or in other healthcare \nsystems) would strengthen the generalizability statement.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c008",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Definition of “New” Diagnoses: The manuscript should clearly define how an “incident \ndiagnosis” was determined. It appears incident cases were defined as the first recording of \nthe condition in either primary care or hospital records, among individuals with no prior \nrecorded diagnosis. Given that data collection starts in 2016, this may overcount some \nlongstanding cases as “new” if their history predates the database. Clarify whether any \n\n \n \n \n \n \n \n \n \n\frun-in period or historical look-back was used to exclude prevalent cases at study start. This \nis important for interpreting incidence, especially for older patients who might have had a \ncondition for years before it was recorded. The potential for diagnostic misclassification or \ndelayed recording should be acknowledged. For example, some conditions (e.g. depression \nor hypertension) might be managed without an explicit diagnostic code until later; the \nauthors should note that a “new” code doesn’t always equate to biologically new disease \nonset.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c009",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Recorded Diagnoses vs True Incidence: A central issue is distinguishing drops in \nrecorded diagnoses from actual changes in disease occurrence. The authors appropriately \nnote that they cannot infer whether observed deficits represent true incidence reductions, \ndelayed care, or shifts in diagnostic coding. This limitation should be emphasized up front. \nFor conditions like depression, it’s plausible that incidence did not truly fall—instead, patients \nmay not be getting formally diagnosed due to care disruptions. The discussion does hint at \nthis, citing increased mental health service use despite fewer GP diagnoses. Reinforce to \nreaders that the study measures healthcare diagnosis activity, not underlying disease \nprevalence. This distinction is crucial for interpreting the large deficits as unmet care needs \nrather than bona fide improvements in public health.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c010",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Methodological Rationale – ARIMA Projection: The use of seasonal ARIMA to project \nexpected incidence trends warrants further justification. ARIMA modeling assumes that \npre-2020 patterns (including secular trends and seasonality) would have continued in the \nabsence of COVID-19. In reality, some secular changes were likely imminent irrespective of \nthe pandemic (e.g. new clinical guidelines or screening programs). The authors do \nacknowledge certain non-pandemic factors – for instance, a 2021 NICE guideline and other \ninitiatives that probably boosted CKD diagnoses – but these were not explicitly modeled. It \nwould strengthen the analysis to discuss how such factors could bias the “expected” \ncounterfactual. For example, if a major policy change in 2021 would have raised CKD \ndetection anyway, the ARIMA forecast (based only on 2016–19 trends) might underestimate \nexpected CKD incidence, thereby inflating the apparent pandemic-related surge. The \nauthors should make clear that “expected” rates are a projection from past trends, not a true \npandemic-free scenario accounting for all external changes. Additionally, some discussion of \nforecast uncertainty is needed: projecting 4+ years beyond the training period introduces \nwide confidence intervals. Have the authors examined the model fit or the stability of \nlong-range forecasts? A sensitivity analysis using a simpler baseline (e.g. using 2019 rates \nas expected) could reassure that the main conclusions (large deficits in some diseases, \novershoot in others) are not artifacts of the modeling approach. If such analysis is not \nfeasible, at least note that the ARIMA projections by late 2024 carry uncertainty, even though \nthe differences reported (e.g. −28% depression, +33% CKD) are clearly large relative to any \nreasonable baseline.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c011",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Attribution of Changes – Pandemic vs Other Drivers: Building on the above, the \ninterpretation would benefit from more nuanced attribution of causes for the observed trends. \nThe manuscript currently attributes deviations largely to pandemic-related disruption (which \nis plausible for the acute drop in 2020). However, for the period 2021–2024, other drivers \nlikely intertwined. The discussion of CKD is an excellent example: the authors list multiple \nfactors (post-COVID sequelae, new audits, broader use of SGLT2 inhibitors, guideline \nchanges on eGFR calculations, etc.) that contributed to increased CKD diagnoses. This \ndemonstrates that at least for CKD, the “pandemic effect” is partly conflated with health \nsystem changes and clinical practice evolution during the same period. The authors should \nconsider similar context for other conditions. For instance, depression diagnostic rates may \n\n\fbe affected by changing practice (NICE’s 2022 guidance emphasizing non-pharmacologic \ntherapy) and coding behavior (GPs using symptom codes instead of formal diagnoses). \nAsthma and COPD recoveries were likely slowed by backlogs in lung function testing, as \nnoted. In short, emphasize that the pandemic initiated the disruption, but subsequent trends \nwere modulated by a mix of healthcare adaptations, policy changes, and possibly pandemic \nafter-effects on health. Encouraging readers to interpret cautiously – not every deviation is a \ndirect consequence of COVID-19 itself – will make the conclusions more robust.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c012",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Heterogeneity Across Conditions: The results show striking heterogeneity in how different \nconditions were impacted, especially in the first pandemic year. Some diseases saw \ndramatic drops in diagnoses during 2020 (e.g. COPD −56%, psoriasis −44%, atopic \ndermatitis −39%, osteoporosis −37%, coeliac disease −32% in incidence during that first \nyear). In contrast, a few conditions barely dropped at all – stroke and transient ischemic \nattack (−7%) and polymyalgia rheumatica (−8%) were only mildly reduced in 2020. The \nauthors list these differences, but the discussion could better explore why certain diseases \nwere less affected. Presumably, conditions that present acutely (stroke/TIA) or with severe \nsymptoms continued to be diagnosed despite lockdowns, whereas those requiring elective \ndiagnostic tests (spirometry for COPD/asthma, endoscopy for coeliac) or routine check-ups \n(osteoporosis screening) saw bigger delays. Indeed, the manuscript mentions suspension of \nspirometry as an “important contributing factor” to the sustained deficit in respiratory \ndiagnoses. It would add value if the discussion more explicitly connects the nature of each \ncondition to its observed trend. For example, noting that stroke/TIA diagnoses remained \ncomparatively stable suggests emergency care pathways stayed intact, whereas diagnoses \nlike coeliac disease or osteoporosis may have been postponed due to de-prioritization of \nnon-urgent investigations. Elaborating these points would underscore the clinical rationale \nbehind the statistical trends, making the findings more insightful for clinicians and \npolicy-makers.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c013",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Stratified Analyses and Inequities: A notable aspect of the study is the stratification by \nsex, age, socioeconomic status (SES), and ethnicity. The finding that recovery of diagnoses \nwas uneven across demographics is important – for instance, dementia diagnoses \nrebounded past expected levels in White and less-deprived groups but not in more deprived \nor minority groups. The authors are commended for highlighting this inequity. To strengthen \nthis section, consider providing a bit more detail on which conditions and subgroups showed \nthe greatest disparities. The current text emphasizes dementia/ethnicity as an example; \nhowever, are there other notable subgroup patterns? For example, the results hint that the \ndeficit in depression diagnoses was most pronounced in young adults (20–39 years) and \namong White or Mixed ethnicity patients – a somewhat unexpected pattern that might \nwarrant comment if confirmed. Additionally, the manuscript should specify methodology for \nsubgroup analyses: incidence rates by subgroup were not age-standardized (for SES or \nethnicity strata) due to computational limits. This is understandable, but readers should be \ncautioned that differences between (for example) deprivation quintiles might partly reflect \nage structure differences (since more deprived populations are often younger on average). \nThe authors note that crude vs adjusted rates were similar overall, which is reassuring – \nperhaps include that reassurance in the main text when presenting subgroup trends. Lastly, \nit’s mentioned that incidence by ethnicity could only be reported for “most, but not all, \nconditions” due to small numbers. For transparency, please state which conditions were \nexcluded from the ethnicity analysis. This will help readers understand the scope of the \ndisparities examined (e.g. presumably rarer conditions like multiple sclerosis or polymyalgia \nwere omitted due to low counts in some ethnic groups).",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c014",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Persistent Deficits and Clinical Implications: Nearly five years after COVID-19 began, \nseveral conditions still show substantial cumulative deficits in diagnosed cases (hundreds of \nthousands fewer diagnoses than expected for major conditions). The manuscript could better \nemphasize the clinical and public health implications of this finding. For instance, a large \npersistent deficit in osteoporosis means many high-risk individuals remain unidentified and \nuntreated, which, as the authors note, could lead to preventable fractures. The discussion \nrightly suggests a national case-finding strategy for osteoporosis to catch up on missed \ndiagnoses. Similar arguments could be made for depression (unmet mental health needs) \nand COPD/asthma (patients who still lack appropriate therapy or risk-factor management). \nThe manuscript would benefit from a few sentences expanding on what these sustained \ndiagnosis gaps mean: Are GPs now actively working down the backlog? Should screening or \noutreach be intensified for certain diseases? The data here can inform resource allocation – \ne.g. prioritizing mental health outreach or osteoporosis screening in primary care. A more \nexplicit connection from the quantitative deficits to strategies for mitigation (beyond the brief \nmention of using data to inform strategies) would enhance the paper’s impact and practical \nrelevance.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c015",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Opportunities for Real-Time Surveillance: The authors conclude by highlighting the utility \nof routinely collected data for near-real-time epidemiologic monitoring. This point is \nwell-taken and is a major strength of the study. To further underscore the novelty and \nusefulness of this approach, the authors might contrast their results with prior evidence. \nThey cite earlier studies that documented diagnosis drops early in the pandemic, but few if \nany studies have tracked the multi-year recovery across such a broad range of conditions. \nEmphasizing this contribution – that this study provides a comprehensive long-term view, \nrevealing which areas of care have rebounded and which continue to lag – will help readers \nappreciate why these findings matter. Additionally, the manuscript could mention how this \nmethodology might be expanded or maintained. For example, do the authors plan to \ncontinuously update these indicators? Could this approach be integrated into routine public \nhealth surveillance? Highlighting concrete examples (e.g. identifying the dementia care \ndisparity, which could prompt targeted interventions) would illustrate the value of real-time \ndata. Overall, a stronger framing of “why this matters now” – such as informing \npost-pandemic healthcare recovery plans and health policy – would enhance the \nmanuscript’s significance.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c016",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Clarity in Presentation of Data: While the data volume is impressive, the manuscript \nshould ensure that its presentation maximizes clarity for the reader. Figure 1 (comparing \nobserved vs expected incidence for all 19 conditions) is potentially dense. If not already \ndone, consider using a multi-panel layout (small multiples) so that each condition’s trend is \nvisible with sufficient resolution. In the figure legends and text, clearly label which line \ncorresponds to observed vs expected (e.g. using distinct colors/patterns, as mentioned “dark \ngreen” vs “orange”). Similarly, Figures 2 and 3 stratify by sex and by SES; ensure that these \nare readable – perhaps by grouping a few conditions per panel or using facet grids. The goal \nis for readers to easily spot the key patterns without getting lost in 19×2 or 19×5 lines \noverlaid. If necessary, guiding the reader to a few illustrative examples in the text (e.g. \n“Figure 2 shows that for most conditions males and females had parallel trends; an example \nis COPD, where both sexes saw large drops and partial recovery, with rates remaining below \nbaseline through 2024”) could help. Also double-check that axes and units are clearly \nindicated (the supplement mentions incidence per 100,000 population – this should be \nlabeled on the figure axis). Since these figures will likely be referred to by policymakers or \nclinicians, clarity is paramount.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c017",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Terminology – “Post-pandemic” Period: The manuscript frequently refers to the \n“post-pandemic” rebound or surge (e.g. “post-pandemic diagnoses of CKD have \nincreased…”). Strictly speaking, by November 2024 we are still dealing with COVID-19 \n(endemic phase), and some readers might argue “post-pandemic” is premature. To avoid \nsemantic quibbles, consider phrasing this as the “pandemic recovery period” or “after the \ninitial pandemic phase.” This is a minor point, but it can preempt possible criticism. The \nmeaning is clear in context – essentially after the first acute pandemic shock – so a small \nwording tweak in the text and abstract could make it precise (for example, “Conversely, in \nthe later pandemic period CKD diagnoses rose well above expected…”). This ensures the \npaper isn’t misconstrued as declaring the pandemic “over” in 2022.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c018",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Minor Epidemiological Context: It might be worth commenting on why some common \nchronic conditions were not included among the 19 (if there was a rationale). For example, \ntype 2 diabetes and hypertension are major long-term conditions – were they analyzed? If \nnot, a brief note on exclusion criteria would be helpful. It appears the authors chose a \ndiverse set of diseases across body systems (rheumatologic, cardiovascular, respiratory, \netc.), possibly focusing on those where a diagnostic code clearly signifies disease onset. \nExplicitly stating this (e.g. “we selected conditions that require a clear diagnostic event, and \nexcluded those primarily monitored by continuous risk factors like hypertension”) would \nclarify the scope. If diabetes was included under a different name (the text lists “type 2” in \nSupplementary data), then disregard this comment. But if any high-prevalence conditions \nwere intentionally left out, anticipate reader curiosity and address it briefly. \n\nMinor Comments",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c019",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Abstract Results: The abstract is generally clear and data-rich. One suggestion: include a \nbrief contextual statement about the initial drop in all conditions in 2020, to frame the specific \nresults. For example, before listing the deficits, say “All 19 conditions showed a decline in \ndiagnoses during the first pandemic year, followed by variable recovery.” This primes the \nreader for the detailed numbers. Currently the abstract jumps straight into numbers, which is \ninformative but a bit abrupt.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c020",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Abstract Conclusions: Consider tempering the wording to reflect the uncertainty about true \nincidence. For instance, where it says “lasting and disproportionate impact of the pandemic \non conditions including depression…,” you might specify “on recorded diagnoses of \nconditions including…”. This small edit (adding “recorded diagnoses” or “diagnosis rates”) \nwould accurately convey that it’s healthcare activity being measured. Similarly, \n“post-pandemic surge in CKD diagnoses” could be phrased as “surge in recorded CKD \ndiagnoses in the later pandemic period,” just to avoid implying the pandemic is definitively \nover (as noted in Major Comment #11).",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c021",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Introduction/Background: The introduction could better highlight the knowledge gap that \nthis study fills. The authors cite early-pandemic studies documenting declines in diagnosis \nrates. It would help to explicitly state that no prior study has comprehensively assessed \nwhether and when diagnosis rates returned to expected levels for a broad range of \nconditions. This justifies the study. A sentence could be added like: “However, no \npopulation-level studies have evaluated the extent of recovery in diagnosis rates as health \nservices emerged from the pandemic” (the material is almost there in the intro – ensure it’s \nclearly emphasized). This sets up the rationale for the current work.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c022",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Methods – Study Cohort: In the methods, specify the inclusion criteria more explicitly. It’s \nimplied that all patients registered in an OpenSAFELY-TPP practice during the study period \n(except those with certain data opt-outs) were included. Clarify if patients entered and exited \n\n \n\fthe cohort based on registration dates. For example, if someone died or de-registered, \npresumably they stop contributing person-time (which would affect prevalence calculations). \nA brief note on how denominators were handled (especially for incidence rates per 100,000 \n– was the population at risk taken as all registered patients each month?) would be useful for \nreaders interested in the epidemiologic detail.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c023",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Methods – Outcome Definitions: Ensure that the definitions of each condition are \naccessible. The supplementary materials list code sets (with references to opencodelists \nURLs), which is excellent for transparency. In the main text or a table, consider listing the 19 \nconditions with a short description if any are not obvious. For instance, polymyalgia \nrheumatica and atopic dermatitis are included – some general readers might not immediately \nrecognize these as long-term conditions. Even a supplementary table of conditions and their \ndiagnostic code criteria (read codes, ICD-10 codes, etc.) would be helpful, if not already \nprovided. Also clarify if certain conditions had special handling: the text mentions “for several \nconditions (defined below)…” regarding prevalence definitions. Does this refer to conditions \nthat can resolve (e.g. depression episodes vs chronic depression)? If so, note any different \napproach (like not counting relapses as new, etc.). These details ensure the study can be \nreplicated and understood by others.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c024",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Results – Table 1: Table 1 is critical, as it presumably tabulates the deficit or excess \ndiagnoses for each condition. Please make sure Table 1 presents both absolute numbers \nand relative percentages for the deficits/excesses, and clearly indicates the time period \nsummarized (e.g. “cumulative difference March 2020–Nov 2024” and “percentage difference \nfrom expected”). In the text, when referencing Table 1, it may help to highlight a few specific \nvalues for context. The manuscript does this for depression and CKD, which is great. It might \nbe worth also mentioning one of the smaller impacts (for balance), e.g. “Stroke/TIA had a \nrelatively small deficit (~7% fewer diagnoses than expected in year 1) and essentially \nreturned to baseline thereafter,” to illustrate the range of findings.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c025",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Results – Supplementary Table S2: If Supplementary Table S2 is referenced for additional \nbreakdowns, ensure that all important information from it is also summarized in text. Busy \nreaders may not consult the appendix. For example, if S2 contains yearly breakdowns or \nstratified deficits, highlight any key point from it in the results narrative. The same goes for \nSupplementary Figures. The main text does mention the supplement in places (e.g. \nSupplementary Figure S3 for depression coding); just verify that every supplementary item \ncited has at least one sentence in the paper summarizing its insight, so the reader doesn’t \nmiss its importance.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c026",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Depression Coding Sensitivity: The authors performed a valuable sensitivity analysis by \nincluding diagnostic codes for depressive symptoms (not just formal diagnoses). This \nrevealed that some of the “missing” depression diagnoses may have been recorded under \nsymptom codes (the deficit shrank from 28% to ~21% when symptom codes were counted). \nThis finding is quite interesting and could be highlighted a bit more. Currently it appears in \nthe results and discussion; consider also mentioning it briefly in the abstract or conclusions, \nas it has broader implications (suggesting a shift in clinical coding practice post-2020). At \nminimum, ensure the discussion explicitly notes that clinicians might be managing \ndepression differently (using symptom codes or delaying diagnosis) and that this contributes \nto the observed trend. It’s a nuanced point that enriches the interpretation of mental health \ndata.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c027",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Terminology – Deprivation: The manuscript uses “less deprived” and “more deprived” to \ncompare socioeconomic groups. This is perfectly fine; just ensure consistency in usage. \nSometimes authors use “most deprived quintile” vs “least deprived quintile.” Stick to one \n\n\fscheme and perhaps specify it clearly (e.g. “IMD Quintile 1 (most deprived) to Quintile 5 \n(least deprived)”). This will remind readers of the direction, since terms like “higher \ndeprivation” or “lower deprivation” can occasionally be misread. A minor stylistic point: \ncapitalize “White” and “Black” when referring to ethnic groups (as the authors have done in \nplaces) for consistency and respect, which appears to be followed already.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c028",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Figure Clarity – Colors and Labels: Double-check that all figures are legible in both color \nand grayscale. For example, Figure 1’s use of orange vs green lines should be \ndistinguishable if printed in black-and-white (perhaps through dashing one of the lines or \nusing different markers). Similarly, Figures 2 and 3 with multiple lines should have clear \nlegends. Small details like labeling the vertical dashed line as “pandemic onset = Mar 2020” \nhelp guide the viewer. If not already done, consider annotating notable points on graphs (e.g. \n“largest deficit here” or arrows highlighting the rebound) to make the visual story stand out. \nGiven the complexity of 19 conditions, any visual aids to emphasize the key messages (like \nshading the pandemic period, or circling where a rebound crosses expected rates) would be \nhelpful.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c029",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Discussion – Limitations Section: The authors have a thorough limitations section; a few \npoints could be elaborated slightly. One limitation mentions inability to standardize subgroup \nanalyses due to computational intensity. It would be worth noting that, despite this, the main \nfindings are unlikely to be skewed because overall adjusted vs crude rates were similar (as \nthey state). Also, when discussing potential sources of bias, the manuscript could mention \nany information on data completeness. For example, did the pandemic affect the \ncompleteness or timeliness of data recording in GP or hospital systems? If there were any \nknown data lags or changes in coding practice (beyond what was discussed for depression), \nnote those. Another limitation to acknowledge is the treatment of migration in/out of the TPP \ndatabase – if patients left a TPP practice, were their outcomes censored? These are \nprobably minor and unlikely to change results given the huge sample, but a sentence for \ntransparency could be added.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c030",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Discussion – Generalizability: The discussion appropriately notes that these findings may \nnot generalize to other countries with different healthcare systems. It might be worth also \nnoting generalizability within the UK: since health services in Scotland/Wales/Northern \nIreland have similar pandemic disruptions, one might expect similar trends there, but those \npopulations weren’t included. If any data or references exist from other UK nations (the \nauthors cite a Wales study up to 2021), referencing them could contextualize whether \nEngland was unique or part of a broader pattern. This is a minor point and not essential, but \ncould be mentioned for completeness.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c031",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Typographical and Formatting Issues: Overall, the manuscript is well-written. A quick \nproofreading pass is suggested to catch any minor typographical errors. For example, \nensure consistent use of en-dashes for ranges (e.g. the 95% CI notation should be \nconsistent: sometimes it’s written as “(95% CI 701,452 to 774,685)”, elsewhere as “95% CI \n(… to …)”). In the results text, when a sentence starts with a disease name, it might be \nbetter to use the full name rather than an abbreviation (for instance, “COPD” at the start of a \nsentence could be written out as “Chronic obstructive pulmonary disease (COPD)” for \nformality). Also double-check the numbering of figures, tables, and references to make sure \nall match (especially after any revisions). These are minor editorial details that the journal \nwill handle, but a careful look by the authors can preempt any confusion.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c032",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "References: The reference list appears up-to-date and relevant. One suggestion is to \nensure that all data-driven statements have an appropriate citation. For instance, the claim \nthat GP appointments fell by one-third in April 2020 is an important contextual detail – make \n\n\fsure it’s backed by a reference (it likely is, perhaps an NHS report). Similarly, the statistic \nabout a 190% increase in mental health disability claims should cite its source (which seems \nto be reference 24). Just verify each numeric or factual claim is sourced, as is mostly already \nthe case. Also, reference formatting: check that all URLs (like for opencodelists and medRxiv \npreprints) are allowed per journal style and consider moving long URLs to a web appendix if \nneeded. The Wellcome Open Research citation for the OpenSAFELY platform is very \nrelevant; ensure it is properly included.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c033",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Supplementary Materials: Given the breadth of results, the supplementary appendix is \nimportant. Make sure it’s well-organized and that each figure/table is clearly labeled and \nreferred to in the main text. For example, Supplementary Figure S5 covers ethnicity trends \nfor 11 conditions – perhaps add a note in the supplement text about which conditions are \nincluded. Likewise, Supplementary Figure S6 on annual prevalence should be clearly \ndescribed (and consider mentioning in the main discussion any notable prevalence changes, \nsuch as the decline in dementia prevalence accelerating during 2020, which reflects both \nreduced incidence and increased mortality). Ensuring the supplement is reader-friendly will \nallow interested readers to explore the data more deeply without confusion. \n\nAdditional Questions: \n<strong><em>The BMJ</em> uses compulsory open peer review. Your name and institution \nwill be included with your comments when they are sent to the authors. If the manuscript is \naccepted, your review, name and institution will be published alongside the article.</strong> \n\nIf this manuscript is rejected from <em>The BMJ</em>, it may be",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj4-c034",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "First, please revise your paper to respond to all of the comments by the reviewers. Their \nreports are available at the end of this letter. \n\nPlease also respond to these additional comments by the committee: \n\n- The way “instability” was defined in this trial is critical for interpreting and extrapolating the \nresults. \n- There are just a few issues relating to the methodology and the presentation of results that \nneed to be addressed.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj5-c001",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "An appropriate sample size calculation (relevant to a non-inferiority study) appears to be \nprovided. However, it is unclear how the stated Cohen’s d of 0.215 has been calculated.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj5-c002",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "It is statistically correct to base the interpretation of a non-inferiority trial on the 95% \nconfidence interval of the difference in scores. But the simple difference does not take into \naccount the baseline scores. A regression model adjusting for the baseline scores (and any \nother important confounding factors found to differ between the two groups) should be used. \nThe corresponding derived adjusted difference between groups with its associated 95 \nconfidence interval should then be interpreted.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj5-c003",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Table 2 presents data on only a few patient characteristics. Surely, more information is \navailable on these patients?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj5-c004",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The table showing the secondary outcome results might be better placed in the main \npaper rather than in the appendix.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj5-c005",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Figure 1. Should the number ‘51’ who ‘received cast immobolization as randomized’ not \nread ‘61’? \n- What's the rationale for collecting the characteristics in table 2?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj5-c006",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Manuscript Title: Cast Immobilisation versus Surgery for Unstable Lateral Malleolus \nFractures: The Super-FIN randomised non- inferiority clinical trial \n\nDear authors, \nI am an Open Science researcher, who has checked your manuscript for its adherence to a \nnumber of Open Science practices. \nBelow you find the checklist that I used to assess your manuscript for adherence to a \nnumber of these practices.   \n\nBased on this assessment, I would suggest the following refinements/additions:",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj5-c007",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Availability of a protocol: OK",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj5-c008",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "First, please revise your paper to respond to all of the comments by the reviewers. Their \nreports are available at the end of this letter. \n\nPlease also respond to these additional comments by the committee:",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c001",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Could the authors strengthen the rationale for selecting mRS 0-2 (compared to mRS 0-1) \nas their primary outcome measure, in terms of relevance/importance from the patient/carer \nperspective? We note there's no involvement of patient/carers for the design of trial.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c002",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "If I understood correctly, the authors aim for an absolute MCID of about 9%, and observed \n~5%, with no other outcomes having been impacted in any way. Should this be framed as a \nnegative trial?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c003",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Following above, the analysis based on mRS 0-1 vs >2, and ordinal mRS score \nrevealed indefinitive results, so overall a more cautious interpretation would be reasonable.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c004",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "A small absolute effect size of about 5% was observed and then CIs are presented as \nrelative risk. It would be good to see the CIs around the absolute differences as the \nvariability may include quite small differences.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c005",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "An explanation of the use of placebo (and not edaravone only) would be helpful, \nespecially given the results of TASTE trial.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c006",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Sites were all specialized centers that had done at least 50 procedures. How might this \naffect generalizability?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c007",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "patients in both groups received usual standard of care adhering to national guidelines, \nbut the authors note that, ‘other drugs considered to be cytoprotective were prohibited \nthroughout the entire study process’ – are these other drugs part of usual standard of care, \nwhat is the impact of withholding these drugs from trial participants, particularly those in the \ncontrol arm? It would be helpful to have more detail regarding the usual care received by \neither group.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c008",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Should baseline mRS score be adjusted for in the analysis?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c009",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "With respect to reviewer Navarro ‘s comment, please note that formal statistical test for \nbetween-group differences in Table 1 (p-value) is NOT required.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c010",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The abstract should briefly give some indication of what edaravone dexborneol is \nbecause most readers will not be familiar with it.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c011",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Your current data sharing statement does not conform to our new (mandatory) data \nsharing policy for clinical trials. We would unfortunately not be able to proceed with the paper \nif this can't be resolved. \nSpecifically,  for reports of clinical trials submitted to The BMJ on or after 1 May 2024, we \nrequire that the data underlying the results be available at the time of publication. This \nencompasses all anonymised data on individual patients on which the analyses, results, and \nconclusions reported in the paper are based. \nData repositories should: \n• Have open licences or allow access without unreasonable barriers. \n• Provide a stable and persistent identifiers for datasets, such as a DOI. \nDryad is a suitable digital repository and allows open deposition and direct linkage by DOI \nfrom the dataset to the article and back (see here for datasets from BMJ journal articles). \nOther examples of suitable repositories include Vivli, Synapse, and the UK Data Service. \nAuthors should also investigate whether there are institutional, funder, or discipline-specific \ndatabases available for data deposition that meet the above standards.\" \nAn example of the data sharing statement could be found here: \nhttps://www.bmj.com/content/388/bmj-2024-082750",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c012",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Please also ensure to follow our new code sharing policy.  Specifically, For all research \npapers submitted on or after 1 May 2024, The BMJ requires submission of code used to \nanalyse the data and produce results. We will not have a formal code review process, but \ncode will be available for scrutiny by editors and readers if needed. \nThe code must be included as a supplemental file and ideally deposited in a perpetual open \ncode database such as Github, Gitlab, OSF, or Zenodo. For Git repositories, please include \nthe commit ID. Analysis code should be machine readable with proper annotation to explain \nthe intention or purpose of the code to a human reader. It should be uploaded in the \nstandard format for the software used, or in a simple text file. \n\n \n \n \n \n \n \n \n\fFor points 11 and 12, The policy is available here: \nhttps://www.bmj.com/about-bmj/resources-authors/article-types/data-sharing",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c013",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Presenting percentage of patients randomized to each group in abstract seems odd and \nunnecessary.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c014",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "This is a well-executed multicenter RCT which provides valuable evidence supporting the \nadjunctive use of edaravone dexborneol in the management of acute ischemic stroke in the \nera of reperfusion therapy. This study's large sample size and high retention rate are \nespecially impressive. The methodology of this study is rigorous, and its analysis is thorough \nand appropriate. I recommend the manuscript for acceptance with only a few minor \nsuggestions:",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c015",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Sensitivity Analysis (Results section): \n\nPlease report the p-value for the adjusted OR in the sensitivity analysis (currently OR 1.29, \n95% CI 1.04–1.60) to maintain consistency across reported results.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c016",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Subgroup Interaction (Results and Discussion): \n\nWhile the manuscript states that a significant interaction was observed in the ASPECTS \n(8–10 vs 6–7) and mismatch subgroups, the direction and magnitude of the interaction are \nnot clearly stated in the Results section; please consider explicitly stating these.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c017",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Baseline Characteristics (Table 1): \n\nInclude statistical tests for differences between groups in Table 1. While the text notes that \nbaseline variables were “comparable,” presenting actual p-values provides transparency.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c018",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "eTICI Score as Outcome (optional): \n\nAlthough we are aware that eTICI is not an appropriate outcome in this study, including an \nexploratory analysis using eTICI scores as a (post-hoc) secondary outcome could provide \nvaluable insight. \n\nOverall, this is a timely and clinically relevant contribution to stroke literature. \n\nJose C. Navarro, MD, MSc \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\fAdditional Questions: \n<strong><em>The BMJ</em> uses compulsory open peer review. Your name and institution \nwill be included with your comments when they are sent to the authors. If the manuscript is \naccepted, your review, name and institution will be published alongside the article.</strong> \n\nIf this manuscript is rejected from <em>The BMJ</em>, it may be",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj6-c019",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "First, please revise your paper to respond to all of the comments by the reviewers. Their \nreports are available at the end of this letter. \n\nPlease also respond to these additional comments by the committee: \n\nFrom stats editor:",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c001",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Was any centre-level adjustment made?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c002",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "baseline characteristics should be reported without p-values. \n\nFrom other editors:",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c003",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "It's an impressive trial, but the authors are advised to elaborate on its addition to this \nmeta-analysis: Non-invasive high-frequency oscillatory ventilation (NHFOV) versus nasal \ncontinuous positive airway pressure (NCPAP) for preterm infants: a systematic review and \nmeta-analysis. Arch Dis Child Fetal Neonatal Ed. 2024 Jun 19;109(4):397-404. \nhttps://pubmed.ncbi.nlm.nih.gov/38228382/",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c004",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The authors target for a 15% absolute reduction for primary outcome overall, and \nachieved 12%. Does this make it a negative trial? The point estimate of the meta-analysis \nwas RR 0.45, seems like a much larger effect size. It would be good to see a discussion.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c005",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The trial is not blinded and the primary outcome is a subjective clinician judgement of \ndeciding to intubate yet the reasons for intubation -the more important outcome - don't \n\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n\fappear to differ between the groups. So why were there more patients intubated in control \ngroup? The introduction states that proper ventilatory support improves survival yet this was \nnot part of the endpoint. In the end, it’s hard to interpret what this means - effect on clinician \ndecision making in a non-blinded trial but no effect on what matters to patients.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c006",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Table 1, baseline characteristics – number of infants in the 24-26 week GA category is \nactually quite small with a large difference between the intervention and control groups. May \ncall into question the reliability of the results for this group.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c007",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Point to clarify – inclusion criteria includes ‘pre-randomization support with NCPAP, set at \n6 cm H2O of positive end-expiratory pressure (PEEP)’ however they later note that ‘In the \ndelivery room, all eligible spontaneously breathing infants were initially supported with nasal \ncontinuous positive airway pressure (NCPAP) at 6–8 cm H2O’ – have those with initial \nNCPAP settings in the delivery room greater than 6cmH2O therefore been excluded from the \ntrial? If so, then why?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c008",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Please revise the data sharing statement, according to the email communication with the \nhandling editor.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c009",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Please note and comply with our new code sharing policy: \nFor all research papers submitted on or after 1 May 2024, The BMJ requires submission of \ncode used to analyse the data and produce results. We will not have a formal code review \nprocess, but code will be available for scrutiny by editors and readers if needed. \nThe code must be included as a supplemental file and ideally deposited in a perpetual open \ncode database such as Github, Gitlab, OSF, or Zenodo. For Git repositories, please include \nthe commit ID. Analysis code should be machine readable with proper annotation to explain \nthe intention or purpose of the code to a human reader. It should be uploaded in the \nstandard format for the software used, or in a simple text file. \nPlease see more details here: \nhttps://www.bmj.com/about-bmj/resources-authors/article-types",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c010",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "A “Patient and Public Involvement” section appears to be missing. It is unfortunate \npatients, advocacy groups and the public were not involved. Please add it to the end of the \n“Methods” section, as this is requirement of a BMJ publication: \nPlease share the barriers you faced to PPI. Methods include why or why we do not take a \nparticular action and the circumstances as this makes research more replicable. For \nexample, there was no funding available or set aside for PPI, the team was not trained to \nwork with the public, the data and place where the research took place were restricted and \nwe lacked the permissions to engage them, the study was initiated before PPI was common, \netc., \nPlease add the reason(s) for not involving members of the public in your own words (e.g.) \nfunding or training restrictions, access to software,  also it may be that speaking to patients \ninspired this review if this was the case it is fine to add that although there was no direct PPI \nin this paper due to____we did speak to patients about the study and we asked a member of \nthe public to read our manuscript after submission.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c011",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The authors specifically state “no dissemination of results directly to study participants is \nplanned”, which is unusual. Please explain why and revise the Dissemination Statement \naccordingly.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c012",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "This is an elegantly performed and interesting RCT for which authors should be \ncommended. It adds to our knowledge and is useful to shape future guidelines non the \nsubject. The main strength is the good methodology and the homogenous population of \nextremely preterm babies which are very difficult to study ! I can just add to clarify few points \nmainly on the background and on data presentation. I suggest to publish this if authors can \nreply all the following and provide the requested data and comments:",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c013",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "BACKGROUND. It is unclear why NHFOV should be used for RDS. This is well known \ndisease due to primary surfactant insufficiency and the causal therapy is available. RDS is a \nrelatively mild restrictive disorder, characterised by hypoxia without hypercarbia, that is often \n\"cured\" by CPAP alone and, when this is not enough, reversed by surfactant replacement. \nWhy a technique such as NHFOV should be better than CPAP ? NHFOV eliminates more \neasily CO2 but its retention is not typical of RDS if it is well treated. Authors should add a \ncomment about this and refer to modern data on CO2 during the early phases of RDS (see: \nJ Pediatr. 2023 May;256:44-52.e2. doi: 10.1016/j.jpeds.2022.11.037.)",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c014",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "BACKGROUND. NHFOV has a theoretical risk to delay surfactant administration, if it is \nused as it should be, ie as a real ventilation, that is by increasing mean airway pressure \n(Paw) to obtain alveolar recruitment. Authors did not do this, since the two trials arms were \nset to have the same Paw (this has been criticised in previous NHFOV trials that have not \nfound any advantage in babies after the acute early phase of RDS) but it is safer and wiser \nto have used this here since NHFOV has been applied before surfactant administration, if \nany. \n-Authors should comment about that \n-Authors shall also add the hour of life at which surfactant replacement has been performed \nin the two groups (please add this in Table 3). \n-Authors should also report in table 3 how many surf doses have been administered in the \ntwo arms",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c015",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "BACKGROUND. It is conceivable that NHFOV have helped to diffuse surfactant better \nand so to achieve the results we see, but this is just a hypothesis \n- Authors should report the maximal mean airway pressure (Paw) reached in the two arms \n- Authors should also report the Paw reached every day in the two arms in a dedicated \ngraph. Alternatively a sort of AUC for Paw would be useful",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c016",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "MAJOR ISSUE. The point 3 above will also be useful to explain the data regarding the \nreason for failure. It seems in fact counterintuitive that NHFOV babies fail for hypoxia more \noften (and with similar rate of hypercarbia - Fig.2). Then why NHFOV seemed to work better \nhere? All in all we need a pathobiological plausibility to support the findings and be sure they \nare not just a stat \"anomaly\". We treat an hypoxic respiratory failure but the arm going better \ndoes so with failing patients presenting more hypoxia ? This should be explained and \ncommented in light of the above and also the following: \n- What was the oxygenation in the two arms ? This is instrumental to understand results. \nAuthors shall report the SF ratio or more complex oxygenation metrics for each day (but \nmore granularity would even be better) to understand the effect of NHFOV. If oxygenation is \nimproved then we understand why there is less need for invasive ventilation. \n- Authors should also report PCO2 (capillary or transcutaneous) level for every day in both \narms \n- Authors should also report the use of iNO in the two arms (please add in table 3) as a \nproxy for PPHN diagnosis",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c017",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "DATA- MAJOR. Authors should clarify if all these babies had just RDS or some of them \nhad NARDS. It is unreadable to think that no patient had, for instance, chorioamnionitis, or \ncongenital pneumonia, or early onset sepsis which are common triggers for NARDS. \n- Authors should declare these trigger in Table 1 and declare if any baby had NARDS \naccording to the Montreux definition in the two arms. If the incidence is different then results \nwill need to be adjusted for this variable (diagnosis of NARDS).",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c018",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "DATA- MINOR. How was RDS diagnosed ? Please define it in details (I guess using the \nexclusion criteria of the Montreux definition)",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c019",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "DATA- MINOR. Surfactant reducing has been performed also before 12 hours from the \nfirst one. However the half life of DPPC, ie the main biophysically active surfactant \ncomponent is 10h in babies needing a second dose. This means that some retreatments \nperhaps were likely unnecessary.  This might need an explanation acknowledging it as a \nstudy limitation. Refer to: Intensive Care Med. 2011 Mar;37(3):510-7. doi: \n10.1007/s00134-010-2091-2.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c020",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "MINOR. trauma? maybe this was skin trauma.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c021",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "MINOR. The data also confirms the essential safety of NHFOV about nobody should have \ndoubts anymore (particularly after the NASONE trial). Authors should comment about this \nalso in light of the general tendency in the literature to use higher Paw levels in non invasive \nrespiratory support modes.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c022",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "MINOR. How much time elapsed between the randomisation and the onset of \nintervention \n\nAdditional Questions: \n<strong><em>The BMJ</em> uses compulsory open peer review. Your name and institution \nwill be included with your comments when they are sent to the authors. If the manuscript is \naccepted, your review, name and institution will be published alongside the article.</strong> \n\n \n \n \n \n \n \n \n \n\fIf this manuscript is rejected from <em>The BMJ</em>, it may be",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj7-c023",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "comments by the committee: \n\na) Abstract: the results section lacks numerical data and structure. \nb) Lay summaries are not part of the BMJ manuscript. \nc) Background: The harms of PSA testing are not highlighted. \nd) Data timeliness: Could you include data beyond 2018? \ne) Cohort definition: PSA tests before cohort entry were excluded—how does this impact \nfindings? \nf) Exclusion of men with prostate cancer at baseline: Table 1 suggests 8.6%–10.2% had a \nprostate cancer diagnosis at baseline—clarification needed. \ng) Interpretation of PSA retesting: Confusion in the results section regarding PSA testing \ntrends above NICE guidelines values —should “PSA retesting” be specified instead? \nh) Follow-up duration: Median follow-up is significantly shorter for the overall cohort (5.9 \nyears) than for those with ≥1 (14.3 years) or ≥2 (16.4 years) tests—why? \ni) Table 4 calculations: Months need clarification how these were calculated \nj) The section on the celebrities is quite speculative, you might need to tone it down from the \ncausal language. \nk) Why “shared decision making” is in quotes? This might be perceived as a negative \ninnuendo regarding SDM, and it seems that you are critical of the policy, not SDM. See: \nhttps://www.bmj.com/content/381/bmj-2022-071082  \nl) Are the calculations presented in the last paragraph from another study? It is not adequate \nto present results in the discussion. \nm) There is no comparison to studies in other countries, and the discussion seems to be \nUK-focused, please consider the international landscape. \n\n<strong>Statistical considerations:</strong>",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c001",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The study period is said to have been 2000-2018. However, the protocol (cited as ref 16) \nrefers to patients registered in CPRD between 2000 and 2019. Why the discrepancy?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c002",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "It is unclear why ‘prostate cancer diagnosis’ is listed as a baseline characteristic in Table 1 \ngiven that this was one of the exclusion criteria. Also, why is it included as a predictor in the \nregression models?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c003",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The PSA retesting interval analysis is restricted to those with at least three PSA tests \nduring the study period (with the last test not included in the analysis). However, is there a \nrisk of bias here, due to censoring, towards those with more frequent testing? That is, the \nestimated retesting interval will be shorter than the actual interval for the population?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c004",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "In the presentation of results, it would seem more appropriate to present p-values by \npredictor, and not by predictor category.",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c005",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The actual reason for testing is surely of importance here. Could testing be influenced by \nspecific GP practice guidelines?",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c006",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The manuscript benefits from the strength of a very large dataset and robust statistical \nanalyses. It is commendable that a patient advisory group was consulted during the \nmanuscript preparation, which greatly enhances its relevance and impact. \n\nThe manuscript reporting could be further strengthened by addressing the following points:",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c007",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The objective and hypothesis of the study would benefit from being explicitly stated to \nenhance clarity for the reader.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c008",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "As non-UK-based readers may not be familiar with NICE NG12 guidelines, a brief \nexplanation would be helpful.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c009",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "For non-UK readers, it would be helpful to mention what NICE guidelines recommend \nregarding age thresholds for starting and stopping screening, as well as rescreening \nintervals for opportunistic PSA testing. Indicating whether such testing is encouraged or \ndiscouraged, along with age-specific ranges, would provide additional context.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c010",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The conclusion references an “organised risk-adapted PSA testing strategy,” but this is \nnot clearly linked to the stated objectives or explained in the analysis. Currently, the testing \npatterns analyzed are presented without sufficient context, making it difficult for readers to \nconnect the findings to this strategy.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c011",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The implications of the findings for future research and clinical practice would benefit from \nelaboration. For instance, are the observed testing rates concordant with existing \nguidelines? Are men given the opportunity to make informed choices regarding PSA testing \nas part of shared decision-making?",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c012",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "In the Abstract, include specific details on how socioeconomic status (SES) factors are \nassociated with PSA testing. Currently, this is mentioned only generally, leaving readers \nunable to discern disparities or specific trends.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c013",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The manuscript mentions an “urgent need for research to determine appropriate \nevidence-based PSA retesting intervals.” Several guidelines (e.g., EAU, AUA, NCCN) \nalready recommend evidence-based intervals based on factors such as age, health, and \nprior PSA levels. These guidelines could be reviewed and cited, when applicable.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c014",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The term “univariable” should be corrected to “univariate,” while “multivariable” is correct \nas is.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c015",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The finding regarding increased PSA testing rates following public disclosures by British \nmedia personalities is interesting, as mentioned in the Discussion. It parallels the “Angelina \nJolie effect”, another well-documented phenomenon, of increased awareness and uptake of \ngenetic testing and preventive surgeries among women at increased risk of breast cancer.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c016",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Prostate cancer is often asymptomatic, and the absence of symptoms indicate increased \nrisk. In contrast, symptoms are more commonly associated with BPH or prostatitis. The \nmanuscript’s framing of symptomatic PSA testing as preferred may stem from UK-specific \nguidelines, but this could be clarified for non-UK readers. Shared decision-making in the \ncontext of asymptomatic testing is not inherently problematic, but rather encouraged by \nmany other guidelines, and could be presented in a more balanced manner.",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c017",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "The manuscript contains numerous tables and figures. Consider centralizing the main \nfindings in 1–2 key figures and 1–2 essential tables, with the remaining details moved to \nsupplementary material. For instance, the coding details for diagnoses and race/ethnicity \ndoes not have to be included, unless journal requirements dictate otherwise. \n\nAdditional Questions: \n<strong><em>The BMJ</em> uses compulsory open peer review. Your name and institution \nwill be included with your comments when they are sent to the authors. If the manuscript is \naccepted, your review, name and institution will be published alongside the article.</strong> \n\nIf this manuscript is rejected from <em>The BMJ</em>, it may be",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj8-c018",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "comments by the committee: \n\nEditorial comments: \na) The abstract does not comply with PRISMA 2020. b) There is little numerical data in the \nabstract to understand the characteristics of the tools (discrimination and calibration). c) The \nresults in the abstract do not provide an overview of the cancers covered or where the \nHFA-ICOS has been validated (which cancers). \nd) Introduction: you mention the European society's recommendation; how about other \nsocieties? (international perspective) \ne) Methods: you also need to follow PRISMA 2020 in addition to the TRIPOD extension. \nf) Methods: was the search strategy peer-reviewed? (you mention PRISMA-S; make sure to \nreport all items) \ng) Why did you restrict to three predictors and then two for those validated? Those with two \nwithout extensive validation may be validated in the future. \nh) Results: both in the main text and abstract, it might be more appropriate to report the \nresults for children and adults separately, as they are clinically diverse populations with \ndifferent baseline risks and cancer epidemiology. \ni) Results: both in the main text and the abstract, it is not clear that within the validation of \nHFA-ICOS, the best one is for anthracyclines. \nj) Results: The timeframe prediction is unclear, particularly if it is different between children \nand adults (as studies on children were done in survivors).",
+    "source_section": "committee",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj9-c001",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Well researched and well written review",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj9-c002",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "Additional Questions: <strong><em>The BMJ</em> uses compulsory open peer review. Your name and institution will be included with your comments when they are sent to the authors. If the manuscript is accepted, your review, name and institution will be published alongside the article.</strong>",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj9-c003",
+    "source_type": "bmj"
+  },
+  {
+    "comment_text": "If this manuscript is rejected from <em>The BMJ</em>, it may be",
+    "source_section": "reviewer_1",
+    "severity": null,
+    "category": null,
+    "comment_id": "bmj-bmj9-c004",
+    "source_type": "bmj"
+  }
+]
