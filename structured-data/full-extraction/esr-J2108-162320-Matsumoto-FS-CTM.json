@@ -1,0 +1,70 @@
+{
+  "id": "esr-J2108-162320-Matsumoto-FS-CTM",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "ALDH2 rs671 variant allele is associated with higher energy intake in older  Japanese adults with habitual drinking",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "Add the information described above to the introduction to help readers not in the immediate field to understand the public health or clinical importance of this issue.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2108-162320-Matsumoto-FS-CTM-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Add the information described above to statistical analysis section so that a capable researcher can reproduce the analysis.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2108-162320-Matsumoto-FS-CTM-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Compare the demographic characteristics of the sample to the demographic characteristics of adults in this age range in Saga prefecture. If this is not possible, add this limitation to the discussion section.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2108-162320-Matsumoto-FS-CTM-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please make the suggested change to the title of the manuscript.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2108-162320-Matsumoto-FS-CTM-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Add the percentage of the Japanese adult population who routinely consumes alcohol to the introduction.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2108-162320-Matsumoto-FS-CTM-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Describe the \"flushing response\" for readers who are not in the immediate field.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2108-162320-Matsumoto-FS-CTM-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please make the range of values on the y-axes the same for all of the panels in Figures 1, S1, and S2.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2108-162320-Matsumoto-FS-CTM-c007",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Karyn Heavner, PhD",
+    "field": null
+  }
+}

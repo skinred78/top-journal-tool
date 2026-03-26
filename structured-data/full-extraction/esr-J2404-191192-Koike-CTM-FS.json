@@ -1,0 +1,230 @@
+{
+  "id": "esr-J2404-191192-Koike-CTM-FS",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Clinical significance of intracerebral multiple SWI low signal intensities in patients with sepsis",
+    "text": "Clinical significance of intracerebral multiple SWI low signal intensities in patients with sepsis\n\nOriginal article\n\nSummary statement\nMSLSI is not rare in patients with sepsis and correlates with severity of sepsis.\n\nKey Results\nTo the non-MSLSI group, the MSLSI group had higher values of SOFA score, procalcitonin, FDP, D-dimer, PT-INR and lower values of GCS, and higher rates of bacteremia and DIC. The MSLSI score correlated with procalcitonin and GCS. MSLSI in some cases changed in a short period, and this may suggest that MSLSI show not only microbleeds into the brain parenchyma but also intravascular microthrombi with DIC.\n\n\n\nAbstract\nBackground\nSepsis associated encephalopathy can occur intracerebral multiple microbleeds, and SWI (susceptibility-weighted imaging), one of MRI sequences is sensitive in detecting hemorrhagic lesions. However, there are few reports of sepsis associated encephalopathy with multiple mirobleeds, and the clinical significance has been unknown.\nPurpose\nTo detect intracranial multiple microbleeds in patients with sepsis by using SWI and evaluate clinical significance of those.\nMethods\nThis study was retrospective. We evaluated patients with sepsis underwent brain MRI with SWI sequence in our hospital from August 2009 to February 2024. 107 patients were included in the analyses. Patients comprised a non-multiple SWI low signal intensities (MSLSI) group (n = 89) and a MSLSI group (n = 18). MSLSI were scored on the basis of the MRI findings, as follows: Location (subcortical, anterior or posterior circulation of cerebral white matter, basal ganglia, corpus callosum, brainstem, and cerebellum) and Number (0: 0 point; 1～5: 1 point; 6～10: 2 points; >10: 3 points).\nResults\nCompared with the non-MSLSI group, the MSLSI group had higher rates of bacteremia (P = 0.007), diffuse intravascular coagulation (<0.001) and higher values of procalcitonin (P < 0.001). We also found significant differences in Glasgow Coma Scale (P < 0.001), fibrinogen degradation products (P < 0.001), D-dimer (P < 0.001), prothrombin time international normalized ratio (P < 0.001) and Sequential organ failure assessment score (P < 0.001) between those groups. The SWI score was significantly correlated with Glasgow Coma Scale (R = -0.5942, p = 0.0093) and procalcitonin (R = 0.5094, p = 0.0308).\nConclusion\nIntracerebral MSLSI correlated with the severity of sepsis and the level of consciousness.\n\nKeywords\nMagnetic resonance imaging; Susceptibility weighted imaging; Microbleeds; Encephalopathy; Sepsis; Diffuse intravascular coagulation\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIntroduction\nSepsis is a life-threating organ dysfunction and can lead to consciousness disorder due to sepsis associated encephalopathy (SAE) (1).\nSAE occurs in cases involving extracranial sepsis and manifests as diffuse cerebral dysfunction (1). Brain MRI (magnetic resonance imaging) can show abnormal signal intensities in the white matter, edema, and atrophy in SAE (2). The pathophysiology of SAE has not been established, but one study reported that cerebral changes associated with sepsis showed cerebral ischemia, hemorrhages and micro abscesses (3). SWI (susceptibility-weighted imaging) has been reported as one of useful MRI sequences in detecting size, number, volume, and distribution of hemorrhagic lesions and these hemorrhagic lesions are showed as low signal intensities (4, 5). However, there has been few reports about SAE with hemorrhagic lesions evaluated by SWI (6, 7), and the clinical significance is unclear. We hypothesized that SAE with hemorrhagic lesions associated with the severity of sepsis and consciousness disorder in patients with sepsis.\nTherefore, the objective of this study was to examine differences in patient characteristics between patients with vs without multiple SWI low signal intensities (MSLSI). We also scored MSLSI on the basis of location and number in the MSLSI group, and investigated the correlation between the score and the severity of sepsis.\n\nMaterial and methods\nPatient Population\nOur institutional review board approved this study and waived the need for written informed consent because of the retrospective study design. From August 2009 to February 2024, 150 consecutive patients were diagnosed as having sepsis on clinical and standard laboratory tests and underwent brain MRI in our hospital for the first time. All patients were diagnosed as having sepsis using standard criteria (8). They were ineligible to participate in this study if they had acute cerebral infarction, acute intracerebral hemorrhage, brain tumor, encephalitis, infectious endocarditis, and recent trauma because acute cerebral infarction, acute intracerebral hemorrhage, brain tumor, and encephalitis can cause consciousness disorder and infectious endocarditis and recent trauma that cause diffuse axonal injury or fat embolism can lead to intracerebral multiple SWI low signal intensities (9, 10, 11).\nFinally, a total of 107 patients (68 men [63.6%] and 39 women [36.4%]; mean age [SD]: 63.7 years [13.6]) were included in the final cohort (Fig. 1).\nAll of these patients were identified in a retrospective review of medical records performed at a single medical institution. Body temperature (BT), glasgow coma scale (GCS), arterial blood oxygen pressure (PaO2) / fraction of inspiratory oxygen (FIO2), and blood pressure (BP) were evaluated on the day of the MRI scan. On the other hand, laboratory date (bilirubin (Bil), creatinine (Cre), platelet (Plt), bacteremia, fibrinogen degradation products (FDP), D-dimer, prothrombin time-international normalized ratio (PT-INR), and procalcitonin) was used within one week before the MRI scan. Sequential organ failure assessment (SOFA) score was calculated on these data (8). Diffuse intravascular coagulation (DIC) was also determined using standard criteria (12).\nAmong the 107 patients, 18 patients (16.8%) had MSLSI, and 89 patients (83.1%) had no MSLSI on MRI. Clinical causes of sepsis included bacteremia in 46 patients, urinary tract infection in 18 patients, infectious spondylitis in 10 patients, pneumonia in 8 patients, biliary tract infection in 5 patients, peritonitis in 3 patients, device infection in 4 patients, meningitis in 4 patients, cellulitis in 3 patients, mediastinitis in 2 patients, and infectious arthritis in 2 patients. Nine (19.6%) of 46 patients with bacteremia, 1 (10%) of 10 patients with infectious spondylitis, 1 (20%) of 5 patients with biliary tract infection, 3 (75%) of 4 patients with peritonitis, 2 (66.7%) of 3 patients with cellulitis, and 2 (100%) of 2 patients with infectious spondylitis had MSLSI.\nEight of 18 patients in the MSLSI group were followed (mean 211 ± 266.5 days) after they underwent the first MRI.\n\nMRI imaging protocol and processing\nOur hospital has three 3T MRIs, but patients in emergencies or in poor condition undergo by the 1.5T MRI, which is in a location that is easily transportable. Therefore, MRI was performed on a 1.5-T clinical scanner (MAGNETOM Avanto fit, Siemens Healthcare, Germany) with a 20-channel receiver array coil in this study.\nThe MR protocol included an axial T1-weighted spin-echo with repetition time (TR)/ echo time (TE) = 400/13 ms, T2-weighted fast spin-echo with TR/TE = 3500/80 ms, fast fluid-attenuated inversion recovery (TR/inversion time = 8000/2300), 3D SWI, and diffusion weighted imaging (DWI). Findings of sequences other than SWI are not reported in detail in this article, as this study focused on the imaging findings of SWI.\nIn all cases, the SWI sequence was a 3D multi-echo GRE images acquired with TR/TE = 44/35 ms, flip angle = 15°. Using a field of view of 220 × 220 mm, a section thickness of 2.0 mm, and a matrix size of 194 × 352, voxel resolution 0.8 × 0.8 × 3 mm. The total acquisition time for SWI was 3–5 minutes, depending on the number of sections.\n\nImage analysis\nMR images were retrospectively evaluated by two experienced neuroradiologists (with 13 and 28 years of experience in neuroradiology), respectively. The radiologists were unaware of the patients’ clinical data and worked independently. We viewed all slices of axial 3D SWI and assessed how many low signal intensities were present in brain parenchyma. When different findings were obtained, final decisions were reached by consensus between the two radiologists. The diagnosis of MSLSI was made when 10 or more low signal intensities were present in the whole brain parenchyma.\nNext, we also scored MSLSI on the basis of location and number in the MSLSI group, as follows: Location (subcortical, anterior or posterior circulation of cerebral white matter, basal ganglia, corpus callosum, brainstem, and cerebellum) and Number (0: 0 point; 1～5: 1 point; 6～10: 2 points; >10: 3 points). A total score of 0 to 3 points for each of these 7 locations was given to 18 patients in the MSLSI group.\nFollow-up MRI including SWI was performed as needed by doctors in our hospital. We investigated these follow-up SWI and evaluated the changes in MSLSI. Specifically, we compared the previous and current SWI to assess whether MSWLSL decreased, unchanged, or increased.\n\nStatistical analysis\nStatistical analysis was performed using SPSS for Windows version 22.0 (IBM Japan, Tokyo, Japan). We used the D’Agostino–Pearson test to assess the normality of the data, and we presented non-normally distributed variables as the median (range). Quantitative results were expressed as the mean ± SD or median (range), and categorical data were presented as counts and proportions. The range provided in the tables is the min–max range.\nThe patients’ characteristics and laboratory date were analyzed using the Mann–Whitney U test or the chi-square test, as appropriate. Pearson’s correlation coefficients were used to examine correlations between the MSLSI score and the patients’ data (BT, GCS, PaO2 / FIO2, BP, Bil, Cre, Plt, FDP, D-dimer, PT-INR, SOFA score, and procalcitonin).\nIn all tests, a two-sided p value was used, and differences with a p value of < 0.05 were considered statistically significant.\n\nResults\nClinical characteristics and laboratory date in the non- MSLSI and MSLSI groups\nThe patient cohort comprised 89 patients without MSLSI (59 men (66.3%) and 30 women (33.7%); mean age (standard deviation): 65.0 years (13.0)) and 18 patients with MSLSI (9 men (50%) and 9 women (50%); mean age (standard deviation): 57.4 years (15.1)) (Table 1).\nThere was no significant difference between the two groups for age (P = 0.282), sex (P = 0.190), BP (P = 0.927), Bil (P = 0.439), and Plt (P = 0.148). In contrast to the non-MSLSI group, the MSLSI group had higher values of BT (P = 0.024), Cre (P = 0.040), SOFA score (P < 0.001), FDP (P < 0.001), D-dimer (P < 0.001), PT-INR (P < 0.001), procalcitonin (P < 0.001) and lower values of GCS (P < 0.001), PaO2 / FIO2 (P < 0.001) and higher rates of bacteremia (P = 0.007, Odds ratio 8.264 (1.146–59.160)) and DIC (P < 0.001, Odds ratio 1.997 (1.185–3.365)).\n\nLocation, number, and total score of MSLSI\nTable 2 shows the MSLSI findings of each of the 18 patients in the MSLSL group. The highest total score, 21 points, was the most common with 10 patients. Regarding the remaining patients, 1 patient scored 20 points, 2 patients scored 17 points, 1 patient scored 16 points, 1 patient scored 15 points, 1 patient scored 9 points, 1 patient scored 8 points, and 1 patient scored 3 points. These MSLSI cannot be detected by any sequence including DWI other than SWI.\nFig. 2 shows SWI in a representative case (Case 7) in the patient with 21 points. On the other hand, Fig. 3 shows SWI in a representative case (Case 17) in the patient with 17 points.\n\nCorrelations between MSLSI score and patients’ data\nThe MSLSI score was significantly negatively correlated with GCS (R = -0.5942, p = 0.0093) and was significantly positively correlated with procalcitonin (R = 0.5094, p = 0.0308). In contrast, the MSLSI score was not significantly correlated with BT, PaO2 / FIO2, BP, Bil, Cre, Plt, FDP, D-dimer, PT-INR, and SOFA score. (R = -0.02368, p = 0.9257; R = -0.04181, p = 0.8691; R=-0.3256, p = 0.1873; R=0.3325, p = 0.1776; R=0.1250, p = 0.6211; R=0.2279, p = 0.3630; R=-0.1570, p = 0.5339; R=0.0236, p = 0.9273; R=-0.1432, p = 0.5707; R=0.4250, p = 0.0787, respectively) (Fig. 4)\n\nChanges in MSLSI on follow-up MRI\nEight of 18 patients in the MSLSI were followed by MRI (mean duration: 211 ± 266.5 days; range 7–641 days; frequency 1–5 times) after they underwent the first MRI. One patient's (Case 1) MSLSI decreased 14 days after the initial MRI and increased13 days later (Fig. 5). Two patient's (Case 2 and 18) MSLSI decreased, two patient's (Case 10 and 11) MSLSI decreased and did not change, and three patient 's (Case 3, 9, and 13) MSLSI did not change during follow up period (Table 3).\n\nDiscussion\n70% of patients with bacteremia have neurological symptoms ranging from lethargy to coma (13), and approximately half (46%) of patients with bacteremia have SAE (14). SAE is thought to be the most common cause of encephalopathy in the medical intensive care unit (15).\nIn sepsis, activation of the coagulation system is common and can lead DIC, which is associated with hemorrhage (16). The pathophysiology is thought to hemorrhage, neuronal cell loss, and inflammatory cell migration due to blood–brain barrier leakage. Also, a hypercoagulability syndrome with disseminated intravascular coagulation presenting as DIC with multiple fibrinous microthrombi was found. (3).\nBrain MRI can show multiple ischemic strokes, white matter lesions, edema, and atrophy in patients with SAE (2, 17). However, there have been only two case reports of MRI related to hemorrhage with SAE (6, 7). SWI is a novel MR technique that detects the magnetic susceptibility differences of various tissues, such as hemorrhage (4, 5).\nIn this study, 18 (16.8%) of 107 patients with sepsis had MSLSI. Notably, a significantly higher rate of bacteremia was observed in the MSLSI group compared with the non-MSLSI group. Procalcitonin reflects a severity of sepsis (18), and a significantly higher values of that was also observed in the MSLSI group compared with the non-MSLSI group. There was a significant difference in BT, Cre, PaO2 / FIO2, GCS, and SOFA score between two groups. The MSLSI score was significantly negatively correlated with GCS and was significantly positively correlated with procalcitonin. These suggested that the severity of sepsis correlated with the amount of intracerebral MSLSI.\nMoreover, these MSLSI may cause consciousness disorder.\nMSLSI were very minute and many throughout the brain in this study. There are a few studies correlating intracerebral microbleeds with infective endocarditis (9\n). Histopathological analysis of these microbleeds shows focal hemosiderin deposition and infectious aneurysms. Size of these microbleeds was < 5mm, which was larger compared to the size of MSLSI in this study. To our knowledge, there are no reports about the changes of intracerebral microbleeds in patients with sepsis. Interestingly, in some cases, MSLSI decreased or increased in a short period. To the non-MSLSI group, the MSLSI group had higher rates of DIC. Therefore, we speculated that some of MSLSI show focal hemosiderin deposition with microbleeds into the brain parenchyma, but especially MSLSI that changed in a short period may indicate multiple intravascular fibrinous microthrombi with DIC because thrombi in arteries and veins can also show low signal intensity on SWI. (5, 19, 20, 21).\nThe results of this study are clinically important for clinicians and radiologists who encounter patients with sepsis because they often undergo brain MRI as a search for causes of consciousness disorder. We can detect MSLSL as a cause of consciousness disorder, but we may miss the cause if we do not understand MSLSL because MSLSL are so small and they cannot be pointed out by sequences other than SWI. However, changes in MSLSL by treatment for sepsis are unknown, and it is necessary to accumulate and study further cases.\n\nLimitations\nThis study has several limitations. Firstly, this study included patients with sepsis from a single institution; therefore, the study lacked an external validation cohort. Additionally, the study focused on patients with sepsis who had underwent brain MRI, which was biased. Secondly, the MSLSL score was performed based on visual assessments, and no quantitative evaluations based on SWI. This might affect comparisons with results from other institutions. Finally, pathological proof of intracerebral MSLSL in patients with sepsis was not obtained in this study.\n\nConclusions\nIntracerebral MSLSL with sepsis is not rare. MSLSI correlated with the severity of sepsis and may cause consciousness disorder in patients with sepsis.\n\n\n\n\n\n\n\n\n\n\nReferences\nGofton TE, Young GB. Sepsis-associated encephalopathy. Nat Rev Neurol. 2012;8(10):557-566\nStubbs DJ, Yamamoto AK, Menon DK. Imaging in sepsis-associated encephalopathy–insights and opportunities. Nat Rev Neurol. 2013;9(10):551-561.\nSharshar, T. et al. The neuropathology of septic shock. Brain Pathol. 14, 21–33 (2004)\nHaacke EM, Mittal S, Wu Z, et al. Susceptibility-weighted imaging: technical aspects and clinical applications, part 1.AJNR Am J Neuroradiol 2009;30:19 –30\nMittal S, Wu Z, Neelavalli J, et al. Susceptibility-weighted imaging: technical aspects and clinical applications, part 2. AJNR Am J Neuroradiol 2009;30:232–52\nShindo A, Suzuki K, Iwashita Y, Tomimoto H. Sepsis-Associated Encephalopathy with Multiple Microbleeds in Cerebral White Matter. Am J Med. 2018 Jul;131(7):e297-e298.\nCorrêa DG, Cruz Júnior LC, Bahia PR, Gasparetto EL. Intracerebral microbleeds in sepsis: susceptibility-weighted MR imaging findings. Arq Neuropsiquiatr. 2012 Nov;70(11):903-4\nVincent JL, Moreno R, Takala J, Willatts S, De Mendonca A, Bruining H, et al. The SOFA (Sepsis-related organ failure assessment) score to describe organ dysfunction/failure. On behalf of the working group on Sepsis-related problems of the European Society of Intensive Care Medicine. Intensive Care Med. 1996;22(7):707–710.\nKlein I, Iung B, Labreuche J, et al. Cerebral microbleeds are frequent in infective endocarditis: a case-control study. Stroke 2009;40:3461-3465.\nTong KA, Ashwal S, Holshouser BA, Shutter LA, Herigault G, Haacke EM, Kido DK. Hemorrhagic shearing lesions in children and adolescents with posttraumatic diffuse axonal injury: improved detection and initial results. Radiology. 2003 May;227(2):332-9.\nZaitsu Y, Terae S, Kudo K, Tha KK, Hayakawa M, Fujima N, Yoshida D, Tsukahara A, Shirato H. Susceptibility-weighted imaging of cerebral fat embolism. J Comput Assist Tomogr. 2010 Jan;34(1):107-12.\nTaylor FB Jr, Toh CH, Hoots WK, et al: Towards definition, clinical and laboratory criteria, and a scoring system for disseminated intravascular coagulation. Thromb Haemost. 2001; 86: 1327-30\nBolton, C. F., Young, G. B. & Zochodne, D. W. The neurological complications of sepsis. Ann. Neurol. 33, 94–100 (1993).\nYoung, G. B. et al. The encephalopathy associated with septic illness. Clin. Invest. Med. 13, 297–304 (1990)\nBleck, T. P. et al. Neurologic complications of critical medical illnesses. Crit. Care Med. 21, 98–103 (1993).\nAbraham E, Reinhart K, Opal S. , et al; OPTIMIST Trial Study Group. Efficacy and safety of tifacogin (recombinant tissue factor pathway inhibitor) in severe sepsis: a randomized controlled trial. JAMA 2003; 290 (02) 238-247\nSharshar, T. et al. Brain lesions in septic shock: a magnetic resonance imaging study. Intensive Care Med. 33, 798–806 (2007)\nVelissaris D, Zareifopoulos N, Lagadinou M, Platanaki C, Tsiotsios K, Stavridis EL, Kasartzian DI, Pierrakos C, Karamouzos V. Procalcitonin and sepsis in the Emergency Department: an update. Eur Rev Med Pharmacol Sci. 2021 Jan;25(1):466-479.\nHermier M, Nighoghossian N. Contribution of susceptibility weighted imaging to acute stroke assessment. Stroke 2004; 35: 1989–1994.\nNagao T, Ida M, Motoyoshi K, et al.. Usefulness of susceptibility-weighted imaging (SWI) for patients with acute ischemic stroke. Jpn J Stroke 2006; 28: 514–518.\nSingh R, Cope WP, Zhou Z, et al. Isolated cortical vein thrombosis: case series. J Neurosurg. 2015;123(2):427–433\n\n\nTables\nTable 1 Clinical characteristics in the non-MSLS and MSLS groups (n=107)\nTable 2 Location, number, and total score of MSLSI in the MSLSI group (n=18)\nTable 3 Changes in MSLSI on follow-up MRI (n=8)\n\n\nFigure legends\nFigure 1 Flowchart showing the patient selection\nFigure 2 SWI for a 64-year-old woman with sepsis due to bacteremia with MSLSI score 21. Her GCS was 10, SOFA score was 8, and procalcitonin was >100.\nMSLSI were detected throughout the brain (white arrows). They recognized 10 or more in all 7 locations, and total score was 21.\nSWI, susceptibility-weighted imaging; MSLSI, multiple SWI low signal intensities; GCS, glasgow coma scale; SOFA, Sequential organ failure assessment\nFigure. 3 SWI for a 53-year-old woman with sepsis due to infectious arthritis\nwith MSLSI score 17. Her GCS was 13, SOFA score was 4, and procalcitonin\nwas 48.3.\nMSLSI were detected throughout the brain (white arrows). However, they were few in the corpus callosum and basal ganglia (white arrow heads), and were evaluated to be between 1 and 5. In other positions, the number of them was determined to be 10 or more, resulting in total score of 17.\nSWI, susceptibility-weighted imaging; MSLSI, multiple SWI low signal intensities; GCS, glasgow coma scale; SOFA, Sequential organ failure assessment\nFigure. 4 Correlations between MSLSI score and patients’ data\n(a) Correlation between MSLSI score and GCS; MSLSI score was significantly negatively correlated with GCS (R = -0.5942, p = 0.0093). (b) Correlation between MSLSI score and procalcitonin; MSLSI score was significantly positively correlated with procalcitonin (R = 0.5094, p = 0.0308). (c) Correlation between MSLSI score and BT; MSLSI score was not significantly positively correlated with BT (R= -0.02368, p = 0.9257). (d) Correlation between MSLSI score and PaO2 / FIO2; MSLSI score was not significantly positively correlated with PaO2 / FIO2 (R= -0.04181, p = 0.8691). (e) Correlation between MSLSI score and BP; MSLSI score was not significantly positively correlated with BP (R= -0.3256, p = 0.1873). (f) Correlation between MSLSI score and Bil; MSLSI score was not significantly positively correlated with Bil (R= 0.3325, p = 0.1776). (g) Correlation between MSLSI score and Cre; MSLSI score was not significantly positively correlated with Cre (R= 0.1250, p = 0.6211). (h) Correlation between MSLSI score and Plt; MSLSI score was not significantly positively correlated with Plt (R= 0.2279, p = 0.3630). (i) Correlation between MSLSI score and SOFA score; MSLSI score was not significantly positively correlated with SOFA score (R= 0.4250, p = 0.0787). (j) Correlation between MSLSI score and FDP; MSLSI score was not significantly positively correlated with FDP (R= -0.1570, p = 0.5339). (k) Correlation between MSLSI score and D-dimer; MSLSI score was not significantly positively correlated with D-dimer (R= 0.0236, p = 0.9273). (l) Correlation between MSLSI score and PT-INR; MSLSI score was not significantly positively correlated with PT-INR (R= -0.1432, p = 0.5707).\nSWI, susceptibility-weighted imaging; MSLSI, multiple SWI low signal intensities; GCS, glasgow coma scale; BT, body temperature; PaO2, arterial blood oxygen pressure; FIO2, fraction of inspiratory oxygen; BP, blood pressure; Bil, bilirubin; Cre, creatinine; Plt, platelet; SOFA, Sequential organ failure assessment; FDP, fibrinogen degradation products; PT-INR, prothrombin time-international normalized ratio\nFigure. 5 SWI for a 55-year-old woman with sepsis and DIC due to cellulitis with MSLSI score 21. Her GCS was 8, SOFA score was 15, and procalcitonin\nwas > 100.\n(a) First MRI (b) follow up MRI 14 days after the first MRI (c) follow up MRI 13 days after the first follow up MRI\nMSLSI totally decreased in the follow up MRI compared to the first MRI. However, MSLSI totally increased in second follow up MRI compared to the first follow up MRI.\nSWI, susceptibility-weighted imaging; MSLSI, multiple SWI low signal intensities; DIC, diffuse intravascular coagulation; GCS, glasgow coma scale; SOFA, Sequential organ failure assessment"
+  },
+  "comments": [
+    {
+      "comment_text": "Please consider expanding SWI to ‘susceptibility-weighted imaging’ in your title.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider including the term ‘magnetic resonance imaging’ (or MRI) in your title for the benefit of general readers.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider clarifying that the sepsis referred to in the title is extracerebral.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention that sepsis is the result of a dysregulated host response to infection in your introductory definition.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention that sepsis associated encephalopathy (SAE) is characterized by the absence of clinical or laboratory evidence of direct brain infection or other types of encephalopathy.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider including a brief introductory description of susceptibility-weighted imaging.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your study aim, please mention that your study was conducted in patients with extracranial sepsis.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain why the patients with sepsis included in your study underwent brain MRI.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please list all the parameters on which the SOFA score is based as readers may not know or may need to be reminded of the details.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include mean arterial pressure/use of vasopressors in your data as it is essential to calculate the SOFA score.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain the implications of 10 MSLSI as an inclusion criterion rather than a ‘diagnosis’.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain whether the MSLSI count was based on previous research and include a citation if available.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain the logic behind scoring separately for each location and tallying the score rather than tallying all MSLSI individually.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide a reference for this scoring system, if available.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c014",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please use ‘Glasgow Coma Scale’ when referring to the scoring tool and ‘Glasgow Coma Score’ when referring to an individual patient’s scored value.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c015",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please correct all instances of MSLSL and MSLS to MSLSI throughout your manuscript.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c016",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In Table 1, please include ‘use of vasopressors’ (even if nil) as this is integral to the SOFA score.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c017",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In Table 1, please replace the variable ‘BP’ with ‘MAP’ (expanded to Mean Arterial Pressure in the footnotes).",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c018",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please withdraw or moderate any claims that MSLSI causes consciousness disorder in your discussion and also in your Conclusion.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c019",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain the study limitations regarding case selection and the scoring system in your methodology section.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c020",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rewrite your conclusion to align with your study design and findings.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c021",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please delete mention of the 3T MRI scanners as they were not part of your study.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c022",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please capitalize ‘Fit’ in the proprietary name of the MRI scanner.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c023",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand ‘GRE’ to ‘gradient recalled echo’ on first mention.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c024",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please capitalize the expansion of GCS – ‘Glasgow Coma Scale’ – as it is a proper noun.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c025",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider re-formatting Figure 1 (case selection flowchart) for increased clarity.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c026",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please note that FIO2 is expanded as fraction of inspired oxygen.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2404-191192-Koike-CTM-FS-c027",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Sushil Dawka, MBBS MS",
+    "field": null
+  }
+}

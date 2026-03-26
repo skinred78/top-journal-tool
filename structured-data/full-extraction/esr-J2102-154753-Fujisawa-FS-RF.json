@@ -1,0 +1,62 @@
+{
+  "id": "esr-J2102-154753-Fujisawa-FS-RF",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Maternal undernutrition induces lowered sperm count of the offspring  associated with attenuated fetal testosterone production in mouse",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "Remove the statement that AGD is shorter in R-offspring.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154753-Fujisawa-FS-RF-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Add a paragraph discussing temporal changes in the severity of response to undernutrition in E1 and E2 groups.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154753-Fujisawa-FS-RF-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Add more information to the methods so it clearer what was done in the E1 and E2 groups.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154753-Fujisawa-FS-RF-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Separate the discussion of E1 and E2 in the Methods section. Edanz Group – Expert Scientific Review Report",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154753-Fujisawa-FS-RF-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": ", Line 14: The reference provided here [19] is not related to maternal protein restrictions. Please correct.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154753-Fujisawa-FS-RF-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": ", Line 11-13: The 'catch-up' in growth is a very interesting finding. Because this information is split across Table 1 and Fig. 1b it is not evident to the reader. I suggest putting this information from Table 1 into Fig. 1b.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154753-Fujisawa-FS-RF-c006",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Dr Tamara Leahy, PhD",
+    "field": null
+  }
+}

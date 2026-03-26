@@ -1,0 +1,350 @@
+{
+  "id": "esr-J2104-157388-Mori_Rev_b1-FS-RF",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Comparison of postoperative profile of salivary melatonin and sleep disturbance  between Desflurane and Sevoflurane in Patients undergoing total knee  arthroplasty",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "Please follow the journal’s detailed instructions for preparing your abstract.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please reduce the word count of your abstract to under 200 words.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your Abstract, please change ‘shorter extubation’ to ‘early extubation’. In your Abstract, please clarify your statement with regard to maintenance/recovery of circadian rhythm after operation.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your Abstract, please specify that the study aimed to compare (not evaluate) the influence of the two anesthetic agents.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include a brief description of melatonin in your Introduction.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rephrase your statement derived from the research of Meagher DJ et al. to better apply to your study background. Edanz Group – Expert Scientific Review Report",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rewrite the citations from Guo X, et al. (2002) and Scholtens RM, et al. (2017) for accuracy and greater relevance.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please change ‘shorter extubation’ to ‘early extubation’ in your introduction.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify your anesthesiologist allocation to avoid any possibility of bias.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your Methods section, please clarify the distinction between your study objectives and study outcomes.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please correct your citation from Benloucif S, et al. (2008) [reference No.36] relating method of melatonin assay to sampling frequency.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please change all instances of the phrase ‘salivary melatonin secretion’ to ‘salivary melatonin levels’ throughout your manuscript.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain why you preferred salivary assay over plasma levels in your study.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include a brief analysis of xerostomia as a confounding factor.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c014",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your Conclusion (both for the abstract and the main text), please change the phrase ‘salivary melatonin secretion’ to ‘salivary melatonin levels’.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c015",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your Conclusion (both for the abstract and the main text), please change the phrase ‘postoperative circadian rhythm’ to ‘postoperative recovery of circadian rhythm’.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c016",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add the DOI of the articles to the reference list as this is a specific AANA requirement.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c017",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "The authors’ names for reference no. 19 need to be changed to ‘Surname Initial’ format.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c018",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please ensure that references no. 1, 4, 5, 12, 17, 21, 21, 25 31, 36 conform to the AMA rule limiting named authors to six.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c019",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please note that the number 21 is duplicated for two different articles. Correcting this may affect all subsequent reference numbers.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c020",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please note that references 2 and 8 are duplicates, as are references 17 and 36.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c021",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider rearranging the phrases in your title for added clarity.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c022",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please note that generic drug names need not be capitalized.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c023",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "However, please note that your target journal uses title case (all major words capitalized) for article titles though this is not specified in the author’s guidelines. Edanz Group – Expert Scientific Review Report",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c024",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please note that total knee arthroplasty is not a defining characteristic of your study and need not be mentioned in the title if you want to shorten and sharpen it further.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c025",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please standardize your usage to ‘salivary melatonin’ throughout your abstract and manuscript text.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c026",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand ‘POD’ to ‘postoperative day’ on first mention in your Abstract.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c027",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please use the well-defined phrase ‘sleep-wake cycle’ in your Introduction.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c028",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider deleting mention of D group and S group in your methodology.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c029",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please describe the saliva collection method used.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c030",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention the time of day when operation was carried out.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c031",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention whether the patient’s eyes were opaquely covered during anesthesia.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c032",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "If possible, please describe the ambient illumination level (in lux), its color (wavelength) and its variation schedule in the postoperative wards.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c033",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please change ‘postoperative analgesia’ to ‘postoperative pain’ or ‘breakthrough pain’ in the second paragraph of .",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c034",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please correct the spelling of fentanyl in the second paragraph of .",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c035",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand PRE and NMDA on first use in your text.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c036",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention the timepoints as 7:00 hours, 12:00 hours, 18:00 hours and 21:00 hours.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c037",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider replacing ‘sleep(ing) time’ with ‘sleep duration’ in your Results section.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c038",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider breaking your results for fatigue and sleep duration into separate paragraphs.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c039",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please ensure that all abbreviations in your figures are expanded in footnotes.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c040",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In Table 2, please correct the spellings of fentanyl and remifentanil. In the footnotes to Table 3, please correct the spelling of acetaminophen. In Table 3, please consider using ‘usage (times)’ instead of ‘time (times)’. In Table 5, please add a footnote explaining why the first four questions of the St. Mary’s Hospital Sleep Questionnaire do not apply.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c041",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider replacing ‘salivary melatonin concentration’ with ‘salivary melatonin levels’.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157388-Mori_Rev_b1-FS-RF-c042",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Sushil Dawka, MS",
+    "field": null
+  }
+}

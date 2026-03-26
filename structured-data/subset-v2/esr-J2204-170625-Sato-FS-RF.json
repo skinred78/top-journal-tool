@@ -1,0 +1,206 @@
+{
+  "id": "esr-J2204-170625-Sato-FS-RF",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Dear, Editors;",
+    "text": "Dear, Editors;\nEnclosed please find the manuscript entitled:\nBi-directional Right Ventricular Fractional Parameters Derived from 4-chamber Cine MRI : Association with Etiology and Contraction of Diseases involving RV dysfunction.\nMakito Sato, MD PhD  Tomoko Kato, MD PhD  Miyuki Ito, MD, Yoko Watanabe, MD PhD  Junko Ito, MD  Chisato Takamura, MD PhD  M, Masahiro Terashima, MD PhD  for consideration for Scientific Reports.\nUpon acceptance by Scientific Reports, all copyright ownership for the article “Bi-directional Right Ventricular Fractional Parameters Derived from 4-chamber Cine MRI : Association with Etiology and Contraction of Diseases involving RV dysfunction.” is transferred to Scientific Reports. All authors have read and approved this manuscript. We have contributed significantly to and share in the responsibility for the release of any part or all of the material contained within the article noted above. The methods of our study are preliminary approaches. And we expect right ventricular fractional analysis to make progress by the present study.  We have thought submission to  Scientific Reports is suitable because it’s accessibility(open access online) and achievement of reference. We stipulate that 1) the paper is not under consideration elsewhere, 2) none of the paper's contents have been previously published, 3) all authors have read and approved the manuscript, and 4) there is no industry relationship.  We also attest that any human and/or animal studies undertaken as part of the research from which this manuscript was derived are in compliance with regulations of our institution and with generally accepted guidelines governing such work.　The names and contact information of reviewers we consider suitable are as follows.\n・Satoshi Yamada,MD, PhD　timpani.yamada@gmail.com\n（Department of Cardiology, Tokyo Medical University Hachioji Medical Center,Japan)\nDeepak Puri,MD　drdeephearts@gmail.com\n（Director CTVS, Max SuperSpecialty hospital mohali, India)\n\n\nThank you for your review. We corrected the manuscript again and hope our manuscript is suitable for publication in your journal.\nSincerely,\nMakito Sato M.D., PhD.\nDepartment of Cardiology\nCardiovascular Imaging Clinic Iidabashi\n162-0814 Shin-Ogawamachi 1-14, Shinjuku-ku, Tokyo, Japan\nEmail: msato@cviscience.com"
+  },
+  "comments": [
+    {
+      "comment_text": "Please provide basic demographic characteristics (age, sex) of the included patients in the abstract.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please specify the type of study, the setting of the study, and how the patients were selected in the abstract.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please ensure that you present consistent data in different parts of the paper.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add P values where indicated in this report to support the statements.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please move the description of the eligibility criteria to the part where the population is described, and specify the time period in which these consecutive patients were selected as well as  the recruitment center.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify whether the comparison of the T/L ratio among the four groups was also based on ANOVA with post-hoc tests with Bonferroni correction here.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider explaining whether you calculated the sample size required to achieve sufficient power of the study, or provide information about the achieved power of the study or effect size.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify for what you used the Student’s t-test and make sure that you use the suitable statistical tests.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please specify how the normality of distribution was verified, and specify whether the P values were two-tailed.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clearly describe all the variables used in this study, including categorical (nominal) variables, in the methods.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please justify the differences in the sampling intervals between the four groups.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please specify the P values for the results of the regression analysis.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Specify in the methods how the variables were chosen for inclusion into the multivariate regression model and clarify the types of regression analysis in the methods section. Moreover, describe in the methods how you calculated intra- and interobserver reproducibility.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider consulting some of the suggested references to further enrich the discussions ection.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c014",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider revising the title as suggested.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c015",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please define the abbreviations at first mention.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c016",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider providing some information on what is known about the contraction patterns of the RV to provide a better justification for your study and demonstrate the degree of novelty more clearly.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c017",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider moving Figure 1 to the methods section or where appropriate, or better justify the citation of the figure in the text of the introduction.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c018",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please use the correct anatomical terminology.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c019",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "I recommend moving the description of the comparisons and tests to the section “Statistical analysis.”",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c020",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider moving the description of “patient enrollment” from the results to the methods section.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c021",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please specify the indications for conducting CMR examination in the control group.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c022",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "I recommend specifying the P values for each of the statements in the results.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c023",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Revise the figure legend of Figure 2 to avoid exact repetition of the same text as in the methods section.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2204-170625-Sato-FS-RF-c024",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Petar Milovanovic, MD, PhD",
+    "field": null
+  }
+}

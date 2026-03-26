@@ -1,0 +1,198 @@
+{
+  "id": "esr-J2504-198633-Tanaka-FS-RF",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "<Running Title>",
+    "text": "<Running Title>\nEpithelioid malignant tumor with features of GLI1 altered sarcomas\n-A case report\n<Authors>\nNoriyuki Tanaka1, Ryu Terauchi2, Eiichi Konishi1,3\n1: Department of Surgical Pathology, Kyoto Prefectural University of Medicine\n2: Department of Orthopedics, Kyoto Prefectural University of Medicine\n3: Department of Pathology, Kyoto Saiseikai Hospital\n<Corresponding author>\nNoriyuki Tanaka MD, PhD\nDepartment of Clinical Pathology\nKyoto Prefectural University Of Medicine\n465 Kajii-cho, Hirokoji-Kawaramachi, Kyoto City, Kyoto Prefecture, 602-8566\nJAPAN\nPhone075-251-5668 FAX 075-251-5677\nE-mail: nntanaka@koto.kpu-m.ac.jp\n<Acknowledgments>\nWe thank Edanz for their superb editing.\n<Declaration of conflicting interests>\nNone to declare.\n<Funding statement>\nNone to declare.\n<Ethical approval and informed consent statement>\nEthical approval was waived by the ethic committee of Kyoto prefectural University Hospital because this is a single case report. Informed consent for publication was obtained from the patient.\n<Data availability>\nNot applicable\n<Abstract>\nWe report a case of an epithelioid malignant tumor found in the right 2nd finger of an elderly woman. The tumor was found to have high amplifications of MDM2 and CDK4, suggesting alterations in GLI1 which is located on the same 12q13.3 chromosome. However, next generation sequencing (NGS) failed to reveal GLI1 alterations.\n<Introduction>\nGLI1-altered sarcomas represent a heterologous group of uncommon tumors, such as gastroblastoma, pericytomas, and nested glomoid neoplasms. These tumors harbor GLI1 alterations, but present with different clinical findings, morphology, and immunophenotypes, thus presenting diagnostic challenges. GLI1 is located on 12q13.3 chromosome locus, which harbors several oncogenes including MDM2 and CDK4, and are frequently amplified in various malignant lesions.\nIn this case report, we present a case of an epithelioid malignant tumor with high amplification of MDM2 and CDK4, suggesting an alteration in GLI1.\n<Case Presentation>\nA female patient in her late 70s was referred to our hospital for evaluation of a right forefinger subcutaneous mass. The patient had a past medical history chronic idiopathic thrombolytic purpura (ITP), diabetes mellitus (DM), Hashimoto’s thyroiditis, and myxofibrosarcoma of the right thigh which was surgically resected 20 years prior to this referral.\nThe patient noticed the mass after multiple finger stick glucose testing resulted in delayed healing. The patient reported pain upon pressure of the lesion but reported no other symptoms.\nPhysical examination at the outside hospital showed a subcutaneous mass in the right forefinger measuring 2-3mm in size. Based on clinical findings, a diagnosis of pyogenic granuloma was made, the mass was resected at the outside hospital.\nPathological evaluation done at the outside hospital show a malignant mesenchymal tumor, and the patient was referred to our hospital.\n<Radiological Findings>\nPositron emission tomography (PET) done at the outside hospital showed mild uptake in the lesion but no distant metastasis. Plain X-ray and computed tomography (CT), and magnetic resonance imaging (MRI) were done at our hospital after referral. Plain X-ray of the right forefinger and CT showed no bone masses nor destructive lesions. MRI showed a 7mm subcutaneous mass in the ventral side of the right index finger. The mass showed Gadolium(Gd)-enhancement. (Fig.1)\n<Pathological Findings/Molecular Findings>\nSlides obtained from the referring hospital showed a subcutaneous mass, located in the dermis (Fig. 2). Histologically, the lesion was consisted of bland cells with round nuclei with granular chromatin. The cells showed multilocular growth, which were separated by irregular thin collagenous bands (Fig.3). Some areas showed calcified intracellular matrix. Numerous mitotic figures were seen; however, no signs of necrosis nor hemorrhage was found (Fig.4).\nImmunohistochemical studies were preformed using a broad panel of markers: EMA, CK AE1.3, CAM5.2, p63, Androgen receptor, S100 protein, Melan, A, HMB45, SOX10, desmin, smooth muscle actin, CD56, chromogranin A, synaptophysin, CD31, CD34, CD68, CD163, CD3, CD20, CD30, CD99, SMARCAB1, SMARCA4, ERG, H3L27m, MDM2, CDK4, STAT6 and DDIT3. Among these markers, the neoplastic cells were positive for CD56, MDM2, CDK4, DDIT3, EMA and CD99 (Fig.5). The rest of the markers were negative.\nFluorescence in situ hybridization (FISH) was done for MDM2 and found to be strongly amplified (Fig.6).\nMolecular studies were performed and included targeted RNA sequencing using FusionPlex Sarcoma panel v2 19191 v1.1 (Archer USA). Sequencing data was processed by the Archer Pipeline v7.4.1 and failed to reveal any mutations. However, interpretation of the raw data obtained from the panel revealed high amplification of GLI1 mRNA (Fig.7).\nBased on these findings, the diagnosis of epithelioid malignant tumor with features of GLI-1 altered sarcomas was made.\n<Clinical Course>\nAfter the diagnosis had been made, the patient elected to have additional surgical therapy, so the right forefinger was amputated. Pathological examination of the resected material showed remnants of the lesion with focal lymphovascular invasion. Surgical margins were negative, and the patient has been followed with no recurrence nor distal metastasis. The patient remains alive and healthy 6 months after the operation.\n<Discussion>\nDiscovered in the 1980s in glioblastomas, Glioma-linked oncogene 1 (GLI1) is a gene coded on chromosome 12q13.3. The protein GLI1 is a member of the GLI1 C2H2-type zinc finger protein family. It is said to play a role in normal development as a transcription factor. It also plays a role in cell proliferation and differentiation via the Sonic Hedgehog (SHH) pathway. Presently, it is assumed that GLI1 has an important role in oncogenesis. [1-4]\nGLI1-altered tumors have reported in variable anatomical locations and tissue affiliations. Morphologically, the tumors show a vast range including tumors which resemble glomus tumors, neuroendocrine tumors, pericytomas, and epithelioid or fascicular spindle cell sarcomas [5,6]. Some reports have shown the tumor of osteoblastic (osteogenic) differentiation.\nIn our case, the tumor was consisted mainly of nest-forming epithelioid cells with hyalinization and focal calcifications. Osteogenic differentiation was not found.\nPrevious reports show immunohistochemistry is diverse and non-specific in LI1-alterd tumors. The initial studies describing “pericytoma with translocation (7;12)” showed the presence of smooth-muscle actin (SMA) staining, following reports did not confirm this trait. The most common marker shown to be positive is CD56 and overexpression of p16.[7-10]\nIn their report of ten cases, Agaram et al. noted that GLI1 amplification was frequently associated with CDK4 and MDM2 co-amplification. They suggested and alternative genetic mechanism similar to GLI1 activation [11]. In our case, CD56, MDM2 and CDK4 were expressed and MDM2 was amplified, suggesting GLI1 amplification, however this was not found.\nIn conclusion, we report an epithelioid malignant tumor with CD56, CDK4 expression and MDM2 amplification, which suggests GLI1-amplified tumors.\n<References>\nAntonescu CR, Agaram NP, Sung YS, Zhang L, Swanson D, Dickson BC (2018) A distinct malignant epithelioid neoplasm with GLI1 gene rearrangements, frequent S100 protein expression, and metastatic potential: expanding the spectrum of pathologic entities with ACTB/MALAT1/PTCH1-GLI1 fusions. Am J Surg Pathol 42(4):553–560.\nPapke DJ Jr, Dickson BC, Oliveira AM, Sholl LM, Fletcher CDM (2023) Distinctive nested glomoid neoplasm: clinicopathologic analysis of 20 cases of a mesenchymal neoplasm with frequent GLI1 alterations and indolent behavior. Am J Surg Pathol 47(1):12–24.\nPrall OWJ, McEvoy CRE, Byrne DJ, Iravani A, Browning J,Choong DY, Yellapu B, O’Haire S, Smith K, Luen SJ, Mitchell PLR, Desai J, Fox SB, Fellowes A, Xu H (2020) A malignant neoplasm from the Jejunum with a MALAT1-GLI1 fusion and 26-year survival history. Int J Surg Pathol 28(5):553–562.\nShabbir J, Earle J, Glomski K, Mnayer L, Schipper B, Ligato S (2024) Gastroblastoma with a novel ACTB::GLI1 gene fusion in a 19-year-old male. Virchows Archiv:n Int J Pathol.\nMiettinen M, Felisiak-Golabek A, Luina Contreras A, Glod J, Kaplan RN, Killian JK, Lasota J (2019) New fusion sarcomas: histopathology and clinical significance of selected entities. Hum Pathol 86:57–65.\nAgaimy A (2020) What is new in epithelioid soft tissue tumors? Virchows Archiv: Int J Pathol 476(1):81–96.\nLiu J, Mao R, Lao IW, Yu L, Bai Q, Zhou X, Wang J (2022) GLI1-altered mesenchymal tumor: a clinicopathological and molecular analysis of ten additional cases of an emerging entity. Virchows Archiv: Int J Pathol 480(5):1087–1099.\nPalsgrove DN, Rooper LM, Stevens TM, Shin C, Damm DD, Gagan J, Bridge JA, Thompson LDR, Koduru PR, Bishop JA (2022) GLI1-altered soft tissue tumors of the head and neck: frequent oropharyngeal involvement, p16 immunoreactivity, and detectable alterations by DDIT3 break apart FISH. Head Neck Pathol 16(4):1146–1156.\nMachado I, Agaimy A, Giner F, Navarro S, Michal M, Bridge J, Claramunt R, López-Guerrero JA, Alcacer J, Linos K, Llombart-Bosch A (2024) The value of GLI1 and p16 immunohistochemistry in the premolecular screening for GLI1-altered mesenchymal neoplasms. Virchows Archiv: Int J Pathol 484(5):765–775.\nSaoud C, Agaimy A, Dermawan JK, Chen JF, Rosenblum MK, Dickson BC, Dashti N, Michal M, Kosemehmetoglu K, Din NU,Albritton K, Agaram NP, Antonescu CR (2024) A comprehensive clinicopathologic and molecular reappraisal of GLI1-altered mesenchymal tumors with pooled outcome analysis showing poor survival in GLI1-amplified versus GLI1-rearranged tumors. Am J Surg Pathol 48(10):1302-1317.\nAgaram NP, Zhang L, Sung YS, Singer S, Stevens T, Prieto-Granada CN, Bishop JA, Wood BA, Swanson D, Dickson BC, Antonescu CR (2019) GLI1-amplifications expand the spectrum of soft tissue neoplasms defined by GLI1 gene fusions. Modern Pathol: Off J U S Can Acad Pathol Inc 32(11):1617–1626.\n\n\n\n\n\n\n\n\n\n\n\n<Figure Legends>\nFigure 1\nSelected images of MRI imaging. (1a: T1-weighted imaging_fat saturation with Gd enhancement, 1b: Diffusion-weighted imaging). The images show an ill-defined mass on the right forefinger.\nFigure 2\nLow power view of the lesion located in the dermis. (HE stain, original magnification x1)\nFigure 3\nLow power view of the lesion, showing multilocular growth with thin collagenous bands. (HE stain, original magnification x10)\nFigure 4\nHigh power view of the lesion, showing multiple mitotic figures, but no necrosis nor hemorrhage. (HE stain, original magnification x40)\nFigure 5\nSelected images of positive immunohistochemical stains. (5a: CDK4, 5b: MDM2, 5c: DDIT3, 5d: CD56, 5e: CD99 original magnification x10)\n\nFigure 6\nFISH image of MDM2. MDM2 is highly amplified in the tumor. (Original magnification x40)\nFigure 7\nGraph showing relative copy number of DNA of selected genes. The graph shows an increase in copy number of GLI1 and CDK4 and MDM2 compared to RPPH1."
+  },
+  "comments": [
+    {
+      "comment_text": "Please correct ‘GLI-1’ to ‘GLI1’ in your title.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please reconsider whether you should label your report as a review of the literature.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include all information required by the target journal on your title page at the time of submission.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include a list of keywords (at least 5 for your target journal).",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please increase the length of your abstract to comply with journal requirements.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please utilize the additional word count available to enhance the comprehensibility and academic allure of your abstract by including more information suitable for a wider audience.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain what MDM2, CDK4 and GLI1 are in your abstract.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain the academic value of this case that warrants its report.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add more background information to your Introduction.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider shifting some of the information from the first two paragraphs of your Discussion to your Introduction.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain clearly your rationale for reporting this case.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please change your conclusion from a simple statement of findings to a summary of the remarkable features of the case and present it as a teaching point or an actionable message for clinicians or researchers.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please re-check your reference list from original sources and rewrite it. : Case Report",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please ensure that your title page or text mentions that publication consent was obtained from the patient.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c014",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand MDM2, CDK4 and GLI1 on first use in your abstract and again in your text.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c015",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include additional information in your abstract that will help a reader with a general medical background appreciate the relevance of your case report.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c016",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please confirm from medical records whether the ITP was thrombolytic or thrombocytopenic.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c017",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide a clear description of the location and size of the mass at diagnosis.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c018",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain whether the history of repeated fingerstick trauma is tenable as an initiator of the tumor.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c019",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain the rationale for amputation of the entire finger.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c020",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please correct Gadolium to Gadolinium in your description of MRI findings.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c021",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please discuss the relevance and potential implications of a past history of myxofibrosarcoma in your patient.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c022",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please ensure that the reference list and in-text citations are formatted according to the target journal’s preference.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2504-198633-Tanaka-FS-RF-c023",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Sushil Dawka, MBBS MS",
+    "field": null
+  }
+}

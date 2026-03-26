@@ -1,0 +1,198 @@
+{
+  "id": "esr-J2302-179311-Fujita-Rev_a1-FS",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "The maternal risk factors for placenta accreta spectrum in pregnancies  conceived after frozen–thawed embryo transfer on hormone  replacement cycle",
+    "text": "Highlits\n・FET on HRC has the highest risk for PAS in ART procedure.\n・Previous repetitive uterine surgeries of >2 is a risk factor for PAS in FET on HRC.\n・Blastocyst transferred is a risk factor for PAS in FET on HRC.\n・Thin endometrium thickness before ET is a risk factor for PAS in FET on HRC.\n"
+  },
+  "comments": [
+    {
+      "comment_text": "Please remove the ‘maternal’ specification of risk factors under evaluation from your title.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rephrase your abstract conclusion to state clearly that a history of more than two previous uterine surgeries was a risk factor.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your Introduction, please define placenta accreta and describe the spectrum for the benefit of non-specialist readers.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain the increase of PAS incidence.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please quantify the higher incidence of PAS in FET on HRC to place your research question in a better context.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider moderating your claim of the unique nature of your study.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify the pathological diagnosis criterion for PAS in your study.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rephrase your statement on the number of patients who conceived after ART to avoid ambiguity.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider providing a more authoritative reference to your criterion for endometrial thickness.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please ensure that the citation features in your list of references.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider replacing the term ‘repetitive’ with ‘multiple’ in your conclusion.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please replace the nonce term ‘blastocyst transferred’ with the formal procedural term ‘Blastocyst Transfer’ in your conclusion.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please replace the term ‘thin EmT’ with ‘thin endometrium’ [or ‘endometrium < 7mm’] in your conclusion.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please be aware that if you choose to submit to another journal you may need to rewrite your abstract (by including an introductory background and declaring the study objective) to meet journal-specific abstract guidelines..",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c014",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider including a descriptive phrase to explain PAS to general readers in your abstract.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c015",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider including an explanatory phrase for Asherman syndrome in your text.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c016",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please refer to your study subjects as post-natal women, not pregnant women.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c017",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please do not refer to the non-PAS control group as patients.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c018",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please correct the spelling of ‘blastocyst’ in Tables 3, 4 and 5.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c019",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention the long study duration as a possible source of bias.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c020",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please correct the repetition of authors’ names in your in-text citations.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c021",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please correct the mistakes in your list of references.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c022",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please be aware that your target journal requires usage of British English.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2302-179311-Fujita-Rev_a1-FS-c023",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Sushil Dawka, MBBS MS",
+    "field": null
+  }
+}

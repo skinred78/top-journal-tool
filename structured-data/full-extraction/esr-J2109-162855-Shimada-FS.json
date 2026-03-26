@@ -1,0 +1,294 @@
+{
+  "id": "esr-J2109-162855-Shimada-FS",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Pregnancy outcomes of eight cases complicated with myositis in our  institution",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "Please adapt the title depending on whether you opt for a casuistic approach (case series) or for an original retrospective study. Moreover, please replace “in our institution” in the title with “in a single center” or similar.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please double check your aims and ensure that the title corresponds to the aims of the study.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please ensure that the methods correspond to the objective of the study in the abstract.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "If you want to keep the current objective of the study, please clearly define the groups and specify the total sample size in the abstract.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please specify how the cases were chosen, i.e., whether they were all pregnant women with PM/DM treated in your institution during a certain time frame.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please revise description of the included patients and replace “complicated with PM/DM” with a more accurate explanation.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please revise the results section in the abstract to provide clear distinction between pre- pregnancy and during-pregnancy data.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify the results section of the abstract to clearly specify the reference category for comparisons.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please revise the results section in the abstract so that the current conclusion is supported and apparent.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please decide whether this is a series of eight cases or this is an original retrospective study with two groups and make the corresponding changes in the title and the abstract to clearly reflect the study design.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please specify the research gap in the literature about your topic of interest to provide more emphasis on the novelty and relevance of your study.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please revise the aim of the study to more clearly and accurately depict the patients presented in this manuscript.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clearly define the type of the study and present the manuscript in a form suitable for such an article type.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clearly define the two groups of patients. Clearly indicate inclusion and exclusion criteria for both groups.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c014",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide information on the approval from an ethics committee.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c015",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please double check whether you used Wilcoxon rank-sum test or the Wilcoxon signed-rank test, and revise where needed. If wrong test was used, please redo the statistical analysis.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c016",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please discuss the problem of disproportionate groups in the discussion section.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c017",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please revise the statement that “disease activity increased during pregnancy” for accuracy to clearly indicate that actually “just” half (4/8 patients) showed increased activity as reflected in CPK levels during pregnancy.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c018",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify in the conclusions what the reference category for comparison was.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c019",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please revise the title to clarify that eight patients had the disease before the delivery and almost all (7/8) had the disease even before pregnancy. I recommend using PM/DM, though not abbreviated, in the title instead of myositis.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c020",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please define the abbreviations at first mention and use them consistently thereafter.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c021",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "I recommend using DM/PM instead of “myositis.”",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c022",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider other indicators of disease activity. If none of these data are available, you should comment on it as another limitation of the study.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c023",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify the rationale for using case numbers, e.g. 2a and 2b.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c024",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please specify the original reason for continuing immunosuppressants during pregnancy in two cases.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c025",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please comment on the outcomes in patients on immunosuppressants.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c026",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please check what the power of the study was.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c027",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please define all abbreviations used in table 4 below the table.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c028",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention whether you tested for the normality of data distribution for quantitative variables.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c029",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add P values for the comparisons mentioned in the results section.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c030",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider commenting on how common it is to observe such “conversion” of another rheumatic disease to PM/DM.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c031",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Discuss additionally whether APOs are the consequence of GC or of the disease activity, or both.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c032",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please tone down the statement that you “demonstrated that it was better for managing disease activity and dose of glucocorticoid to continue pregnancy-compatible immunosuppressants” because the statement was based only on two cases.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c033",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand on “selection or information bias” for clarity.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c034",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please specify where there were missing data.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-162855-Shimada-FS-c035",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Petar Milovanovic, PhD",
+    "field": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "esr-J2409-194343-Hisamatsu-JT-pr109581-FS",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Dear Editors,",
+    "text": "Dear Editors,\n\nPlease find attached manuscript entitled “Machine learning-driven oral-to-inhalation extrapolation for inhalation toxicity value prediction” for your consideration on its publication in Chem-Bio Informatics Journal. This manuscript has not been published and is not under consideration for publication elsewhere. The author is employees of Japan Tobacco Inc., and have no competing interests with respect to the research, authorship, and/or publication of this article.\n\nFor human chemical risk assessment on inhalation toxicity, oral-to-inhalation extrapolation based on oral repeated dose toxicity studies in animals are widely used due to lack of inhalation toxicity data. When applying oral-to-inhalation extrapolation, in practice, an initial analysis focuses on differences in absorption efficiency between oral and inhalation routes to estimate an extrapolation factor. However, it is time-consuming and resource-intensive to quantify the difference of the target chemicals for the risk assessment screening. In this study, we applied machine learning (ML)-based approach to estimate EF-like coefficients for oral-to-inhalation extrapolation using several molecular features (e.g., chemical structure and physicochemical property). The developed ML models showed higher predictive performance than those based on a solely use of molecular features or single constant EF, suggesting that ML-based approach has certain advantages in the inhalation risk assessment screening.\n\nWe feel that findings from this study are relevant to the scope of Chem-Bio Informatics Journal and will be of interest to its readership in the area of AI technologies for chemical activity predictions. We hope you find this manuscript suitable for publication and I look forward to your response.\n\nYour sincerely,\n\nKazushi Matsumura, Ph.D."
+  },
+  "comments": [
+    {
+      "comment_text": "Please add the types of chemicals relevant to the study to the title and abstract",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2409-194343-Hisamatsu-JT-pr109581-FS-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain why \"TRV determination is less required for the chemical with dermal or inhalation exposure routes compared to oral exposure\" in the introduction",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2409-194343-Hisamatsu-JT-pr109581-FS-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please state the types of chemicals the method is appropriate and inappropriate for in the limitations section",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2409-194343-Hisamatsu-JT-pr109581-FS-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please remove abbreviations that are not used in the text at least three times after they have been introduced (e.g., IGHRC, ECHA, QIVIVE, PBK, QSAR, IRIS, PPRTV, HEAST, OEHHA, ATSDR, RELs, MRLs, SMILES, TPSA, SMR, MPPD, and CFD) and replace any later uses of a removed abbreviation with the full term",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2409-194343-Hisamatsu-JT-pr109581-FS-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please define the abbreviations RSLs, OECD, and PoDs in the text",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2409-194343-Hisamatsu-JT-pr109581-FS-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please define each abbreviation used in the figures and captions",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2409-194343-Hisamatsu-JT-pr109581-FS-c006",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Gareth Thomas PhD",
+    "field": null
+  }
+}

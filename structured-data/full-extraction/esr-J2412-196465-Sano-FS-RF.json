@@ -1,0 +1,110 @@
+{
+  "id": "esr-J2412-196465-Sano-FS-RF",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Spheroid blocks fused with spheroids of human periodontal ligament  mesenchymal stem cells exhibit osteogenic potential",
+    "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+  },
+  "comments": [
+    {
+      "comment_text": "Abstract o  Please add a clear statement of the clinical problem being addressed. o  Please provide specific metrics of success from the results. o  Please include more concrete details concerning advantages over existing approaches. o  Please state more explicit implications for clinical applications. o  Please begin with a more general statement about the clinical problem. o  Please explain why this approach represents an advance over current methods. o  Please provide clearer context for why the results are important.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2412-196465-Sano-FS-RF-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Introduction o  Please explicitly state the limitations of current scaffold-based approaches in periodontal tissue regeneration. o  Please clearly identify what is unknown about scaffold-free approaches using spheroid blocks. o  Please describe how this study addresses these specific knowledge gaps. o  Please explain why efforts to fille these gaps are important for the advancement of periodontal tissue regeneration. o  Please state the primary objective in a separate paragraph near the end of the introduction. o  Please divide the general aim into specific objectives (e.g., formation of spheroid blocks, characterization of their properties, assessment of osteogenic potential). o  Please clearly state any hypotheses that guided the research. o  Please outline the experimental approach that will be used to achieve each objective.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2412-196465-Sano-FS-RF-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Methods Edanz Group – Expert Scientific Review Report o  Please specify the exact dimensions and specifications of the microwell chips used for spheroid formation. o  Please provide detailed parameters for the RT-PCR analysis, including cycling conditions and normalization procedures. o  Please include specific criteria used for histological evaluations and image analysis. o  Please describe the exact composition and preparation method for all culture media and solutions. o  Please strongly consider assessing the expression of additional stemness markers (i.e., beyond OCT4 and NANOG). o  Please strongly consider evaluating the mechanical properties of the spheroid blocks, especially their handling characteristics. o  Please strongly consider including longer-term follow-up in the in vivo studies to determine regeneration stability. o  Please consider comparing different spheroid sizes to optimize the block formation process. o  Please consider evaluating the potential of these blocks in an actual periodontal defect model. o  Please consider assessing the vascularization potential of the spheroid blocks. o  Please provide citations for any changes to the commercial live/dead assay kit protocol. o  Please cite previous studies using similar histological analysis methods. o  Please include references for the bone morphometry analysis techniques. o  Please cite the original sources for the surgical procedures used.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2412-196465-Sano-FS-RF-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Results o  Please reorganize the spheroid characterization data to first establish basic properties before presenting functional analyses. o  Please provide clear transitions between different experimental results to help readers understand their relationships. o  Please include more detailed figure references throughout the text to guide readers through the data. Edanz Group – Expert Scientific Review Report o  Please present quantitative data in a more structured format, especially for the gene expression analyses. o  Please consider creating a schematic workflow figure that shows the overall experimental design and timeline. o  Please consider developing a comprehensive table that summarizes all gene expression data across different time points. o  Please consider adding a table that compares the properties of individual spheroids versus spheroid blocks. o  Please consider including a supplementary figure that shows the optimization process for spheroid block formation. o  Please clearly state the sample size (n) for each experiment in the results text or figure legends. o  Please justify the choice of statistical tests based on data distribution and experimental design. o  Please include power analyses to justify the sample sizes used, especially for animal studies. o  Please consider using more elaborate statistical approaches for the gene expression data analysis. o  Please consistently report exact P-values, rather than simply indicating significance levels. o  Please clearly state what the error bars represent (standard deviation, standard error, or confidence intervals). o  Please integrate detailed statistical information into figure legends, including the specific tests used. o  Please provide clearer explanations of what comparisons were made when reporting statistical significance.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2412-196465-Sano-FS-RF-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Discussion o  Please explore alternative mechanisms for enhanced osteogenic potential beyond the scaffold hypothesis. Edanz Group – Expert Scientific Review Report o  Please discuss possible explanations for the observed bone regeneration pattern beyond the current structural interpretation. o  Please analyze the relationship between spheroid fusion patterns and functional outcomes. o  Please consider how the mechanical properties of the blocks might influence their regenerative capacity. o  Please expand the comparison with other scaffold-free approaches in periodontal regeneration. o  Please discuss recent advances in spheroid fusion technologies and their implications. o  Please include more detailed comparisons with other stem cell-based approaches for bone regeneration. o  Please relate the findings to broader trends in tissue engineering. o  Please address the limitations of the mouse calvarial defect model for periodontal applications. o  Please discuss technical challenges in scaling up spheroid block production. o  Please acknowledge the time constraints of the in vivo study. o  Please examine potential limitations in clinical translation.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2412-196465-Sano-FS-RF-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Title o  Please consider revising the title to emphasize: ▪  The novel scaffold-free approach ▪  Therapeutic applications ▪  The key innovation in tissue engineering ▪  Potential clinical significance",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2412-196465-Sano-FS-RF-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Abstract Edanz Group – Expert Scientific Review Report o  Please clarify methodological aspects (e.g., spheroid block formation process, properties of hPDLMSC spheroid blocks that were investigated, and osteogenic potential that was validated).",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2412-196465-Sano-FS-RF-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Introduction o  Please add a brief explanation of how periodontal tissue regeneration relates to bone formation, especially for non-specialist readers. o  Please provide a clear definition of spheroids when first introducing them, explaining why 3D structures better duplicate the in vivo environment. o  Please explain the limitations of scaffold-based approaches before introducing scaffold-free methods. o  Please include a brief overview of the net mold method when first mentioning it, explaining its basic principle.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2412-196465-Sano-FS-RF-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Methods o  Please include validation steps for the cell isolation process to confirm the phenotype of hPDLMSCs. o  Please provide rationale for the selected cell numbers and spheroid sizes used in the experiments. o  Please explain why specific time points were chosen for analyses. o  Please justify the choice of mouse calvarial defect model for testing periodontal tissue regeneration potential. o  Please consider including additional controls for the osteogenic differentiation experiments, such as non-induced spheroid blocks. o  Please consider adding quantification of cell viability in the live/dead assays. o  Please consider including more detailed characterization of the mechanical properties of the spheroid blocks. o  Please consider providing validation of the fusion process between individual spheroids.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2412-196465-Sano-FS-RF-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Results Edanz Group – Expert Scientific Review Report o  Please add quantification graphs along with the live/dead staining images. o  Please consider including more comprehensive visualization of gene expression patterns over time. o  Please consider performing size distribution analyses for spheroids and spheroid blocks. o  Please create detailed schematics of the net mold device setup. o  Please focus the text on interpreting the data, rather than restating values shown in figures (e.g., values present in Figures 1, 2, and 4 [and their legends] are restated in the Results section). o  Please consolidate related measurements into single, comprehensive figures rather than spreading them across text and graphics (e.g., data are spread across Figure 2b and Results section 3.3, as well as Figure 4c–4d and Results section 3.6). o  Please ensure that figure legends provide complete information without duplicating the main text (e.g., Figure 4 legend contains information that is repeated within Results section 3.6, and Figure 2 legend contains information that is initially provided in Methods section 2.4). o  Please remove redundant descriptions of visual observations that are evident in the images (e.g., basic descriptions of Figure 1a,1d and Figure 4a)—instead, focus on the significance of each finding. o  Please add more detailed labels directly on figure panels to guide interpretation. o  Please include more comprehensive legends that explain both what is shown and how to interpret it. o  Please standardize presentation format across all figures, especially for statistical significance indicators. o  Please consider breaking down complex multi-panel figures into more focused presentations.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2412-196465-Sano-FS-RF-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Discussion o  Please provide more detailed mechanistic explanations for the enhanced osteogenic potential. o  Please clarify the relationship between in vitro characterization and in vivo performance. o  Please include more quantitative support for conclusions about clinical applicability. Edanz Group – Expert Scientific Review Report o  Please strengthen the connection between molecular markers and functional outcomes. o  Please more explicitly connect conclusions to the original study objectives. o  Please evaluate how well the spheroid block approach addresses the initial clinical problem. o  Please discuss what questions remain to be answered in future studies. o  Please outline specific next steps for advancing this technology toward clinical application.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2412-196465-Sano-FS-RF-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "References o  Please expand references in the following areas: ▪  Recent (past 3–5 years) advances in scaffold-free tissue engineering approaches ▪  Comparative studies of different spheroid formation techniques ▪  Mechanistic studies of tissue organization in three-dimensional cultures ▪  Clinical studies demonstrating the limitations of current scaffold-based approaches o In the Introduction, please add citations for: ▪  The statement that \"scaffolds were necessary to assemble the cells into a 3D structure\"—multiple citations would better support this fundamental statement. o In the Methods, please add citations for: ▪  Surgical procedures for the mouse model—specific surgical techniques would be better supported with references to standardized protocols. o In the Results, please add citations for: ▪  The statement that central necrosis is \"a frequently cited problem with large spheroids\" (referenced as [20])—additional recent citations would help to demonstrate that this remains a relevant concern. o In the Discussion, please add citations to support: ▪  The claims about limitations of synthetic scaffolds, especially regarding \"the generation of by-products due to decomposition\"—specific citations documenting these effects would serve as stronger evidence.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2412-196465-Sano-FS-RF-c012",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Ryan Chastain-Gross, Ph.D.",
+    "field": null
+  }
+}

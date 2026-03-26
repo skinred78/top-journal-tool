@@ -1,0 +1,126 @@
+{
+  "id": "esr-J2105-159161-Koike-FS-RF-CTM",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Quantification of APT (amide protontransfer) CEST (chemical exchange saturation  transfer) imaging for differentiation between growing and not growing intracranial  meningiomas",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "Please clarify the objectives of the study.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add more detail in the abstract, such as rationale, objectives, and implications.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify the timepoint of APT CEST imaging acquisition and whether the analyses were intended to test for the predictive ability of MTR values.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify If pre- or post-growth MTR measures were obtained.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rework the discussion if MTR values were obtained from post-growth tumor stages.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider controlling for covariates of no interest in the statistical analyses.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rework the study conclusions.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider amending the title to state the result of the study to provide more impact.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify how MTDyear was calculated.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide more detail of the imaging data acquisition.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify the low-grade tumor discussion and add a citation if it is referring to a previous study.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider removing/amending Figures 1 and 2.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider removing the first graph of Figure 3 and Table 2.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider commenting on diagnostic element of using APT CEST not being tested.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2105-159161-Koike-FS-RF-CTM-c014",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Sarina Iwabuchi, PhD",
+    "field": null
+  }
+}

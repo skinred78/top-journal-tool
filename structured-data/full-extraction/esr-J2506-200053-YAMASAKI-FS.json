@@ -1,0 +1,13 @@
+{
+  "id": "esr-J2506-200053-YAMASAKI-FS",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Table 3. Multivariate analysis of TRM, relapse or progression, and DFS/GRFS/CRFS/OS of patients with refractory or relapsed mantle cell lymphoma receiving allogeneic hematopoietic cell transplantation",
+    "text": "Table 3. Multivariate analysis of TRM, relapse or progression, and DFS/GRFS/CRFS/OS of patients with refractory or relapsed mantle cell lymphoma receiving allogeneic hematopoietic cell transplantation\nTRM, transplant-related mortality; DFS, disease-free survival; GVHD, graft-versus-host disease; GRFS, GVHD-free, relapse-free survival; CRFS, chronic GVHD-free, relapse-free survival; OS, overall survival; HR, hazard ratio; CI, confidence interval; y.o., years old; HCT, hematopoietic cell transplantation; POD24, progression of disease within 24 months; PS, performance status; CR, complete remission; Hx, history; Y, yes; N, no; HCT-CI, HCT-specific comorbidity index.\n†Multivariate competing event statistics by Fine and Gray models for TRM and relapse or progression or ‡multivariate Cox proportional hazards regression analysis of DFS, GFRS, CFRS, and OS were performed."
+  },
+  "comments": [],
+  "metadata": {
+    "reviewer_name": "J. L. Croxford, PhD",
+    "field": null
+  }
+}

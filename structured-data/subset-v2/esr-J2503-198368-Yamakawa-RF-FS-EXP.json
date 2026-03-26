@@ -1,0 +1,198 @@
+{
+  "id": "esr-J2503-198368-Yamakawa-RF-FS-EXP",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Title Page",
+    "text": "Title Page\nTitle of the Manuscript:\n\nPragmatic Cluster Randomized Controlled Trial of ICT-Based Sleep Report Feedback and Preventive Value-Based Health Guidance for Community-Dwelling Socially Isolated Older Adults\n\nAuthors:\nMiyae Yamakawa,\nYoko Higami\nMasako Higo\nHitomi Chikama\nRuna Hirose\nSayaka Hayashi\nEriko Koujiya\nMisato Yoshida\nHiroyuki Kurakami\nHiroyoshi Adachi\nYasushi Takeya\nManabu Ikeda\n\nCorresponding Author Information: Dr. Miyae Yamakawa, BSN, PhD\nAssociate Professor,\nDepartment of Evidence-Based Clinical Nursing,\nDivision of Health Sciences, Graduate School of Medicine,\nOsaka University\nDirector of the Japan Centre for Evidence-Based Practice: A JBI Centre of Excellence\n1-7 Yamadaoka, Suita City, Osaka, Japan. 565-0871\nTel & Fax: +81-6-6879-2543\nEmail: miyatabu@sahs.med.osaka-u.ac.jp\nHome Page: http://sahswww.med.osaka-u.ac.jp/~agns1/epi/\n\n\n\nPragmatic Cluster Randomized Controlled Trial of ICT-Based Sleep Report Feedback and Preventive Value-Based Health Guidance for Community-Dwelling Socially Isolated Older Adults\n\nAbstract\nTitle: Pragmatic Cluster Randomized Controlled Trial of ICT-Based Sleep Report Feedback and Preventive Value-Based Health Guidance for Community-Dwelling Socially Isolated Older Adults (Post-hoc Protocol Reporting)\nAbstract: Background: In Japan, the increasing proportion of older adults living alone presents a serious public health concern. Sleep quality is a key determinant of physical and mental well-being in this population, yet personalized, data-driven sleep interventions are rare.\nObjective: This study aims to evaluate the impact of (1) ICT-based sleep report feedback and (2) health guidance based on preventive values on sleep quality and health behaviors among socially isolated older adults.\nMethods: This study was conducted as a pragmatic cluster randomized controlled trial involving older adults aged ≥65 years with self-reported sleep problems. The intervention group received ICT-based sleep monitoring, personalized feedback, and health guidance based on preventive indicators. The control group received general health education materials. Primary outcome was change in Athens Insomnia Scale (AIS) [5] scores. Secondary outcomes included self-reported sleep quality, changes in health behaviors, and perceived connection with care providers. Results: The intervention led to improvements in sleep quality and promoted healthier daily routines. Conclusions: This protocol was prepared after the completion of the intervention, due to the iterative and adaptive nature of the pragmatic trial design. Transparent reporting of the planned protocol and actual implementation is essential to guide future pragmatic health interventions in community settings.\nTrial Registration: [To be registered]\n\n\n\nIntroduction\nBackground and Rationale\nPopulation aging is a major global concern, particularly in countries like Japan where over 28% of the population is aged 65 years or older. Among these older adults, those who live alone or are socially isolated face increased vulnerability to sleep disturbances, chronic diseases, cognitive decline, and reduced psychological well-being. Despite the strong association between sleep and overall health outcomes, sleep remains a frequently overlooked component in preventive health strategies targeting older adults.\nA growing body of literature highlights the importance of sleep in maintaining health-related quality of life (HRQoL) among older populations. Faubel et al. (2009) reported a U-shaped relationship between sleep duration and HRQoL, suggesting that both short and long sleep durations are associated with decreased life satisfaction and physical functioning [1]. Similarly, Stone et al. (2009) found that irregular sleep patterns and excessive napping were significant predictors of increased mortality among community-dwelling older men [2]. More recently, Yeo et al. (2023) demonstrated through a systematic review and meta-analysis that improved sleep quality is associated with better physical, cognitive, and emotional outcomes in older adults [3].\nYet, sleep problems in older adults often go unrecognized, as individuals may not perceive poor sleep as a health issue. Compared to symptoms such as pain or mobility limitations, sleep disturbances are less likely to be self-reported and thus frequently escape medical attention. This invisibility underscores the need for objective sleep monitoring tools that can detect subtle changes and provide meaningful feedback to both individuals and healthcare professionals.\nRecent advances in information and communication technology (ICT) have made it possible to continuously and non-invasively monitor sleep in home settings. ICT tools such as under-mattress sensors and cloud-based analytics allow for the passive collection of sleep-related metrics—sleep duration, latency, efficiency, and number of awakenings—without requiring user input. However, the value of these data lies not merely in collection but in interpretation and utilization. When combined with professional feedback, these data can empower older adults to understand their sleep patterns and take informed actions toward behavior change.\nThis study builds on this premise by integrating ICT-based sleep monitoring with tailored health guidance delivered by public health nurses and care managers. We hypothesize that making sleep data visible and actionable, within an accessible support framework, can contribute not only to improved sleep but also to enhanced well-being, preserved independence, and delayed progression toward care dependency.\nObjectives\nTo assess the impact of ICT-based sleep report feedback on sleep quality and duration.\nTo evaluate the effect of health guidance using preventive value indicators on health behaviors.\nTo propose an ICT-enabled health support model applicable in community-based settings.\n\nMethods\nTrial Design and Randomization\nThis trial adopts a pragmatic, three-arm cluster randomized controlled design, with randomization occurring at the level of municipal health units such as community centers. The unit of randomization was determined using a computer-generated random sequence, stratified by urban versus rural setting to ensure balanced allocation. Randomization was performed by an independent statistician not involved in recruitment or data analysis.\nBlinding of participants is not possible due to the nature of the behavioral intervention; however, outcome assessors who analyze quantitative and qualitative data are blinded to group assignment. Interviewers conducting qualitative evaluation also remained blinded to intervention condition whenever feasible.\nThis trial adopts a pragmatic, three-arm cluster randomized controlled design, with randomization occurring at the level of municipal health units such as community centers. The use of a pragmatic approach is essential for several reasons, aligning with the CONSORT 2010 extension for pragmatic trials [4]:\nFirst, the intervention is embedded within the existing operations of local governments and public health programs, where implementation conditions are dynamic and cannot be strictly controlled. Second, the target population—socially isolated or frail older adults—represents a real-world demographic often excluded from explanatory trials due to comorbidities or low digital literacy. Third, we aim to evaluate not only the clinical effectiveness but also the scalability and adaptability of this intervention across diverse settings. These characteristics align with the CONSORT 2010 extension for pragmatic trials, emphasizing external validity and practical applicability.\nThe pragmatic nature of this study ensures that the findings have direct relevance for policymakers, municipal health authorities, and global public health stakeholders seeking low-burden, cost-effective, and sustainable digital health solutions for aging populations.\n\nParticipants\nThis is a pragmatic, three-arm cluster randomized controlled trial with blinded outcome assessment. The unit of randomization was municipal clusters such as community centers. The study design follows the CONSORT 2010 extension for cluster randomized trials.\n\nParticipants\nEligibility Criteria:\nAged 65 years or older\nLiving alone or in elderly-only households\nAcknowledging some sleep-related difficulties\nAble and willing to use ICT devices for sleep monitoring\nRecruitment: Participants were recruited via local government bulletins and community outreach. Informed consent was obtained after a basic sleep seminar.\n\nSetting\nThe intervention took place in 11 municipalities across Japan, reflecting diversity in urban and rural settings. All implementation occurred within the existing public health framework of local government programs.\n\nInterventions\nIntervention A\nParticipants in Intervention A received a comprehensive, three-part intervention designed to promote behavioral change through feedback and tailored guidance:\nICT-based Sleep Monitoring:\nEach participant received a non-wearable sleep monitoring device (Active Sleep Analyzer by Paramount Bed Co., Ltd.) installed beneath their mattress.\nThe device automatically records sleep patterns including sleep latency, total sleep time, efficiency, number of awakenings, heart rate, and respiration rate.\nData was transmitted to a secure cloud server. Although the system allows users and health professionals to generate summaries at any time via a dedicated application, in this study, most participants did not use the app. Therefore, monthly data summaries were retrieved and interpreted exclusively by the health professionals providing the guidance and feedback.\nMonthly Sleep Report Feedback:\nParticipants received visually friendly, personalized sleep reports on a monthly basis.\nReports included key metrics and a brief narrative interpretation prepared by trained health professionals.\nThese reports were sent by mail or delivered during municipal health visits depending on local logistics.\nMonthly Health Guidance:\nIn this study, “Value-Based Health Guidance” refers to individualized support that integrates objective sleep data with personalized preventive recommendations aimed at maximizing long-term health outcomes. The term “value-based” emphasizes not only clinical improvement (e.g., reduced insomnia symptoms) but also alignment with personal health goals and potential reduction in care dependency. Guidance was informed by trends in sleep behavior (e.g., deteriorating efficiency, irregular sleep-wake cycles) and translated into simple, actionable advice by trained professionals. This approach contrasts with generic health education by focusing on meaningful, data-driven engagement tailored to each participant’s needs.\nTrained nurses or public health professionals conducted monthly phone calls.\nEach call includes discussion of sleep reports, review of behavior change goals, and tailored preventive guidance based on individual trends.\nMotivational interviewing techniques and evidence-based sleep hygiene principles were employed.\nProfessionals were trained through workshops supervised by researchers specialized in sleep medicine and gerontological nursing.\nAll sessions were documented in a standardized log format, and recordings of health guidance (with consent) were transcribed for qualitative analysis of communication effectiveness.\n\nIntervention B\nThis group received partial intervention:\nSame ICT-based sleep monitoring and monthly reports as Intervention A.\nNo health guidance or personalized contact.\nParticipants are informed they can contact municipal health staff if they have questions, but no structured follow-up is scheduled.\nThis design allows us to isolate the additive effect of professional guidance from sleep feedback alone.\n\nControl Group\nParticipants in the control group receive no intervention during the initial 3-month period. To ensure fairness and ethical integrity, the same Intervention A protocol was offered to them after the primary data collection was completed.\nParticipants in all groups were followed for 6 months total, with evaluations at baseline, 3 months, and 6 months.\n\nOutcomes\nPrimary Outcome (Primary Endpoint)\nAthens Insomnia Scale (AIS): Change from baseline to 3 months\nThe AIS [5] is a self-reported instrument consisting of 8 items assessing sleep induction, awakenings during the night, final awakening, total sleep duration, sleep quality, and the impact of poor sleep on daytime functioning. Each item is scored on a 0–3 scale, resulting in a total score ranging from 0 to 24. A score of 6 or higher is typically considered indicative of insomnia.\n\nSecondary Outcomes (Secondary Endpoints)\nSleep hygiene awareness and perceived sleep quality\nDysfunctional Beliefs and Attitudes about Sleep (DBAS-16) [6]: 16 items, 10-point Likert scale, higher scores indicate stronger dysfunctional beliefs.\nUCLA Loneliness Scale [7]: 20 items, 4-point scale, higher scores = greater loneliness.\nHealth behavior change: Changes in routine around exercise, nutrition, and sleep.\nFamily members’ perceptions: Ratings of usability, satisfaction, and support perception.\n\nAdjustment Variables / Covariates\nThese variables were be collected primarily to adjust analyses and explore subgroup heterogeneity:\nAge, sex, education level\nBaseline frailty index\nBaseline sleep medication use\nChronic disease count (multimorbidity index)\nLiving arrangement (alone vs. with others)\nSleep hygiene awareness and perceived sleep quality\nLubben Social Network Scale (LSNS-6) [8]: A 6-item scale that assesses perceived social support from family and friends. Scores range from 0 to 30, with scores below 12 indicating risk of social isolation.\nGeriatric Depression Scale (GDS-15) [9]: A widely used 15-item self-report instrument for screening depressive symptoms in older adults. A score of 5 or more suggests the presence of depression.\nMini-Mental State Examination (MMSE) [10]: A 30-point questionnaire used to assess cognitive impairment. Scores below 24 typically indicate cognitive decline.\nDaily sensor data: sleep time, latency, efficiency, number of awakenings (exploratory)\n\nSample Size Justification for a Pragmatic Cluster RCT\nIn this pragmatic cluster randomized controlled trial (RCT), we aim to evaluate the effects and usability of ICT-based sleep report feedback and regular preventive health guidance among community-dwelling socially isolated or frail older adults. Given the nature of the intervention—integrated into local municipalities' routine operations—and the real-world constraints of recruitment and funding, our sample size calculation balances statistical rigor with practical feasibility.\n\nContext of Pragmatism:\nUnlike explanatory trials that require strict inclusion/exclusion criteria and controlled environments, this pragmatic trial is conducted under real-life settings with flexible implementation. Therefore, we have opted for a more lenient and adaptive sampling strategy to reflect actual operational conditions and generalizability.\n\nSample Size Estimation:\nWhile no directly comparable prior RCT exists for this exact intervention and target population, our estimation is based on the following rationale:\nPrior Intervention Pre-study (Sakai City, 2022): In a pilot study (n=225), we observed improvement in AIS scores within three months post-intervention.\nTarget Effect Size: Assuming a moderate effect size (Cohen's d = 0.4) for AIS score changes between groups.\nICC (Intracluster Correlation Coefficient): Estimated at 0.02 based on similar behavioral intervention studies in community settings.\nPower and Alpha: 80% power at a 5% significance level.\nCluster Design: We anticipate 3 to 6 clusters per group, with each cluster enrolling approximately 30–40 individuals.\nBased on these assumptions and adjusting for a design effect due to clustering:\nDesign effect = 1 + (m - 1) x ICC = 1 + (35 - 1) x 0.02 = 1.68\nRequired sample size per group (simple RCT) = ~150 participants\nAdjusted for design effect: 150 x 1.68 ≈ 252 per group\nTo allow for 10–15% attrition, we plan to recruit:\n700 total participants: Approximately 230–235 participants per group across three groups (intervention A, intervention B, and control)\nThis sample size ensures sufficient statistical power while preserving the real-world feasibility of recruitment and intervention delivery. We have consulted with collaborating municipalities and NTT-PARAVITA to confirm this recruitment goal aligns with on-the-ground operational capacities.\n\nSummary:\nGiven the pragmatic nature of the trial, the sample size of 700 is justified based on:\nPrior pilot data\nRealistic assumptions of effect size and ICC\nFeasibility feedback from field partners\nEthical commitment to balance statistical validity with inclusive participant recruitment\nThis sample size was expected to provide meaningful insights into both clinical effectiveness and implementation scalability of the ICT-based intervention in routine community care settings.\n\nAdditional Data Collection and Analysis Strategy (Completed)\nLinked Quantitative Indicators: Sleep Medication and Care Risk\nTo evaluate the economic and preventive dimensions of the intervention, we collected data on sleep medication use and care dependency risk:\nSleep Medication: Prescription records were obtained from local medical databases or confirmed via self-report, covering type, dosage, and frequency at baseline, 3 months, and 6 months. Changes in usage patterns were analyzed and compared across groups.\nCare Dependency: New applications for long-term care insurance certification and changes in care level were tracked in collaboration with municipal care managers. in collaboration with municipal care managers.\nThese indicators were statistically linked with AIS improvement and behavioral outcomes to assess downstream economic implications. with AIS improvement and behavioral outcomes to assess downstream economic implications.\n\nAutomated Sleep Data Analysis and Response Classification\nSensor-derived data underwent automated preprocessing and clustering analysis using unsupervised machine learning techniques (e.g., k-means or hierarchical clustering) to detect response patterns. Based on changes in sleep parameters (e.g., >20% improvement in efficiency or reduction in latency), participants were categorized as \"responders\" or \"non-responders.\" Differences in baseline characteristics, adherence, and outcomes were explored between these groups. in baseline characteristics, adherence, and outcomes were be explored between these groups.\nThis analysis informed personalized intervention refinement and predictive modeling for future scaling. personalized intervention refinement and predictive modeling for future scaling.\nIntegrated Mixed-Methods Evaluation Framework\nTo synthesize findings, we used a convergent parallel mixed-methods design, integrating:, integrating:\nQuantitative results from AIS, behavioral scores, and prescription/care data\nQualitative themes from FAME-mapped interviews\nResponse patterns from sensor analytics\nTriangulation matrices were used to visually align findings and identify reinforcing, divergent, or complementary results. to visually align findings and identify reinforcing, divergent, or complementary results. This approach provided robust evidence for both efficacy and implementation viability. for both efficacy and implementation viability.\n\nReporting Logic Model\nA logic model was developed to represent:\nInputs: ICT devices, staff time, training\nActivities: Sleep monitoring, guidance, reporting\nOutputs: Improved self-awareness, guided behavior change\nOutcomes: Improved sleep, reduced medication, delayed care dependency\nImpact: Scalable, sustainable, community-based preventive health model\nThis model was  presented as part of the final analysis and was used in forthcoming policy briefs to aid replication and policy translation. to aid replication and policy translation.\n\nQualitative Evaluation and FAME Framework Alignment\nTo ensure pragmatic fit—that is, the extent to which an intervention is feasible, acceptable, and sustainable within real-world implementation systems—this study places equal emphasis on quantitative and qualitative insights. Pragmatic fit also refers to the compatibility of the intervention with the everyday constraints, workflows, and values of both end users and implementers. We recognize that high internal validity alone does not guarantee successful implementation; thus, this study explicitly aims to assess fit across diverse municipal healthcare contexts.\nIn alignment with the FAME (Feasibility, Appropriateness, Meaningfulness, Effectiveness, Economic Evidence) approach [11], proposed by the JBI Hierarchy of Evidence Model, this study incorporates a concurrent embedded qualitative component. Semi-structured interviews were conducted with two key stakeholder groups, using the following guiding topics:\nUsers (Older Adult Participants):\nUnderstanding and recall of sleep report content\nPerceived usefulness and trustworthiness of the ICT device\nEmotional response to feedback (e.g., anxiety, motivation, reassurance)\nBehavior change intentions and actual changes\nOpinions on integration with other care or community services\nImplementers (Public Health Nurses, Municipal Care Managers):\nPerceived burden vs. added value of the intervention\nChallenges during feedback delivery and guidance\nFit with existing workflows and resource constraints\nPerceived client receptivity and readiness\nTraining sufficiency and support needs\nInterviews were transcribed and thematically analyzed using a hybrid inductive-deductive approach. Themes were mapped onto the FAME framework to assess multi-dimensional value beyond effectiveness. In particular, we will assess potential economic benefits, such as reduction in dependence on sleep medication, fewer adverse drug events, and delayed progression to long-term care certification. By linking behavioral outcomes (e.g., improved sleep patterns) to downstream indicators (e.g., reduced prescription volume or care manager interventions), we aim to understand how small behavioral changes can contribute to health system sustainability.\nQuantitative and qualitative data were integrated at the interpretation stage to triangulate findings and provide nuanced insights into both outcomes and implementation. This mixed-methods design enhances the ecological validity of the study by capturing perspectives across micro (individual), meso (provider), and macro (system-level) domains. This design ensures that the trial addresses not only clinical effectiveness but also pragmatic fit and adoption potential in real-world settings.\n\nStatistical Methods\nWe employed mixed-effects models to account for clustering at the municipal level. Baseline covariates such as age, sex, and frailty status will be included as fixed effects. Cluster size variability will be adjusted using weighted estimates if required. Missing data will be addressed using multiple imputation. No interim analysis is planned.\nSubgroup analyses will be performed by stratifying participants by baseline frailty, cognitive status, medication use, and living arrangement.\n\nEthics and Dissemination\nEthics approval has been obtained from the institutional review board. Informed consent will be secured before data collection. All data will be anonymized, securely stored, and handled in compliance with the Japanese Personal Information Protection Law. Study results will be disseminated via peer-reviewed journals and community reports.\n\nFuture Directions\nBased on outcomes, we will explore broader scalability across Japan and develop AI-assisted feedback mechanisms. Additional research will evaluate long-term impacts on frailty prevention and quality of life.\n\n\nReferences\n[1] Faubel, R., López-García, E., Guallar-Castillón, P., Balboa-Castillo, T., Gutiérrez-Fisac, J. L., Banegas, J. R., & Rodríguez-Artalejo, F. (2009). Sleep duration and health-related quality of life among older adults: a population-based cohort in Spain. Journal of the American Geriatrics Society, 57(3), 504–510. https://pubmed.ncbi.nlm.nih.gov/19725257/\n[2] Stone, K. L., Ewing, S. K., Ancoli-Israel, S., Ensrud, K. E., Redline, S., Bauer, D. C., & Cummings, S. R. (2009). Self-reported sleep and nap habits and risk of mortality in a large cohort of older men. Journal of the American Geriatrics Society, 57(4), 604–611. https://pubmed.ncbi.nlm.nih.gov/19220560/\n[3] Yeo, Y., Kim, J., & Son, H. (2023). Sleep health and quality of life in older adults: a systematic review and meta-analysis. BMC Geriatrics, 23, Article 318. https://pubmed.ncbi.nlm.nih.gov/37428712/\n[4] Zwarenstein, M., Treweek, S., Gagnier, J. J., Altman, D. G., Tunis, S., Haynes, B., ... & Moher, D. (2008). Improving the reporting of pragmatic trials: an extension of the CONSORT statement. BMJ, 337, a2390. https://doi.org/10.1136/bmj.a2390\n[5] Soldatos, C. R., Dikeos, D. G., & Paparrigopoulos, T. J. (2000). Athens Insomnia Scale: validation of an instrument based on ICD-10 criteria. Journal of Psychosomatic Research, 48(6), 555–560. https://doi.org/10.1016/S0022-3999(00)00095-7\n[6] Morin, C. M., Belleville, G., Bélanger, L., & Ivers, H. (2007). The Insomnia Severity Index: psychometric indicators to detect insomnia cases and evaluate treatment response. Sleep, 30(5), 601–605. https://doi.org/10.1093/sleep/30.5.601\n[7] Russell, D. W. (1996). UCLA Loneliness Scale (Version 3): Reliability, validity, and factor structure. Journal of Personality Assessment, 66(1), 20–40. https://doi.org/10.1207/s15327752jpa6601_2\n[8] Lubben, J., Blozik, E., Gillmann, G., Iliffe, S., von Renteln Kruse, W., Beck, J. C., & Stuck, A. E. (2006). Performance of an abbreviated version of the Lubben Social Network Scale among three European community-dwelling older adult populations. The Gerontologist, 46(4), 503–513. https://doi.org/10.1093/geront/46.4.503\n[9] Sheikh, J. I., & Yesavage, J. A. (1986). Geriatric Depression Scale (GDS): Recent evidence and development of a shorter version. Clinical Gerontologist, 5(1-2), 165–173. https://doi.org/10.1300/J018v05n01_09\n[10] Folstein, M. F., Folstein, S. E., & McHugh, P. R. (1975). \"Mini-mental state\". A practical method for grading the cognitive state of patients for the clinician. Journal of Psychiatric Research, 12(3), 189–198. https://doi.org/10.1016/0022-3956(75)90026-6\n[11] Joanna Briggs Institute. (2023). FAME: A framework to guide the implementation of evidence in health care. Retrieved from https://jbi.global/ebp/fame-framework\n\n"
+  },
+  "comments": [
+    {
+      "comment_text": "Please indicate in the title that this is a protocol article.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain at the end of the Introduction section that this is a post-hoc protocol.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the introduction, please add citations to studies on the association between living alone and sleep disturbances.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider including more citations to relevant studies (preferably more recent studies and review studies, if available).",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the introduction, please explain how this study fits into previous research on the use of ICT in sleep interventions for older adults living alone.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify if there is a need for ICT interventions for sleep in community-based settings.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain in the introduction which health behaviors were focused on in this study and their link to sleep problems.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the methods, please clarify if all the measures used have shown reliability and validity for use with the study population.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the methods, please explain how the changes in routine around exercise, nutrition, and sleep were recorded.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the methods, please explain what was rated by the family members of the participants.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the methods, please explain how the assessment of perceived sleep quality differs from that measured by the AIS.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the methods, please explain for which participants data on sleep medication and care risk were examined.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the methods, please explain what the \"responder\" and \"non-responder\" categories related to. In the methods, please explain which participants took part in the interviews. In the methods, please provide more explanation of how the themes were mapped onto the FAME framework.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add a short results section.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c014",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add a short discussion section that includes a consideration of the study limitations.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c015",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain in the abstract the link between living alone and sleep problems.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c016",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider removing the trial registration subsection of the abstract.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c017",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider explaining in the cover letter the current status of the trial registration.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c018",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please change \"The intervention group\" to \"An intervention group\" in the Methods subsection of the Abstract.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c019",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide a definition for the abbreviation ICT.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c020",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please discuss in the conclusions subsection of the abstract the main message of the paper.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c021",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the methods, please explain how the presence and type of sleep-related difficulties were determined. In the methods, please provide more details about the sleep seminar. In the methods, please provide more details about the trained health professionals. In the methods, please explain what the tailored preventive guidance focused on. In the methods, please provide citations to all concepts, methods, and measures used (please see my detailed comments above in the Methods section of this report). In the methods, please provide more information about the sleep medicine workshops provided. In the methods, please explain what aspects of sleep experience the DBAS-16 measures.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c022",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the methods, please explain whether covariate data were collected for all participants. In the methods, please define the abbreviation NTT-PARAVITA.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2503-198368-Yamakawa-RF-FS-EXP-c023",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Diane Williams, PhD",
+    "field": null
+  }
+}

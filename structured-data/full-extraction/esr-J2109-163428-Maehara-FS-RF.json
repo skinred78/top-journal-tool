@@ -1,0 +1,94 @@
+{
+  "id": "esr-J2109-163428-Maehara-FS-RF",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Single-cell RNA-seq of affected salivary glands from IgG4-related  disease identify characterization of lesional CD4+ and CD8+ cytotoxic T  lymphocytes",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "Please add information on the data analysis and quality control in the method section.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-163428-Maehara-FS-RF-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please emphasize the reason for conducting this study in the introduction and consider clarifying the study objective in greater detail.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-163428-Maehara-FS-RF-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add more discussion in relation to published literature.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2109-163428-Maehara-FS-RF-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please revise figures to higher resolution.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-163428-Maehara-FS-RF-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add missing references/citations to the listed sentences.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-163428-Maehara-FS-RF-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please double check the requirements of the target journal, some elements such as “key messages” is missing.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-163428-Maehara-FS-RF-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please modify the results section of the abstract to clarify that scRNA-seq analysis was not carried out for SjS samples.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-163428-Maehara-FS-RF-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add the demographic data of the patients from whom samples were collected.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-163428-Maehara-FS-RF-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please check the data discrepancy in the legend of Fig 1.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-163428-Maehara-FS-RF-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider elaborating on the limitations of the current study and/or future experiments needed.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2109-163428-Maehara-FS-RF-c010",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Nadiah Abu, PhD",
+    "field": null
+  }
+}

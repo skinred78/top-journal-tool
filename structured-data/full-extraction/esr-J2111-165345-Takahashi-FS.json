@@ -1,0 +1,118 @@
+{
+  "id": "esr-J2111-165345-Takahashi-FS",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Development of transient receptor potential in mouse brain slice  preparations during exposure to hypotonic solution as revealed by  brain cell edema and calcium elevation",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "In the Introduction section, please provide additional information on the significance of TRP channels in the brain for human health and disease and discuss brain developmental aspects to set the background for the study.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2111-165345-Takahashi-FS-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain why the lack of studies on TRP channel development is important to indicate the significance of the gap in current research knowledge.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2111-165345-Takahashi-FS-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please define the study objective in more specific terms that match the study conclusions. In the Materials and Methods section, please provide additional information, including the number of experimental animals in each group and the number of biological and technical replicates performed in each experiment.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2111-165345-Takahashi-FS-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please either provide information on the expression of TRP channel subtypes in the brain slices and on the effects of their activation/inhibition on the findings or indicate the lack of this information as a study limitation.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2111-165345-Takahashi-FS-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the Results section, please ensure that all figures and their panels have been referred to in the text in numerical order, specific numbers instead of the general findings are reported, and the figure legends are included in the manuscript.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2111-165345-Takahashi-FS-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please describe the statistical methods in more detail, including the normality of the data and the name of the used statistical software.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2111-165345-Takahashi-FS-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include the p-values and, where applicable, other indicators of statistical significance when reporting the data.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2111-165345-Takahashi-FS-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include a limitations statement in the Discussion section.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2111-165345-Takahashi-FS-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide the number of the ethical permission, if available.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2111-165345-Takahashi-FS-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please indicate for how long the animals were housed before experimentation (the acclimatization period).",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2111-165345-Takahashi-FS-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please ensure that the manufacturers have been indicated for all reagents.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2111-165345-Takahashi-FS-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In Figure 1, please label the x- and y-axes. Further, please ensure that the scale bar is defined in the figure legend.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2111-165345-Takahashi-FS-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add missing/insufficient citations and discuss in more detail the findings of the study in the light of previously published literature.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2111-165345-Takahashi-FS-c013",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Zoya Marinova, MD, PhD",
+    "field": null
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "id": "esr-J2201-167087-YAMASAKI-FS",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Short communication",
+    "text": "Short communication\nAssociation between cancer incidence and habitual balneotherapy among Japanese older adults: A retrospective study in Beppu\n\nSatoshi Yamasaki1, 2*, Yuta Okumura1, Toyoki Maeda1, Takahiko Horiuchi1\n\n1Department of Internal Medicine, Kyushu University Beppu Hospital, Beppu, Japan\n2Department of Hematology and Clinical Research Institute, National Hospital Organization Kyushu Medical Center, Fukuoka, Japan\n\nRunning title: Preventive effects of balneotherapy for cancer\n*Corresponding author: Satoshi Yamasaki, MD, PhD, Department of Internal Medicine, Kyushu University Beppu Hospital, 4546 Tsurumihara, Tsurumi, Beppu, Oita 874-0838, Japan\nTel: +81-977-27-1600; Fax: +81-977-27-1641; E-mail: yamas009@gmail.com\n\nEthics approval and consent to participate\nThis was a retrospective study with no experimental interventions. The study was approved by the Institutional Review Board of Kyushu University Hospital in Japan. Informed consent was obtained from all individual participants included in the study.\n\nConsent for publication\nAll named authors met the International Committee of Medical Journal Editors criteria for authorship of this article, take responsibility for the integrity of the work as a whole, and provided their approval for this version to be published.\n\nAvailability of data and material\nWe used data of questionnaire performed at 2011 in Beppu city, Japan.\n\nCompeting interests\nAll authors have no competing interest.\n\nFunding\nNo funding or sponsorship was received for this study or publication of this article. The article processing charges were funded by the authors.\n\nAuthors' contributions\nS. Y. designed the study, analyzed the data, and prepared the manuscript. S. Y., Y. O., T. M., and T. H. prepared and reviewed the manuscript.\n\nAcknowledgements\nWe thank the patients and clinical staff for their participation in the study. The article processing charges were funded by the authors. We thank _____________, from Edanz (https://jp.edanz.com/ac) for editing a draft of this manuscript.\n\nAbstract\nBackground: Natural therapy with thermal therapy and balneotherapy are practiced for the management of various disease including cancer.\nMethods: To evaluate comprehensive preventive effects of long-term balneotherapy for adults aged ≥65 years, we assessed the prevalence of cancer (n=1417 out of 10428) in an questionnaire study carried out in Beppu.\nResults: In a separate multivariable logistic regression model built for inference, age (≥85 years old; odds ratio [OR], 1.750; 95% CI, 1.380-2.210), female sex (OR, 0.740; 95% CI, 0.661-0.828), history of hypertension (OR, 0.874; 95% CI, 0.777-0.983), renal disease (OR, 1.510; 95% CI, 1.160-1.970) and collagen disease (OR, 1.580; 95% CI, 1.120-2.220), and hot spring time (9:00 to 13:00: OR, 1.380; 95% CI, 1.090-1.760) were independently significantly associated with history of cancer during lifetime.\nConclusions: This study support our hypothesis that habitual daily hot spa in the morning was associated with development of cancer. These findings suggest that daily hot spa in the afternoon might help inhibition of cancer development inhibited by chronic stress-induced sleep disturbances in adults aged ≥65 years.\n\nKeywords: cancer; balneotherapy; daily hot spa; elderly\n\nBackground\nGlobally, the incidence of cancers was higher in transitioned countries compared to transitioning countries for both sexes and death rates for female breast cancer were higher in transitioning versus transitioned countries (15.0 vs 12.8 per 100000) [1]. The incidence rates of major cancers are leveling off among males and are increasing slightly among females in the United States [2]. The analysis of cancer trends in Japan revealed that the age-standardized rate of all-cancer incidence started to decrease in males and level off in females in 2010 after a long-term intermittent increase [3]. These decreasing trends in transitioning countries have been interpreted as having resulted from effective cancer control policies, including tobacco control, screening test use, diagnostic practices, and treatment advances [4-7]. Efforts for cancer prevention measures and provision of cancer care in transitioning countries is critical for global cancer control.\nBalneotherapy has gone global from Japan to Asia and all over the world. Maeda et al. reported the association between hot spa-bathing and the occurrence of cancer in elderly men [8]. However, detailed relationship between balneotherapy and preventive effects of cancer was still unknown.\nTo address the evident gap in the management of elderly patients with cancer, we conducted a retrospective investigation in the data analysis using former questionnaires and develop a novel approach for balneotherapy. The aim of this study was to investigate the preventive effect of cancer used by balneotherapy for adults aged ≥65 years.\n\nMethods\nParticipants selection\nWe retrospectively reviewed the questionnaire survey at 2011 of 11146 responses aged ≥65 years who were living in Beppu city [8]. We analyzed a total of 10428 participants at 2011, of which were valid of age, sex, disease history, and hot spa-bathing habits after checking all information written by responders (Table 1), and was previously developed and described [8].\nThe examined variables were as follows: age, sex, disease history, including depression, ischemic heart disease, arrhythmia, hypertension, stroke, gout, asthma, diabetes mellitus, hyperlipidemia, renal disease, chronic hepatitis, collagen disease and allergy, and hot spa-bathing habits, including frequency, duration of immersion, years of habit, time and type. Informed consent to participate in the study was obtained by providing participants with information on our hospital website. The study was performed in accordance with the institutional guidelines and the principles of the Declaration of Helsinki. The protocol was approved by the institutional review board.\n\nStatistical methods\nWe analyzed the frequencies and descriptive statistics of the participants variables. Intergroup differences in categorical variables were expressed as numbers and percentages. The chi-square statistical method was used for testing relationships between categorical variables. Univariable and multivariable logistic regression models were used to determine associations between variables and history of cancer. Covariates significant at p <0.05 in univariate analysis were included in the multivariate analysis. All tests were two-sided, 95% confidence intervals were calculated, and p <0.05 was considered statistically significant. Analyses were conducted using EZR (Saitama Medical Center, Saitama, Japan; http://www.jichi.ac.jp/saitama-sct/SaitamaHP.files/statmedEN.html) [9], which is a graphical user interface for R (The R Foundation for Statistical Computing, version 2.13.0; www.r-project.org), and a modified version of R commander (version 1.6-3) designed to add statistical functions.\n\nResults\nOverall, 1417 of 10428 participants (13.5%) had history of cancer including esophagus (n=13, 0.9%), stomach (n=293, 20.6%), colon (n=28, 1.9%), liver (n=61, 4.3%), pancreas (n=10, 0.7%), lung (n=111, 7.8%), skin (n=45, 3.1%), breast (n=194, n=13.6%), prostate (n=217, 15.3%), uterus (n=108, 7.6%), ovary (n=25, 1.7%), urinary bladder (n=73, 3.3%), kidney (n=47, 3.3%), brain (n=19, 1.3%) and thyroid (n=96, 6.7%) cancer, lymphoma (n=34, 2.3%), oral (n=2, 0.1%), larynx (n=3, 0.2%), bone (n=2, 0.1%), myeloma (n=2, 0.1%), leukemia (n=4, 2.8%), and unknown (n=30, 2.1%). The baseline characteristics of the participants with cancer during lifetime or previous year are presented in Table 1 and Supplemental table 1 (except for <10 participants). Responders with stomach cancer (n=289, 98.6%) were the highest number among responders with cancer during previous year. In a univariable logistic regression model built for inference, age (70-74 years old; odds ratio [OR], 1.170; 95% CI, 1.000-1.370; p=0.044 and ≥85 years old; OR, 1.730; 95% CI, 1.370-2.180; p<0.001), female sex (OR, 0.736; 95% CI, 0.654-0.828; p<0.001), hypertension (OR, 0.884; 95% CI, 0.786-0.995; p=0.041), renal disease (OR, 1.590; 95% CI, 1.220-2.070; p<0.001), and collagen disease (OR, 1.540; 95% CI, 1.100-2.170; p=0.012), and hot spring time (9:00 to 13:00: OR, 1.400; 95% CI, 1.100-1.780; p=0.0059) were significantly associated with influencing history of cancer during lifetime (Table 2), and age (70-74 years old; OR, 1.340; 95% CI, 1.000-1.790; p=0.047 and ≥85 years old; OR, 1.580; 95% CI, 1.020-2.460; p=0.042), female sex (OR, 0.413; 95% CI, 0.335-0.510; p<0.001), arrhythmia (OR, 1.490; 95% CI, 1.090-2.030; p=0.012), and hot spring time (9:00 to 13:00: OR, 1.590; 95% CI, 1.020-2.490; p=0.041) were significantly associated with influencing history of cancer previous year (Table 3). In a multivariable logistic regression model built for inference, age (≥85 years old; OR, 1.750; 95% CI, 1.380-2.210; p<0.001), female sex (OR, 0.740; 95% CI, 0.661-0.828; p<0.001), hypertension (OR, 0.874; 95% CI, 0.777-0.983; p=0.024), renal disease (OR, 1.510; 95% CI, 1.160-1.970; p=0.0020), collagen disease (OR, 1.580; 95% CI, 1.120-2.220; p=0.0090), and hot spring time (9:00 to 13:00: OR, 1.380; 95% CI, 1.090-1.760; p=0.0080) were significantly associated with influencing history of cancer during lifetime (Table 2), and age (≥85 years old; OR, 1.600; 95% CI, 1.030-2.500; p=0.037), female sex (OR, 0.413; 95% CI, 0.335-0.509; p<0.001), and hot spring time (9:00 to 13:00: OR, 1.610; 95% CI, 1.030-2.520; p=0.0037) were significantly associated with influencing history of cancer during previous year (Table 3). These findings support the hypothesis that history of cancer can be predicted using habitual hot spa in the afternoon.\n\nDiscussion\nIn this study, we analyzed that comprehensive preventive effects of long-term balneotherapy for adults aged ≥65 years and we found that age ≥85 years old, female sex, history of hypertension, renal disease and collagen disease, and habitual hot spa in the morning were significantly associated with history of cancer during lifetime, and age ≥85 years old, female sex, and habitual hot spa in the morning were significantly associated with history of cancer during previous year. These results support our hypothesis that habitual daily hot spa in the morning was associated with development of cancer. These findings suggest that daily hot spa in the afternoon might help inhibition of cancer development inhibited by chronic stress-induced sleep disturbances.\nThe implications of our data could be extrapolated by comparing with the history of cancer using the questionnaire survey in adults aged ≥65 years. Our study found that hot spa in the afternoon, which has improve sleep disorders, might be associated with prevention of cancer in adults aged ≥65 years. Tai et al. reported that hot spa before bedtime is significantly associated with shorter sleep onset latency and higher distal-proximal skin temperature gradient among the large-scale older population [10]. Recent coronavirus disease 2019 (COVID-19) pandemic has placed both infected and uninfected people at the risk for developing psychiatric and mental health disorders including sleep disturbances [11, 12]. It is therefore possible that daily hot spa before bedtime may be interpreted as having resulted from effective cancer control during COVID-19 pandemic.\nAccording to our data, age of ≥85 years old and female sex were significantly associated with history of cancer. Laukkanen et al showed that Finnish sauna bathing is not associated with the risk of cancer in a middle-age male [13], not in an elderly female like our study. Similar with our study, there was the data on frequency of sauna bathing, but not time, such as morning, afternoon and evening. The findings particularly for elderly women need further exploration given the power to evaluate site-specific cancers, especially female breast cancer.\nRegarding of disease history, hypertension, renal disease and collagen disease during lifetime and arrythmia during primary year were associated with history of cancer. As patients with hypertension, the prevalence of hypertension in cancer patients and survivors is greater compared with the general population [14]. This calls for future investigations into the relationship between hypertension and balneotherapy in order to provide a more complete picture of the clinical impact of daily hot spa. Additionally, hypertension, renal disease, and cancer have several common risk factors, including smoking, diabetes mellitus, and obesity [15]. Cancers and cancer-related treatments cause hypertension and mediate the develop of hypertension through nephrotoxicity [16]. Regarding of collagen disease, studies in vitro and in vivo have provided evidence for a causal relationship between collagen organization, stromal stiffness and tumor progression [17-22]. During primary year of cancer development, the relationship between the prevalence of cancer and arrhythmia might have resulted in cancer treatment, including many targeted therapies with a significant burden because of adverse effects from cardiac arrhythmias [23]. These findings indicate that populations with renal disease, collagen disease and arrhythmia may recommend evaluating cancer screening in order to assess the prevalence of cancer.\nOur retrospective study had some limitations that should be acknowledged. First, some selection bias were common across responders of questionnaires; however, bias remained due to differences in data selection. Second, a weakness of this study is the possibility that important history of cancer were overlooked because this information depended on questionnaires written by responders; to minimize bias, we limited the inclusion criteria of which were valid of age, sex, disease history, and hot spa-bathing habits. Third, we have no data about the treatment and outcomes of cancer; for nest step, further studies are needed to assess the details of treatment and outcomes in site-specific cancers. Last, the purpose of this study was to summarize the relationship between prevention of cancer and habitual daily hot spa, but a weak point is that it was difficult to interpret the obtained evidence because it did not evaluate the quality of data from questionnaires.\nIn conclusion, this study found that habitual daily hot spa in the afternoon were significantly associated with prevention of cancer. It is important to prioritize clinical trials of the prevalence of cancer, including an approach to the monitoring and management of hypertension, arrhythmia, renal disease and collagen disease. These findings suggest that daily hot spa before bedtime helps reduced stress, prevention of sleep disorder and reduced incidence of cancer.\n\nReferences\n1. Sung H, Ferlay J, Siegel RL, Laversanne M, Soerjomataram I, Jemal A, Bray F.Global Cancer Statistics 2020: GLOBOCAN Estimates of Incidence and Mortality Worldwide for 36 Cancers in 185 Countries. CA Cancer J Clin. 2021;71:209-249.\n2. Henley SJ, Ward EM, Scott S, Ma J, Anderson RN, Firth AU, Thomas CC, Islami F, Weir HK, Lewis DR, Sherman RL, Wu M, Benard VB, Richardson LC, Jemal A, Cronin K, Kohler BA. Annual Report to the Nation on the Status of Cancer, part I: National cancer statistics. Cancer. 2020;126:2225–2249.\n3. Katanoda K, Hori M, Saito E, Shibata A, Ito Y, Minami T, Ikeda S, Suzuki T, Matsuda T. Updated Trends in Cancer in Japan: Incidence in 1985-2015 and Mortality in 1958-2018-A Sign of Decrease in Cancer Incidence. J Epidemiol. 2021;31:426-450.\n4. Edwards BK, Ward E, Kohler BA, Eheman C, Zauber AG, Anderson RN, Jemal A, Schymura MJ, Lansdorp-Vogelaar I, Seeff LC, van Ballegooijen M, Goede SL, Ries LA. Annual report to the nation on the status of cancer, 1975–2006, featuring colorectal cancer trends and impact of interventions (risk factors, screening, and treatment) to reduce future rates. Cancer. 2010;116:544–573.\n5. Guo F, Cofie LE, Berenson AB. Cervical cancer incidence in young U.S. females after human papillomavirus vaccine introduction. Am J Prev Med. 2018;55:197–204.\n6.  Holford TR, Meza R, Warner KE, Meernik C, Jeon J, Moolgavkar SH, Levy DT. Tobacco control and the reduction in smoking-related premature deaths in the United States, 1964–2012. JAMA. 2014;311:164–171.\n7. Thun M, Peto R, Boreham J, Lopez AD. Stages of the cigarette epidemic on entering its second century. Tob Control. 2012;21:96–101.\n8. Maeda T, Mimori K, Suzuki S, Horiuchi T, Makino N. Preventive and promotive effects of habitual hot spa-bathing on the elderly in Japan. Sci Rep. 2018; 8: 133.\n9. Kanda Y. Investigation of the freely available easy-to-use software 'EZR' for medical statistics. Bone Marrow Transplant. 2013; 48: 452-458.\n10. Tai Y, Obayashi K, Yamagami Y, Yoshimoto K, Kurumatani N, Nishio K, Saeki KJ. Hot-water bathing before bedtime and shorter sleep onset latency are accompanied by a higher distal-proximal skin temperature gradient in older adults. Clin Sleep Med. 2021; 17: 1257-1266.\n11. Mandelkorn U, Genzer S, Choshen-Hillel S, Reiter J, Meira E Cruz M, Hochner H, Kheirandish-Gozal L, Gozal D, Gileles-Hillel A. Escalation of sleep disturbances amid the COVID-19 pandemic: a cross-sectional international study. J Clin Sleep Med. 2021;17:45-53.\n12. Deng J, Zhou F, Hou W, Silver Z, Wong CY, Chang O, Huang E, Zuo QK. The prevalence of depression, anxiety, and sleep disturbances in COVID-19 patients: a meta-analysis. Ann N Y Acad Sci. 2021;1486:90-111.\n13. Laukkanen JA, Mäkikallio TH, Khan H, Laukkanen T, Kauhanen J, Kunutsor SK.Finnish sauna bathing does not increase or decrease the risk of cancer in men: A prospective cohort study. Eur J Cancer. 2019;121:184-191.\n14. Armstrong GT, Oeffinger KC, Chen Y, Kawashima T, Yasui Y, Leisenring W, Stovall M, Chow EJ, Sklar CA, Mulrooney DA, Mertens AC, Border W, Durand JB, Robison LL, Meacham LR. Modifiable risk factors and major cardiac events among adult survivors of childhood cancer. J Clin Oncol. 2013;31:3673-3680.\n15. Kantor AF, Li FP, Janov AJ, Tarbell NJ, Sallan SE. Hypertension in long-term survivors of childhood renal cancers. J Clin Oncol. 1989;7:912-915.\n16. Cohen JB, Geara AS, Hogan JJ, Townsend RR. Hypertension in cancer patients and survivors: epidemiology, diagnosis, and management. JACC CardioOncol. 2019;1:238-251.\n17. Chaudhuri O, Koshy ST, Branco da Cunha C, Shin JW, Verbeke CS, Allison KH, Mooney DJ. Extracellular matrix stiffness and composition jointly regulate the induction of malignant phenotypes in mammary epithelium. Nat Mater. 2014;13:970-978.\n18. Provenzano PP, Inman DR, Eliceiri KW, Keely PJ. Matrix density-induced mechanoregulation of breast cell phenotype, signaling and gene expression through a FAK-ERK linkage. Oncogene. 2009;28:4326-4343.\n19. Levental KR, Yu H, Kass L, Lakins JN, Egeblad M, Erler JT, Fong SF, Csiszar K, Giaccia A, Weninger W, Yamauchi M, Gasser DL, Weaver VM. Matrix crosslinking forces tumor progression by enhancing integrin signaling. Cell. 2009;139:891-906.\n20. Mekhdjian AH, Kai F, Rubashkin MG, Prahl LS, Przybyla LM, McGregor AL, Bell ES, Barnes JM, DuFort CC, Ou G, Chang AC, Cassereau L, Tan SJ, Pickup MW, Lakins JN, Ye X, Davidson MW, Lammerding J, Odde DJ, Dunn AR, Weaver VM. Integrin-mediated traction force enhances paxillin molecular associations and adhesion dynamics that increase the invasiveness of tumor cells into a three-dimensional extracellular matrix. Mol Biol Cell. 2017;28:1467-1488.\n21. Pickup MW, Laklai H, Acerbi I, Owens P, Gorska AE, Chytil A, Aakre M, Weaver VM, Moses HL. Stromally derived lysyl oxidase promotes metastasis of transforming growth factor-beta-deficient mouse mammary carcinomas. Cancer Res. 2013;73:5336-5346.\n22. Maller O, Drain AP, Barrett AS, Borgquist S, Ruffell B, Zakharevich I, Pham TT, Gruosso T, Kuasne H, Lakins JN, Acerbi I, Barnes JM, Nemkov T, Chauhan A, Gruenberg J, Nasir A, Bjarnadottir O, Werb Z, Kabos P, Chen YY, Hwang ES, Park M, Coussens LM, Nelson AC, Hansen KC, Weaver VM. Tumour-associated macrophages drive stromal cell-dependent collagen crosslinking and stiffening to promote breast cancer aggression. Nat Mater. 2021;20:548-559.\n23. Buza V, Rajagopalan B, Curtis AB. Cancer Treatment-Induced Arrhythmias: Focus on Chemotherapy and Targeted Therapies.Circ Arrhythm Electrophysiol. 2017;10:e005443."
+  },
+  "comments": [
+    {
+      "comment_text": "Please consider using the term ‘hot spa bathing’ or ‘thermal spring bathing’ instead of balneotherapy in your title.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider removing the term ‘incidence’ from your title.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please omit the word ‘preventive’ from your short title.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rewrite the background section of your abstract to better reflect the epidemiological theme of your research.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please state your study objectives clearly in the background section of your abstract.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please modify the conclusion in your abstract to reflect your study findings.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider whether you would like to replace ‘balneotherapy’ with ‘hot spa bathing’ or ‘thermal spring bathing’ in your abstract and throughout your manuscript.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your background section, please correct the statement that your study addresses cancer management.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rewrite your study aim for greater clarity and to omit the word ‘preventive’.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please acknowledge the lack of information on other patient characteristics in your study.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please delete any attribution of influence when quoting the statistical association of cancer with morning bathing.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider deleting the last sentence of your results.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your discussion, please specify that habitual daily hot spa in the morning was associated with recent or past history of cancer (not development of cancer).",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please do not draw an association between afternoon bathing and cancer as your statistics do not clearly show it.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c014",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please delete the attribution of cancer to sleep disturbance as this is not a feature of your study protocol.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c015",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include data about cancer prevalence in the general population to compare and better display your findings.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c016",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include some discussion on possible mechanisms whereby morning bathing could be more strongly associated with cancer.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c017",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please quote relevant literature in support of your hypothesis that time of bathing during the day may be relevant.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c018",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention the variability of thermal springs temperature and mineral content as a confounding study limitation.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c019",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please limit your study conclusion to claims that result directly from your results and are in alignment with your study design.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c020",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain the practice of hot spa bathing in Beppu for a global readership.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c021",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please note that nationally distinct forms of hot spa bathing and balneotherapy for diseases exists all over the world.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c022",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider deleting (or summarizing) the cancer type data in the beginning of your results.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c023",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider simplifying and shortening your tables by deleting data that is irrelevant to your research.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c024",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider deleting any mention of the effect of COVID-19 pandemic as your study data effectively predates it.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2201-167087-YAMASAKI-FS-c025",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Sushil Dawka, MS",
+    "field": null
+  }
+}

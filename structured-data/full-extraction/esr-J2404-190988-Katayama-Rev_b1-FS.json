@@ -1,0 +1,62 @@
+{
+  "id": "esr-J2404-190988-Katayama-Rev_b1-FS",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Professor Naoya Katayama",
+    "text": "Professor Naoya Katayama\nFaculty of Economics,\nKansai University\n3-3-35, Yamate-cho, Suita-shi, Osaka\n564-8680\nJAPAN\nE-mail: katayama@kansai-u.ac.jp\nApril 2024\nProfessor Robert Taylor\nRoom EBS.2.12\nEssex Business School\nUniversity of Essex\nWivenhoe Park\nColchester CO4 3SQ\nUK\n\nDear Professor Robert Taylor,\n\nI would like to submit the manuscript “Least Squares Estimation of Cointegrating Vector and Lag in Nonstationary Time Series with Partial Bubble Periods’’ for possible publication of Special Issue on Recent Developments in Time Series Methods for Detecting Bubbles and Crashes in the Journal of Time Series Analysis. This paper deals with a cointegration model in which the bubble period is included in the observation period. We then demonstrate consistency and asymptotic non-normality for the estimator of the cointegration vector. This paper has not been published anywhere, nor has it been submitted to any other academic journal.\n\nYours sincerely,\nNaoya Katayama\n\n\n"
+  },
+  "comments": [
+    {
+      "comment_text": "Please ensure that the title directly represents information provided in the abstract and main text.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-190988-Katayama-Rev_b1-FS-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please ensure that there are no large conceptual leaps between sentences in the abstract and introduction. Ideally, each sentence should flow naturally to the next so that the reader can follow the explanation easily.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-190988-Katayama-Rev_b1-FS-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify the objectives of the study. Please ensure that the objectives are stated clearly and explicitly, and mentioned using consistent terminology in the abstract, introduction, and conclusion.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2404-190988-Katayama-Rev_b1-FS-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider making the introduction more concise by moving detailed mathematical text to an alternative section.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2404-190988-Katayama-Rev_b1-FS-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please ensure that the keywords are represented in the title/abstract.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2404-190988-Katayama-Rev_b1-FS-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider checking whether literature was published within the last five years on the key concepts in the study.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2404-190988-Katayama-Rev_b1-FS-c006",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Maxine Garcia, PhD",
+    "field": null
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "id": "esr-J2102-154705-Takahashi-FS-CTM",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "COVID-19 infection with invasive candidiasis that could be confirmed by  postmortem needle biopsy",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "Please ensure that your title page contains all relevant information as required by your target journal.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain the national and institutional regulations for autopsies in COVID-19 deaths that applied to your patient.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please also explain the need to obtain postmortem confirmation of the diagnosis of invasive candidiasis in your patient.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rewrite your abstract conclusion to clearly state that needle biopsy was intended to confirm the invasive candidiasis that developed in the COVID-19 patient.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your abstract, please clarify that you are recommending needle biopsy of major solid viscera as a simple substitute for postmortem tissue sampling if a formal autopsy is not performed.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rewrite your study objectives to accurately reflect your rationale for reporting this case.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please confirm whether you used the BioPince® needle from Argon Medical, and amend your text accordingly.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide a justification for your use of Favipiravir. Edanz Group – Expert Scientific Review Report: Case Report",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please cite a study reference supporting the use of Favipiravir in COVID-19.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention the timing and outcome of the first blood culture.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention the Candida species identified on blood culture, if known.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please moderate your statement attributing hemodynamic deterioration to onset of candidemia as there is no evidence for this.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention the clinical evidence for intestinal ischemia.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please do not attribute the invasive candidiasis to GI mucosal damage which was an effect rather than a cause.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c014",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please correct ‘invasive candidemia’ to ‘invasive candidiasis’ in the legend for figure 7 as well as in your text.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c015",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In Figure 1, please correct the vasopressin dose to 1.8 IU/h.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c016",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rewrite the legend for figure 7 for added clarity and detail.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c017",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please shift the description of biopsy technique and histopathology findings from your discussion to the case presentation section of your article.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c018",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please discuss the histology findings with relevant references from the published scientific literature.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c019",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please translate Japanese language references to meet the requirements of your target journal.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c020",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please name all authors in your reference list in line with standard citation formats as required by your target journal.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c021",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention that consent for publication was obtained.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c022",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please state clearly that consent for postmortem tissue sampling was obtained prior to the needle biopsy.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c023",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider rearranging and shortening your title to improve its focus.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c024",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand CHDF and VA-ECMO on first use in your abstract.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c025",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please change ‘epidemic’ to ‘pandemic’ in your introduction.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c026",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider rewriting the opening sentence of your introduction.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c027",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider rewriting or deleting your statement about the lack of effective vaccines.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c028",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention the presence or absence of comorbidities in your patient. Edanz Group – Expert Scientific Review Report: Case Report",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c029",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention that the biopsy needle used was a triaxial core biopsy needle that provided greater tissue volume than side-notch needles.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c030",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention the length (10/15/20 cm) and gauge (16/18 G) of needle used.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c031",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "You may also mention whether or not you used the echogenic co-axial introducer needles and ultrasound guidance.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c032",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand the abbreviations for drugs and procedures in Figure 1 in a footnote.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c033",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please replace CRRT with CHDF in Figure 1.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c034",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand PAS, MEPM and VCM on first usage in your text.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c035",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please change ‘revealed’ to ‘confirmed’ in your concluding paragraph.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c036",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider incorporating relevant material from Evert K et al. (2021) and Elsoukkary SS, et al (2021) or other research papers to broaden your discussion.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c037",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please be aware that some journals that accept case reports limit the number of authors.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154705-Takahashi-FS-CTM-c038",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Sushil Dawka, MS",
+    "field": null
+  }
+}

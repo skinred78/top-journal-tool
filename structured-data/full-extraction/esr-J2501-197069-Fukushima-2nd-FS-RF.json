@@ -1,0 +1,62 @@
+{
+  "id": "esr-J2501-197069-Fukushima-2nd-FS-RF",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Long-term immunity in Japanese travelers after a single dose of yellow  fever vaccine",
+    "text": "Abstract\nBackground/Objectives: Yellow fever is an acute hemorrhagic zoonotic disease that can cause severe liver damage, renal failure, and hemorrhagic shock. No antiviral treatment is available; thus vaccination is a critical preventative measure. Although the World Health Organization revised their guidelines regarding the need for booster vaccination for  with the rationale that a single vaccination provides sufficient long-term immunogenicity, no studies have evaluated the long-term immunity in Japanese adults vaccinated against . This study evaluated the long-term persistence of immunogenicity in Japanese adults vaccinated with the  vaccine.\nMethods: This descriptive study enrolled 65 Japanese adults (35 men and 30 women aged 24–70 years) who received a single  vaccination >5 years previously. Serum levels of yellow fever virus neutraliz antibodies were measured by the 50% plaque reduction neutralization test.\nResults: We found that all study participants were seropositive for  neutraliz antibodies, even 10 years after the primary vaccination. At 5–9 years post-vaccination, the geometric mean antibody titer was 68.3 (95% confidence interval: 49.8–93.8) and at 10–25 years it was 43.9 (95% confidence interval: 31.0–61.9).\nConclusions: Our results indicate that a single vaccination with  vaccine provides adequate long-term immunity in Japanese adults and that booster vaccinations are not required. These findings will aid in the development of travel medicine guidelines and optimization of vaccination strategies by reducing the usage of medical resources and simplifying health requirements for travelers."
+  },
+  "comments": [
+    {
+      "comment_text": "Introduction: Please discuss the debate about whether a single dose of YF vaccine provides lifelong protection in more detail",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2501-197069-Fukushima-2nd-FS-RF-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Introduction and Discussion: Please explain why there might be a difference in long-term immunity between different races",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2501-197069-Fukushima-2nd-FS-RF-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Discussion: Please discuss your findings in the context of recent articles on long-term immunity after YF vaccination",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2501-197069-Fukushima-2nd-FS-RF-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider changing the title to be more informative.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2501-197069-Fukushima-2nd-FS-RF-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please define the abbreviations GMC and VMA",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2501-197069-Fukushima-2nd-FS-RF-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Figure 1. Please add a descriptive label and units to the y-axis.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2501-197069-Fukushima-2nd-FS-RF-c006",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "J. Ludovic Croxford, PhD",
+    "field": null
+  }
+}

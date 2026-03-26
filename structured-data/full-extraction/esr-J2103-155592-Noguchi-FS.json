@@ -1,0 +1,86 @@
+{
+  "id": "esr-J2103-155592-Noguchi-FS",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Safety and Efficacy of Sodium–glucose cotransporter 2 inhibitor in Kidney  Tranplants with Pretransplant Diabetes Mellitus: A Retrospective, Single-center,  Propensity Score Matching Analysis in 26 Transplants",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "Please shorten the abstract and include a results section.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2103-155592-Noguchi-FS-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide a detailed list of inclusion/exclusion criteria.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2103-155592-Noguchi-FS-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please describe in more details how were clinical data collected.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2103-155592-Noguchi-FS-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please discuss additional study limitation.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2103-155592-Noguchi-FS-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please state basic demographic characteristics of the patients in the results section (age and gender).",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2103-155592-Noguchi-FS-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please define the abbreviations only once, when you are using them for the first time in manuscript.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2103-155592-Noguchi-FS-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add missing/additional citation according to my comments above.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2103-155592-Noguchi-FS-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please describe in more details how was the diagnosis of preexisting diabetic retinopathy made.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2103-155592-Noguchi-FS-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider to present results from Table 3 only as a table.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2103-155592-Noguchi-FS-c009",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Mislav Jelakovic, MD",
+    "field": null
+  }
+}

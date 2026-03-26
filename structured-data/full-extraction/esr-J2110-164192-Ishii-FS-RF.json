@@ -1,0 +1,134 @@
+{
+  "id": "esr-J2110-164192-Ishii-FS-RF",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "November xx, 2021",
+    "text": "November xx, 2021\n\nDr. Holden Thorp\nEditor-in-Chief\nScience\n\nDear Dr. Thorp,\n\nPlease find enclosed out manuscript “Deliquescence caused by Organic Vapors” which we would like to be considered for publication as a Report in Science. None of the results described in this paper have been published or are under consideration for publication elsewhere. We have no conflicts of interest and agree to transfer copyright of this paper (including electronic rights) to Science.\nDeliquescent is one of essential phenomena as a result of the interactions between solid chemicals and water vapor (ex. S. T. Martin, Chem. Rev. 100, 3403–3454 (2000)). The deliquescent phenomenon is useful for capturing atmospheric water vapor, and calcium chloride has been practically used as a chemical desiccant. On the other hand, the deliquescent phenomenon caused by organic vapor has not been reported, nevertheless of the importance of removing environmental volatile organic compounds (VOCs) (ex. R. E. Hester, R. M. Harrison, Volatile Organic Compounds in the Atmosphere, The RSC Cambridge (1995)).\nIn this study, we report organic vapor-induced deliquescent phenomena, named as organic deliquescent, which were serendipitously discovered when investigating some solid materials in response to organic vapors. Our systematic experiments demonstrated that organic deliquescent was not unusual but generally observable phenomenon. Our findings offer novel insights into the interactions between solid materials and vapor molecules. In particular, the rule of thumb of “like dissolves like” allowed to design appropriate organic deliquescent for one of important volatile organic compounds, toluene vapor. Since the organic deliquescent phenomena can collect the amount of organic solvent larger than that of salts, they are promising to develop agents for collecting various VOCs. Therefore, we believe that the findings in this manuscript will provide valuable and useful information for the readers of Science.\n\nAs persons who can review this manuscript, we respectfully recommend the following researchers who are familiar with the interactions between solid materials and organic vapor molecules.\n\nProfessor Oliver S. Wenger\nDepartement für Chemie, Universitat Basel, Spitalstrasse 51, CH-4056 Basel, Switzerland\nE-mail: oliver.wenger@unibas.ch\n\nProfessor Luisa De Cola\nDipartimento Di Scienze Farmaceutiche, DISFARM, and Istituto Di Ricerche Farmacologiche Mario Negri, IRCCS, University of Milan, Milan, Italy\nE-mail: luisa.decola@unimi.it\n\nProfessor Vivian Wing-Wah Yam\nDepartment of Chemistry, The University of Hong Kong, Pokfulam Road, Hong Kong, China\nE-mail: wwyam@hku.hk\n\nProfessor Masako Kato\nDepartment of Applied Chemistry for Environment, Kwansei Gakuin University, Sanda, Hyogo, Japan.\nE-mail: katom@kwansei.ac.jp\n\nWe look forward to hearing from you at your earliest convenience.\n\nYours sincerely,\n\nProfessor Kazuyuki Ishii\nInstitute of Industrial Science\nThe University of Tokyo\n4-6-1 Komaba, Meguro-ku\nTokyo 153-8505, Japan\nTel: +81-3-5452-6306\nFax: +81-3-5452-6306\nE-mail: k-ishii@iis.u-tokyo.ac.jp"
+  },
+  "comments": [
+    {
+      "comment_text": "Please include a sentence in the abstract specifying the salts and solvents you used to demonstrate this curious phenomenon of organic deliquescence.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain the meaning of the term “deliquescence” in the abstract. You can do that in brackets after the term is first introduced.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand the Introduction with more information regarding the interactions and steps taking place when salts interact with water.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include a paragraph summarizing the factors with influence on the deliquescence of salts with water.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please summarize in the Introduction the methods described in the literature to monitor/measure the deliquescence of salts with water.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explicitly define the main objectives of your work in the last paragraph of the introduction.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include additional data for the salts and solvents (e.g., purity, source, etc…) in the supplemental information",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider performing thermogravimetric analysis on your samples to accurately monitor the organic deliquescence phenomenon with time",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please improve Figure 3 to make it more informative and scientifically sound.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please describe your results in the context of published literature on salt-water interactions.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include a discussion regarding the possible effects of impurities (in the salts or solvents) on the organic deliquescence phenomenon.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider measuring the vapor pressure of the organic liquid with time so that you can monitor the deliquescence process and complement your movies.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider performing appropriate statistical analysis over repetitive experiments in order to check the significance and validity of your results.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider providing p-values or other indicators of the statistical significance of your results.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c014",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include more references published preferentially within the last three years.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2110-164192-Ishii-FS-RF-c015",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Juan Carlos Serrano-Ruiz, PhD",
+    "field": null
+  }
+}

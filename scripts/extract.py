@@ -5,6 +5,7 @@ Extracts structured review comments from BMJ and ESR source data.
 See plans/extraction-pipeline-plan-GM.md for full specification.
 """
 
+import argparse
 import json
 import os
 import re
@@ -489,9 +490,13 @@ def _extract_reviewer_comments(section: str) -> list:
 # Main Pipeline
 # ---------------------------------------------------------------------------
 
-def run_extraction():
+def run_extraction(output_dir=None):
     """Run the full extraction pipeline."""
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    if output_dir is None:
+        output_dir = OUTPUT_DIR
+    else:
+        output_dir = Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
 
     all_records = []
     all_comments = []
@@ -528,7 +533,7 @@ def run_extraction():
                     all_comments.extend(record["comments"])
 
                     # Save individual record
-                    output_file = OUTPUT_DIR / f"{record['id']}.json"
+                    output_file = output_dir / f"{record['id']}.json"
                     with open(output_file, "w", encoding="utf-8") as f:
                         json.dump(record, f, indent=2, ensure_ascii=False)
 
@@ -575,7 +580,7 @@ def run_extraction():
                     all_records.append(record)
                     all_comments.extend(record["comments"])
 
-                    output_file = OUTPUT_DIR / f"{record['id']}.json"
+                    output_file = output_dir / f"{record['id']}.json"
                     with open(output_file, "w", encoding="utf-8") as f:
                         json.dump(record, f, indent=2, ensure_ascii=False)
 
@@ -593,12 +598,12 @@ def run_extraction():
         print("  BMJ directory not found, skipping.")
 
     # --- Write all-comments.json ---
-    all_comments_file = OUTPUT_DIR / "all-comments.json"
+    all_comments_file = output_dir / "all-comments.json"
     with open(all_comments_file, "w", encoding="utf-8") as f:
         json.dump(all_comments, f, indent=2, ensure_ascii=False)
 
     # --- Generate extraction report ---
-    _write_report(report_entries, all_comments)
+    _write_report(report_entries, all_comments, output_dir)
 
     # --- Print summary ---
     print("\n" + "=" * 60)
@@ -615,13 +620,15 @@ def run_extraction():
     print(f"  OK: {ok_count} | Partial: {partial_count} | Failed: {failed_count}")
     print(f"  Usable: {usable}/{total} ({pct:.0f}%)")
     print(f"  Total comments extracted: {len(all_comments)}")
-    print(f"  Output: {OUTPUT_DIR}")
+    print(f"  Output: {output_dir}")
     print(f"  Acceptance criteria (>=80%): {'PASS ✓' if pct >= 80 else 'FAIL ✗'}")
 
 
-def _write_report(entries: list, all_comments: list):
+def _write_report(entries: list, all_comments: list, output_dir: Path = None):
     """Write extraction-report.md."""
-    report_path = OUTPUT_DIR / "extraction-report.md"
+    if output_dir is None:
+        output_dir = OUTPUT_DIR
+    report_path = output_dir / "extraction-report.md"
 
     ok_count = sum(1 for e in entries if e["status"] == "ok")
     partial_count = sum(1 for e in entries if e["status"] == "partial")
@@ -660,4 +667,7 @@ def _write_report(entries: list, all_comments: list):
 
 
 if __name__ == "__main__":
-    run_extraction()
+    parser = argparse.ArgumentParser(description="Extract structured review comments from BMJ and ESR data.")
+    parser.add_argument("--output-dir", default=None, help="Output directory (default: structured-data/)")
+    args = parser.parse_args()
+    run_extraction(output_dir=args.output_dir)

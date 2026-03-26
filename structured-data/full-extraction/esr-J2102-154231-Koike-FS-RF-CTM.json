@@ -1,0 +1,118 @@
+{
+  "id": "esr-J2102-154231-Koike-FS-RF-CTM",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Diagnosis of patients with chronic thromboembolic pulmonary hypertension on  quantification of lung perfusion blood volume by dual-energy computed  tomography",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "Please correct the description of the \"PBV\" parameter throughout the manuscript, including in the abstract, table, and figure legends.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154231-Koike-FS-RF-CTM-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clearly describe what the standard deviation parameter refers to.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154231-Koike-FS-RF-CTM-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider reformatting the results to focus on \"normal group\" versus \"all CTEPH patients\" comparisons, as your parameters clearly have no value for differentiating between patients with and without PTE.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154231-Koike-FS-RF-CTM-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider finding extra data for validation purposes.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154231-Koike-FS-RF-CTM-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please discuss other techniques for diagnosing CTEPH and compare them with your method.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154231-Koike-FS-RF-CTM-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please indicate clearer examples of iodine-deficient areas in Figure 1.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154231-Koike-FS-RF-CTM-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please revise the description of who performed the analyses.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154231-Koike-FS-RF-CTM-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please give a brief description of the superiority of the SD/Lung PBV value ratio over Lung PBV in the conclusions.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2102-154231-Koike-FS-RF-CTM-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "The section reporting results and referencing Figure 1 from lines 18 to 26 should be removed from the introduction. This text is reporting your findings and is not suitable for the introduction.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154231-Koike-FS-RF-CTM-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please correct the p-values, it is not possible to have values of \"p = 0.000\" or \"p = 1.000\".",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154231-Koike-FS-RF-CTM-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "The explanation of standard deviation at lines 33–35 is not required and should be removed.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154231-Koike-FS-RF-CTM-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please describe the criteria for diagnosing CTEPH, citing a guideline, if possible. Edanz Group – Expert Scientific Review Report",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154231-Koike-FS-RF-CTM-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider the removal of Table 2, depending on the reformatting changes made to the results section.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2102-154231-Koike-FS-RF-CTM-c013",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Karl Embleton, PhD",
+    "field": null
+  }
+}

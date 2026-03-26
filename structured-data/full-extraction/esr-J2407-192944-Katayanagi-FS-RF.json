@@ -1,0 +1,262 @@
+{
+  "id": "esr-J2407-192944-Katayanagi-FS-RF",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "“Concordance of FRAX with and without bone mineral density and its  role in predicting postoperative proximal junctional kyphosis after adult  spinal deformity surgery”",
+    "text": "Title\n“Concordance of FRAX with and without bone mineral density and its role in predicting postoperative proximal junctional kyphosis after adult spinal deformity surgery”\n\nBackground\nDue to the aging of society and advances in medical technology, adult spinal deformity (ASD) surgery has become widely used and has provided good clinical outcomes for many patients [1-3]. On the other hand, mechanical complications such as proximal junctional kyphosis (PJK), a serious complication after adult spinal deformity surgery, have occurred with a certain frequency, resulting in disadvantages for patients [4-6]. Factors contributing to PJK have been reported to include overcorrection, long fixation range including the pelvis, and inappropriate rod geometry, which are being addressed through research on sagittal alignment of the spine and innovations in spinal instrumentation technology [7-13]. On the other hand, the issue of osteoporosis, a patient factor in PJK, remains unresolved and the subject of much debate [14-16]. There are many methods toe measure bone mineral density (BMD) to assess a patient’s bone health, or osteoporosis, such as dual-energy x-ray absorptiometry (DXA), quantitative computed tomography (QCT), computed tomography (CT) values of vertebral bodies, and existing vertebral fractures, but there is still no consensus [17-27]. Although each of these modalities has a certain level of diagnostic performance and has been shown to be useful in actual clinical practice, DXA, QCT, and CT values are difficult to apply in all patients, considering the facilities of medical institutions, the burden of medical costs, and the invasiveness to patients [18,19,28,29]. In contrast, FRAX is widely used in osteoporosis management as a relatively simple tool to assess fracture risk [30]. The FRAX tool was developed by the University of Sheffield in collaboration with the World Health Organization and has been validated in several countries, taking into account local studies and epidemiological data to demonstrate its clinical applicability in different populations [30]. Its aim is to predict the 10-year risk of major osteoporotic fracture (MOF) associated with osteoporosis. Its algorithm is based on an individual analysis of each patient, correlating the risk factors: age, sex, body mass index (BMI), history of fragility fractures, family history of hip fracture, smoking, prolonged use of corticosteroids, rheumatoid arthritis, other causes of secondary osteoporosis and high alcohol consumption. Fracture prediction based on these clinical data is clinically useful enough, but the addition of BMD information is said to increase accuracy [31-33].\nWe have pointed out the strong involvement of osteoporosis in PJK with VF after spinal deformity surgery and proposed that MOF > 15% by FRAX without BMD information is very meaningful in terms of ease of use and reproducibility in actual clinical practice [34]. However, the concordance between fracture prediction with and without BMD information in ASD surgery patients has not been adequately verified.\nThe purpose of this study was to verify the concordance between MOF without BMD and MOF with BMD and to clarify the validity of each as a risk prediction tool for postoperative PJK with VF after spinal deformity.\n\nMaterials and Methods\nThis retrospective observational study was based on medical records and imaging data used in routine medical care, with no invasive procedures or tests. All the patients provided written informed consent to participate in the study. Personal patient information and privacy were protected during the preparation of this study.\nInclusion and Exclusion Criteria\nThe review was done on medical records of adult spine deformity patients who underwent corrective surgery in our institution. We included patients with ASD aged ≥ 50 years at the time of surgery, exhibiting abnormal radiographic variables (Cobb angle ≥ 20°, sagittal vertical axis [SVA] ≥ 4 cm, or pelvic tilt [PT] ≥ 30°), undergoing corrective long spinal fusion of six or more spinal segments, and having a postoperative follow-up of ≥ 2 years. Patients with spinal deformities associated with Parkinson's disease, Parkinson's syndrome, syndromic scoliosis, neuromuscular disease, tumors, or fractures caused by high-energy traumas were excluded. 92 patients (2 male and 90 female) who fulfilled the above criteria were enrolled in the study. The mean age at surgery was 67.8 years and arrange of 50–86 years, and the mean follow-up was 8.0 years.\nData acquisition\nMedical record review with extraction of the following information:\nPatient background: age, weight, height, family history (parents) of hip fracture, current smoking, glucocorticoids, rheumatoid arthritis, causes of secondary osteoporosis, alcohol consumption, femoral neck T-score.\nSpinal alignment information at baseline: Cobb angle and lumbar lordosis [LL]), and three sagittal parameters of the Scoliosis Research Society-Schwab ASD classification (PT, SVA, and PI-LL [pelvic incidence minus LL]) [35].\nBone health factor: BMD by DXA and the 10-year probability of major osteoporotic fracture (MOF) were calculated using the FRAX tool as an assessment of bone health at baseline. We defined MOF without BMD information as 'MOF-BD' and MOF with BMD as 'MOF+BD'. Osteoporosis medications administered at least 3 months prior to ASD surgery were recorded.\nSurgical factor: The change of LL angle, upper instrumented vertebra (UIV) level, and lower instrumented vertebra (LIV) level were determined.\nDefinition of PJK with Vertebral Fracture\nThe incidence of postoperative complications of PJK was determined using the definition proposed by Glattes et al. [36], with PJK with VF classified as Yagi-Boachie type 2 (bone failure) [37]. Postoperative radiographs were obtained at 1, 3, 6, and 12 months postoperatively and once per year thereafter, with additional examinations as appropriate (depending on the occurrence of complaints, such as severe back pain and/or deformity progression).\nStatistical Analysis\nTo assess the agreement between MOF with BMD (MOF+BD) and MOF without BMD (MOF-BD) in this population, Spearman correlation analysis was performed by comparing the distribution of both data. In addition, a Brand-Altman plot was generated to visually assess the agreement between the two data sets. Factors affecting the dissociation of these two data sets were identified using correlation analysis. A Cox proportional hazards model with both data as covariates was performed to evaluate the effect on postoperative PJK with VF, and survival analysis was performed. Covariates included age, BMI, fracture probability according to FRAX (MOF-BD or MOF+BD > 15% vs. ≤ 15%), UIV level, LIV level, changes in LL, preoperative radiographic measurements (three sagittal parameters of the SRS-Schwab ASD classification), and previous treatment for osteoporosis. Variance inflation factors were calculated using logistic regression analysis to confirm multicollinearity. Data were analyzed using the Statistical Package for the Social Sciences (SPSS) 29.0.2.0 (IBM, Armonk, NY, USA), with a significance level of P < 0.05.\n\nResults\nSummary of Baseline Data and Surgical Intervention Factors\nTable 1 displays the age, BMI, BMD at femoral neck by DXA, MOF according to FRAX with or without BMD (MOF-BD and MOF+BD), radiographic measurements at baseline, at first standing postoperative, at latest follow up, surgical intervention factors, and previous treatment for osteoporosis. The mean BMD of femoral neck at baseline was 0.574 g/cm2 with a mean T-score of − 2.0. The breakdown of risk factors in FRAX was as follows: family history (parents) of hip fracture in 0, current smoking in 4 cases, glucocorticoids in 1 case, rheumatoid arthritis in 6 cases, causes of secondary osteoporosis in 17 cases, alcohol consumption in 1 case. The mean baseline MOF-BD (FRAX score without BMD) was 14.5% and 40.2% of all patients had a probability of MOF-BD > 15%. The mean baseline MOF+BD (FRAX score with BMD) was 12.8% and 32.6% of all patients had a probability of MOF+BD > 15%. The SRS–Schwab classification variables reflecting preoperative sagittal alignment were as follows: SVA > 9.5 cm in 50 patients (54.3%), PT > 30° in 53 patients (57.6%), and PI−LL > 20° in 79 patients (85.9%). These data indicated that this cohort included a large proportion of patients with bone fragility and severe deformity.\nThe UIV level of corrective surgery was caudal to T10 in 74 (80.4%) patients, the LIV level was caudal to S1 in 81 (80.2%) patients. The majority of long-range fusion procedures are performed from the lower thoracic spine to the sacrum and pelvis. The change in LL following correction was substantial at 32.4° (from 9.8° preoperatively to 42.3° postoperatively). In total, 68 patients (51.5%) had been prescribed some form of osteoporosis medication for > 3 months before surgery, including 19 on bisphosphonates, 25 on teriparatide, 4 on romosozumab, 13 on selective estrogen receptor modulators, and 7 on other agents. Two patients completed 24 months of teriparatide treatment (Table 1).\nAgreement between FRAX scores calculated with and without bone mineral density\nBoth MOF-BD and MOF+BD calculated by FRAX scores distributed in a positive skewed, not normal curve (Fig 1). A nonparametric Wilcoxon test was applied to compare paired FRAX scores (MOF-BD and MOF+BD) revealed statistically significant higher values of risk of fracture when BMD was not included in the FRAX equation, except for tests used to treatment control (Table 2). Spearman correlation coefficients between FRAX without and with BMD for major fractures shows r = 0.866 (95% CI 0.801–0.910), and Cohen's Weighted Kappa showed 0.668 (p<0.001; 95% CI 0.801-0.910) as shown in Fig. 2 and Table 2 (Fig 2, Table 2). Bland-Altman analysis for MOF shows a bias of 1.71±6.04 comparing MOF-BD and MOF+BD, demonstrating an excess of 1.71% in MOF-BD (Fig.3). The 95% limits of agreement are from -10.12 to 13.55.\nTo investigate the factors influencing the magnitude of MOF-BD and MOF+BD dissociation, we compared the correlation between each factor in the baseline data and the difference between these two data sets, and found that age (r=0.400, p<0.001), prior fragility fracture (r=0.467, p<0.001), and secondary osteoporosis (r=0.388, p<0.001) each showed moderate correlation.\nSurvival analysis of postoperative PJK with VF\nMultivariate Cox hazard regression analysis in the MOF-BMD model calculated by FRAX without BMD showed that baseline PT and MOF-BD were significant risk factors, with hazard ratios (HR) of 4.55; 95% CI: 1.30-15.87, p=0.018; HR 4.35; 95% CI: 1.16-16.38, p=0.030, respectively. Similarly, in the MOF+BMD model calculated by FRAX with BMD, baseline PT and MOF+BD were significant risk factors with HR of 4.50; 95% CI: 1.15-17.54, p=0.031; HR 5.19; 95% CI: 1.46-18.46, p=0.011, respectively (Table 3). Comparing the cumulative hazard of MOF+BD and MOF-BD in these two models, no significant difference was found between them in the log-rank test (P=0.685) (Fig 4).\n\nDiscussion\nIn this paper comparing different FRAX calculations in adult spinal deformity patients, we found excellent agreement between MOF-BD (without BMD information) and MOF+BD (including femoral neck BMD). In addition, the results of this paper demonstrate that FRAX without BMD is a reliable tool as a predictor of PJK with postoperative VF in ASD surgery patients.\nAlthough there are several reports on the accuracy of FRAX with and without BMD, which are still debated, there are no reports that clearly state that FRAX without BMD is clinically meaningless [38,39]. A Brazilian study of population-based examinations and osteoporosis patients showed a correlation coefficient of 0.79 between MOF with BMD and MOF without BMD, with a Bland-Altman bias of 1.24, which is in high agreement [40]. The correlation coefficient of the present study (0.87) and the Bland-Altman bias of 1.71 are comparable to their report. The Turkish data on patients with osteopenia showed a relatively high accuracy with an intraclass correlation coefficient (ICC) of 0.87 for MOF (with BD and without BD)[41]. Receiver operating characteristic (ROC) area under the curve (AUC) analysis of a Portuguese cohort of 2626 subjects showed that the AUC for MOF without BMD and MOF with BMD were 0.76 and 0.78, respectively, and both reported high accuracy [42].\nOn the other hand, some reports indicate that the concordance rate between MOF with BD and MOF without BD is not always high due to various conditions[43]. A Turkish cross-sectional study reported a low ICC of 0.49 for both, but a higher ICC when patients with preexisting vertebral fractures and secondary osteoporosis were excluded [44]. Some reported that the dissociation between the two was greater in older patients and those with previous fractures, who they considered more likely to have decreased bone density, and that the reliability of FRAX with BMD was more accurate than FRAX without BMD [42,45]. The present study also showed that the dissociation between MOF-BD and MOF+BD was greater in patients with the characteristics of \"older age\", previous fragility fracture, and secondary osteoporosis. In patients with these risk factors, the FRAX score with the addition of BMD by DXA may need to be used as a reference. Since FRAX is only an assessment of the patient's osteoporosis status, it is necessary to continuously evaluate surrogate markers such as BMD and CT values, which change with the patient's condition, to monitor disease progression and the effect of treatment for osteoporosis. Follow-up with DXA will continue to be mandatory for high-risk osteoporosis patients.\nThe foresight of this study, not found in previous reports on the accuracy of FRAX, is the risk assessment using the Kaplan-Meier survival model of postoperative complications in the ASD surgical population. There are many reports on risk factors for PJK with VF after ASD surgery [5,6], and surgical factors such as the length of spinal fusion [7,8], instrumentation (pedicle screw vs. hook) at the UIV [46], grade of vertebral osteotomy [47], and correction angle of lumbar lordosis [9-13] have been discussed but there is no clear consensus. As patient factors, older age, large deformity [6, 48], and osteoporosis [14-16, 49] have each been reported as potent risk factors, and the large baseline PT and MOF >15% shown in this study are consistent with previous studies. There are indicators of osteoporotic status, such as low bone density by DXA, preexisting vertebral fractures, FRAX, QCT, and CT values of vertebral bodies [18-23], but there is no clear consensus in this area either; bone density assessment by DXA and QCT, CT value are reliable, but the number of available medical facilities is limited. Also, considering the burden of patient radiation exposure and medical costs, it may be difficult to implement in all surgical patients. In this regard, FRAX, which can quantify fracture probability using only basic patient information, may be advantageous for general health screening and preoperative risk assessment.\nThis study has several limitations. First, it is an observational study with a small number of cases at a single institution, which is subject to selection bias, and the gender distribution is highly skewed. Second, the degree of deformity and surgical technique were not consistent, which may have contributed to postoperative PJK. Third, 57% of the patients received some form of preoperative osteoporosis treatment, and 26% were introduced to osteogenic agents, so an influence on postoperative PJK cannot be ruled out. Even with the above limitations, risk assessment by FRAX without BMD in ASD surgery patients is clinically meaningful for the following reasons. FRAX without DXA has the advantage of reducing patient radiation exposure and economic burden. It also allows spine surgeons who are not familiar with the diagnosis and treatment of osteoporosis to assess the bone health of surgical patients and the risk of postoperative complications in a relatively simple manner.\n\nConclusion\nMOF based on FRAX calculations without BMD is in good agreement with MOF with BMD and is sufficiently useful as a predictive tool for fracture risk factors. Independent risk factors for PJK with fracture after adult spinal deformity surgery were baseline PT >30 degrees and MOF >15%, with HRs of 4.5 and 4.4, respectively. This information is important for surgeons performing spinal reconstructive surgery and for patients undergoing surgery.\n\n\n\nReferences\n\nSing DC, Berven SH, Burch S, et al (2017) Increase in spinal deformity surgery in patients age 60 and older is not associated with increased complications. Spine J.17(5):627-635\nSmith C, Lamba N, Ou Z, Vo QA, Araujo-Lama L, Lim S, Joshi D, Doucette J, Papatheodorou S, Tafel I, Aglio LS, Smith TR, Mekary RA, Zaidi H. (2019) The prevalence of complications associated with lumbar and thoracic spinal deformity surgery in the elderly population: a meta-analysis. J Spine Surg. 5(2):223-235. doi: 10.21037/jss.2019.03.06. PMID: 31380476 Free PMC article.\nPellisé F, Serra-Burriel M, Vila-Casademunt A, Gum JL, Obeid I, Smith JS, Kleinstück FS, Bess S, Pizones J, Lafage V, Pérez-Grueso FJS, Schwab FJ, Burton DC, Klineberg EO, Shaffrey CI, Alanay A, Ames CP; International Spine Study Group (ISSG) and European Spine Study Group (ESSG). (2021) Quality metrics in adult spinal deformity surgery over the last decade: a combined analysis of the largest prospective multicenter data sets. J Neurosurg Spine;36(2):226-234. doi: 10.3171/2021.3.SPINE202140. Print 2022 Feb 1.PMID: 34598152\nSmith JS, Klineberg E, Lafage V, et al. (2016) Prospective multicenter assessment of perioperative and minimum 2-year postoperative complication rates associated with adult spinal deformity surgery. J Neurosurg Spine;25:1–14. doi:10.3171/2015.11.SPINE151036\nSciubba DM, Yurter A, Smith JS, et al.(2015) A comprehensive review of complication rates after surgery for adult deformity: a reference for informed consent. Spine Deform;3:575–594. doi:10.1016/j.jspd.2015.04.005\nShlobin NA, Le N, Scheer JK, Tan LA. (2022) State of the Evidence for Proximal Junctional Kyphosis Prevention in Adult Spinal Deformity Surgery: A Systematic Review of Current Literature. World Neurosurg;161:179-189.e1. doi: 10.1016/j.wneu.2022.02.063. Epub 2022 Feb 21.PMID: 35202875 Review.\nZhao J, Chen K, Zhai X, Chen K, Li M, Lu Y. (2021) Incidence and risk factors of proximal junctional kyphosis after internal fixation for adult spinal deformity: a systematic evaluation and meta-analysis. Neurosurg Rev;44(2):855-866. doi: 10.1007/s10143-020-01309-z. PMID: 32424649\nPrasse T, Hofstetter CP, Heck VJ, Meyer C, Wetsch WA, Scheyerer MJ, Eysel P, Bredow J. (2022) Current evidence on where to end a fusion within the thoracolumbar junction most preferably - A systematic literature review. Neurochirurgie;68(6):648-653. doi: 10.1016/j.neuchi.2022.06.008. Epub 2022 Jul 8. PMID: 35817090 Review.\nYagi M, King AB, Boachie-Adjei O. (2012) Incidence, risk factors, and natural course of proximal junctional kyphosis: surgical outcomes review of adult idiopathic scoliosis. Minimum 5 years of follow-up. Spine (Phila Pa 1976);37(17): 1479-1489.\nMaruo K,Ha Y, Inoue S, et al. (2013) Predictive factors for proximal junctional kyphosis in long fusions to the sacrum in adult spinal deformity. Spine (Phila Pa 1976);38(23):E1469-E1476.\nKim HJ, Bridwell KH, Lenke LG, et al. (2014) Patients with proximal junctional kyphosis requiring revision surgery have higher postoperative lumbar lordosis and larger sagittal balance corrections. Spine (Phila Pa 1976). ;39(9): E576-E580.\nSmith MW, Annis P, Lawrence BD, Daubs MD, Brodke DS. (2015) Acute proximal junctional failure in patients with preoperative sagittal imbalance. Spine J;15 (10):2142-2148.\nYilgor C, Sogunmez N, Boissiere L, Yavuz Y, Obeid I, Kleinstück F, Pérez-Grueso FJS, Acaroglu E, Haddad S, Mannion AF, Pellise F, Alanay A; European Spine Study Group (ESSG) (2017) Global Alignment and Proportion (GAP) Score: Development and Validation of a New Method of Analyzing Spinopelvic Alignment to Predict Mechanical Complications After Adult Spinal Deformity Surgery. J Bone Joint Surg Am. 99(19):1661-1672\nLiu FY, Wang T, Yang SD, et al. (2016) Incidence and risk factors for proximal junctional kyphosis: a meta-analysis. Eur Spine J;25(8):2376-83\nPark SJ, Lee CS1, Chung SS, et al. (2017) Different Risk Factors of Proximal Junctional Kyphosis and Proximal Junctional Failure Following Long Instrumented Fusion to the Sacrum for Adult Spinal Deformity: Survivorship Analysis of 160 Patients. Neurosurgery;80(2):279-286.\nEcht M, Ranson W, Steinberger J, Yassari R, Cho SK. (2021) A Systematic Review of Treatment Strategies for the Prevention of Junctional Complications After Long-Segment Fusions in the Osteoporotic Spine. Global Spine J;11(5):792-801. doi: 10.1177/2192568220939902. Epub 2020 Aug 4. PMID: 32748633\nYamamoto N, Sukegawa S, Kitamura A, Goto R, Noda T, Nakano K, Takabatake K, Kawai H, Nagatsuka H, Kawasaki K, Furuki Y, Ozaki T. (2020) Deep Learning for Osteoporosis Classification Using Hip Radiographs and Patient Clinical Covariates. Biomolecules;10(11):1534. doi: 10.3390/biom10111534.PMID: 33182778\nLin W, He C, Xie F, Chen T, Zheng G, Yin H, Chen H, Wang Z. (2023) Quantitative CT screening improved lumbar BMD evaluation in older patients compared to dual-energy X-ray absorptiometry. BMC Geriatr;23(1):231.\nKhoo BC, Brown K, Cann C, Zhu K, Henzell S, Low V, Gustafsson S, Price RI, Prince RL.(2009) Comparison of QCT-derived and DXA-derived areal bone mineral density and T scores. Osteoporos Int;20(9):1539-45.\nSchreiber JJ, Anderson PA, Rosas HG, Buchholz AL, Au AG.(2011) Hounsfield units for assessing bone mineral density and strength: a tool for osteoporosis management. J Bone Joint Surg Am;93:1057–63.\nUei H, Tokuhashi Y, Maseda M, Nakahashi M, Sawada H, Matsumoto K, Miyakata H. (2018) Exploratory analysis of predictors of revision surgery for proximal junctional kyphosis or additional postoperative vertebral fracture following adult spinal deformity surgery in elderly patients: a retrospective cohort study. J Orthop Surg Res;13(1):252.\nKatayanagi J, Iida T, Hayamizu A, Matsumoto K, Furukawa H, Konuma H, Yanase T, Ozeki S.(2022) Pre-existing vertebral fracture is a risk factor for postoperative proximal junctional fracture after adult spinal deformity surgery: A propensity score-matched analysis. J Orthop Sci;27(2):308–316.\nKatayanagi J, Konuma H, Yanase T, Inose H, Tanaka T, Iida T, Morishita S, Jinno T. (2024) Independent risk factors of proximal junctional kyphosis with vertebral fracture after spinal long fusion: Survivorship analysis of adult spinal deformity surgery patients. World Neurosurg:S1878-8750(24)00937-9. doi: 10.1016/j.wneu.2024.05.174. Online ahead of print.PMID: 38843968\nGregson CL, Armstrong DJ, Bowden J, et al. (2022) UK clinical guideline for the prevention and treatment of osteoporosis. Arch Osteoporos;17(1):58. doi: 10.1007/s11657-022-01061-5.\nEastell R, Rosen CJ, Black DM, et al (2019) Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society* Clinical Practice Guideline. J Clin Endocrinol Metab;104(5):1595-1622. doi: 10.1210/jc.2019-00221.\nWilliams S, Khan L, Licata AA.(2021) DXA and clinical challenges of fracture risk assessment in primary care. Cleve Clin J Med.;88(11):615-622. doi: 10.3949/ccjm.88a.20199. PMID: 34728487\nLorentzon M, Cummings SR. (2015) Osteoporosis: the evolution of a diagnosis. J Intern Med.;277(6):650-61. doi: 10.1111/joim.12369. PMID: 25832448\nChin KY, Ima-Nirwana S.(2013) Calcaneal quantitative ultrasound as a determinant of bone health status: what properties of bone does it reflect? Int J Med Sci.;10(12):1778-83. doi: 10.7150/ijms.6765. eCollection 2013.PMID: 24273451\nPv A, Abdin E, Jun Wen T, Subramaniam M, Cheok C, Song G. (2018) Correlates of Non-Medical Prescription Drug Misuse Among a Treatment-Seeking Population: A Comparison with Illicit Drug Users. Int J Environ Res Public Health.;15(9):1978. doi: 10.3390/ijerph15091978.PMID: 3020859\nUnnanuntana A, Gladnick BP, Donnelly E, Lane JM. (2010) The assessment of fracture risk. J Bone Joint Surg Am.;92(3):743-53. doi: 10.2106/JBJS.I.00919. PMID: 20194335\nMcCloskey EV, Harvey NC, Johansson H, Lorentzon M, Liu E, Vandenput L et al (2022) Fracture risk assessment by the FRAX model. Climacteric 25(1):22–28. https:// doi. org/ 10. 1080/ 13697137. 2021. 19450 27\nKanis JA, Cooper C, Rizzoli R, Reginster JY, Reginster JY, Scientific Advisory Board of the European Society for C, Economic Aspects of O et al (2019) European guidance for the diagnosis and management of osteoporosis in postmenopausal women. Osteoporos Int 30(1):3–44. https:// doi. org/ 10. 1007/ s00198- 018- 4704-5\nLewiecki EM, Compston JE, Miller PD, Adachi JD, Adams JE, Leslie WD et al (2011) Official Positions for FRAX(R) Bone Mineral Density and FRAX(R) simplification from Joint Official Positions Development Conference of the International Society for Clinical Densitometry and International Osteoporosis Foundation on FRAX(R). J Clin Densitom 14(3):226–236. https:// doi. org/ 10.1016/j. jocd. 2011. 05. 017\nKatayanagi J, Konuma H, Yanase T, Inose H, Tanaka T, Iida T, Morishita S, Jinno T. (2024) Predictive role of FRAX© for postoperative proximal junctional kyphosis with vertebral fracture after adult spinal deformity surgery. Eur Spine J. doi: 10.1007/s00586-024-08309-3. Online ahead of print. PMID: 38816534\nSchwab F, Ungar B, Blondel B, et al. (2012) Scoliosis Research Society-Schwab adultspinal deformity classification: a validation study. Spine (Phila Pa 1976). ;37:1077–82.\nGlattes, R.C., Bridwell, K.H., Lenke, L.G., et al (2005) Proximal junctional kyphosis in adult spinaldeformity following long instrumentedposterior spinal fusion: incidence. Spine, 30: 1643─1649\nYagi M, Rahm M, Gaines R, et al (2014) Characterization and surgical outcomes of proximal junctional failure in surgically treated patients with adult spinal deformity. Spine (Phila Pa 1976);39(10):E607-14.\nBastos-Silva Y, Aguiar LB, Pinto-Neto AM, Baccaro LF, Costa-Paiva L. (2016) Correlation between osteoporotic fracture risk in Brazilian postmenopausal women calculated using the FRAX with and without the inclusion of bone densitometry data. Arch Osteoporos.;11:16. doi: 10.1007/s11657-015-0255-y. Epub 2016 Apr 11.PMID: 27067597\nBriot K, Paternotte S, Kolta S, Eastell R, Felsenberg D, et al. (2013) FRAX®: prediction of major osteoporotic fracture in women from the general population: the OPUS study. PLoS One.;8(12):e83436. doi: 10.1371/journal.pone.0083436. eCollection 2013. PMID: 24386199\nMaria Helena Sampaio Favarato , Maria Flora de Almeida , Arnaldo Lichtenstein, Milton de Arruda Martins , Mario Ferreira Junior (2022) Risk of osteoporotic fracture in women using the FRAX tool with and without bone mineral density score in patients followed at a tertiary outpatient clinic   An observational study. Clinics (Sao Paulo).;77:100015. doi: 10.1016/j.clinsp.2022.100015. PMID: 35290857\nOlmez Sarikaya N, Kapar Yavasi S, Tan G, Satiroglu S, Yildiz AH, Oz B, Yoleri O, Memis A.(2014) Agreement between FRAX scores calculated with and without bone mineral density in women with osteopenia in Turkey. Clin Rheumatol.;33(12):1785-9. doi: 10.1007/s10067-014-2491-8.\nMarques A, Lucas R, Simões E, Verstappen SMM, Jacobs JWG, da Silva JAP. (2017) Do we need bone mineral density to estimate osteoporotic fracture risk? A 10-year prospective multicentre validation study. RMD Open.;3(2):e000509. doi: 10.1136/rmdopen-2017-000509.PMID: 29018567\nYang L, Dempsey M, Brennan A, Whelan B, Erjiang E, Wang T, Egan R, Gorham K, Heaney F, Armstrong C, Ibarrola GM, Gsel A, Yu M, Carey JJ; DXA MAP Group. (2023) Ireland DXA-FRAX may differ significantly and substantially to Web-FRAX. Arch Osteoporos. 2023 Mar 20;18(1):43. doi: 10.1007/s11657-023-01232-y. PMID: 36939937\nImerci A, Yalın Kılınç C, Aydogan NH, Karalezli MN, Savran A. (2018) Fracture Risk Assessment Tool (FRAX®) Results Calculated With and Without Bone Mineral Density Values for the Evaluation of Fracture Risk in Postmenopausal Women With Osteopenia. J Clin Densitom.;21(4):464-471. doi: 10.1016/j.jocd.2017.06.027. PMID: 28781230\nKanis JA, McCloskey E, Johansson H, Oden A, Leslie WD. (2012) FRAX(®) with and without bone mineral density. Calcif Tissue Int.;90(1):1-13. doi: 10.1007/s00223-011-9544-7.PMID: 22057815\nCazzulino A, Gandhi R, Woodard T, Ackshota N, Janjua MB, Arlet V, Saifi C. (2021) Soft Landing technique as a possible prevention strategy for proximal junctional failure following adult spinal deformity surgery. J Spine Surg.;7(1):26-36.\nWang T, Zhao Y, Liang Y, Zhang H, Wang Z, Wang Y.(2018) Risk factor analysis of proximal junctional kyphosis after posterior osteotomy in patients with ankylosing spondylitis. J Neurosurg Spine.;29(1):75-80.\nLafage V, Ames C, Schwab F, Klineberg E, Akbarnia B, Smith J, Boachie-Adjei O, Burton D, Hart R, Hostin R, Shaffrey C, Wood K, Bess S; International Spine Study Group. (2012) Changes in thoracic kyphosis negatively impact sagittal alignment after lumbar pedicle subtraction osteotomy: a comprehensive radiographic analysis. Spine (Phila Pa 1976);37(3):E180-7. doi: 10.1097/BRS.0b013e318225b926.PMID: 21673626\nSardar ZM, Coury JR, Cerpa M, DeWald CJ, Ames CP, Shuhart C, Watkins C, Polly DW, Dirschl DR, Klineberg EO, Dimar JR, Krohn KD, Kebaish KM, Tosi LL, Kelly M, Lane NE, Binkley NC, Berven SH, Lee NJ, Anderson P, Angevine PD, Lehman RA, Lenke LG.(2022) Best Practice Guidelines for Assessment and Management of Osteoporosis in Adult Patients Undergoing Elective Spinal Reconstruction. Spine (Phila Pa 1976);47(2):128-135. doi: 10.1097/BRS.0000000000004268.PMID: 34690329\n\n\n\nFigure captions\n\nFig 1. Distribution of 10-year probability of major osteoporotic fracture (MOF). Both MOF+BD (dark gray) and MOF-BD (light gray) were positively skewed. MOF+BD, 10-year risk of major osteoporotic fracture with bone density; MOF-BD, 10-year risk of major osteoporotic fracture without bone density\n\nFig 2. Correlation of MOF+BD and MOF-BD. MOF+BD, 10-year risk of major osteoporotic fracture with bone density; MOF-BD, 10-year risk of major osteoporotic fracture without bone density\n\nFig 3. Bland–Altman plots comparing MOF+BD and MOF-BD. MOF+BD, 10-year risk of major osteoporotic fracture with bone density; MOF-BD, 10-year risk of major osteoporotic fracture without bone density\n\nFig 4. Hazard function for PJK with VF in MOF+BD and MOF-BD. Cum, cumulative; 10-year risk of major osteoporotic fracture with bone density; MOF-BD, 10-year risk of major osteoporotic fracture without bone density; PJK, proximal junctional kyphosis; VF, vertebral fracture.\n"
+  },
+  "comments": [
+    {
+      "comment_text": "Please specify that this was a retrospective descriptive cohort study.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Clarify whether patients with reoperations were included or excluded.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add standard deviation for the variables presented as the mean values (e.g., age, follow-up duration).",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please revise the entire section on data acquisition to improve the flow of text and descriptions.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please specify the method used for determining spinal alignment parameters.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please specify which BMD was used.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider using intra-class correlation coefficient (ICC) instead of Cohen’s Kappa.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Specify also which “correlation analysis” was used to assess “factors affecting the dissociation of these two data sets.” Please also specify whether multivariate analysis was performed.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Specify whether you used Kaplan-Meier survival analysis, and whether the log-rank test was used.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide more data on logistic regression analysis, if it was used.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Explain how you used the results of multicollinearity for the regression analysis.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Specify whether P values were two-tailed.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please specify in the text which normality tests were used.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please check the statement in the text that Table 1 displays radiographic measurements “at baseline, at first standing postoperative, at latest follow up.” If needed, revise the table as well.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c014",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain in the methods the time points for all of the measurements.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c015",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please double-check the data shown in Table 1 about LIV and osteoporosis medications, and ensure that the text and table content match, but avoid direct repetition of the numbers.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c016",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please specify which Wilcoxon test was used (Wilcoxon rank-sum or Wilcoxon signed-rank test). Revise the statistics paragraph to specify that you used the Wilcoxon signed-rank test.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c017",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider revising the heading “Survival analysis of postoperative PJK with VF” to better reflect the content of that paragraph.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c018",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Ensure that the results clearly address the aims of the study.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c019",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Add the limited generalizability to the limitations section.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c020",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Clarify how you defined “sufficiently useful.”",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c021",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider adding to the title that this was a retrospective cohort study.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c022",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider specifying the frequency of PJK after ASD surgery to illustrate the extent of the problem on a global scale in Introduction.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c023",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Specify PJK-related disadvantages for patients in Introduction.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c024",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please double-check the statement about “invasiveness” of DXA, QCT, and CT in Introduction.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c025",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please revise the statement related to your previous study (ref. No. 34) to clarify whether MOF > 15% by FRAX without BMD information indicates the risk of PJK or the risk of VF.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c026",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider performing additional analysis without the two male cases, to see whether the results would change or not.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c027",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please avoid repetition between the text and tables. Specifically, consider emphasizing in the text just the key results shown in Table 1, without repeating all the numbers.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c028",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide P values where suggested.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c029",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider deleting Table 3.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c030",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider including the degree of deformity and surgical technique in the Cox regression analysis.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2407-192944-Katayanagi-FS-RF-c031",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Petar Milovanovic, MD, PhD",
+    "field": null
+  }
+}

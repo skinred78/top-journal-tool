@@ -1,0 +1,70 @@
+{
+  "id": "esr-J2107-160905-Shimada-Rev_b1-FS-RF",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Preterm birth is more strongly affected by glucocorticoid dose during",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "After detailed examination of your paper I cannot determine your main findings. From Table 3 (should be Table 4) it appears that higher glucocorticoid doses are associated with APOs but your discussion of this in the manuscript is inconsistent across all sections of the manuscript. This needs to be corrected prior to submission. What the dose cut-off means also requires further discussion.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2107-160905-Shimada-Rev_b1-FS-RF-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "There are multiple inconsistencies in the data that need to be addressed prior to submission. These include duplication in table numbering, differences in data between the tables and the manuscript and discrepancies in the data across tables.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2107-160905-Shimada-Rev_b1-FS-RF-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the Discussion I think it is also important to state that the disease status of the cases could have a confounding effect on the glucocorticoid dose and the development of APOs.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2107-160905-Shimada-Rev_b1-FS-RF-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Include a dotplot or frequency table to show the spread of doses used by the patients in the study.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2107-160905-Shimada-Rev_b1-FS-RF-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Provide further explanation of what is meant by 'increasing dose of glucocorticoid' and avoid using the term 'rate'.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2107-160905-Shimada-Rev_b1-FS-RF-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Table 3 (should be Table 4): Light grey shading of APOs and low birth weight columns would help to differentiate the values in this Table.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2107-160905-Shimada-Rev_b1-FS-RF-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Line 63: Define the CTD acronym and explain how it relates to SLE patients.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2107-160905-Shimada-Rev_b1-FS-RF-c007",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Tamara Leahy, PhD",
+    "field": null
+  }
+}

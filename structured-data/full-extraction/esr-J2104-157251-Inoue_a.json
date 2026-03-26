@@ -1,0 +1,94 @@
+{
+  "id": "esr-J2104-157251-Inoue_a",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "8 October 2021",
+    "text": "8 October 2021\n\nDear Dr Inoue,\n\nRe: J2104-157251-Inoue_a\n\nThank you for using the editing services of Edanz. I am sorry to hear that the reviewers criticized the English in your manuscript. I have reviewed your manuscript and the reviewers’ comments. I believe the English in the manuscript we sent to you was of high quality. The reviewer in the first submission even referred to the text as “well-written”.\n\nWe created a comparison file between the manuscript we returned to you and the submitted version. We found that a considerable amount of text was revised after our edit for both submissions, and that most of the text mentioned by the reviewers was not present in our edited version of the manuscript. These revisions contained several errors that were introduced by the authors before submission. I believe that these errors may have diminished the reviewers’ impression of the manuscript. As a standard part of our service, we offer a free clarification round of editing. We strongly recommend that you always use the clarification round to have all new or revised text checked before final submission to a journal.\n\nWith regard to the statistical issues with the manuscript, we do guarantee to check that the expression is consistent and appropriate but the actual work of the statistics is the author’s responsibility.\n\nWe want to help your manuscript be accepted. As you have already had a full edit, we would like to offer 10% off the full review edit fee, as well as a detailed check of the language by an in-house editor before we return the file to you. Afterwards, we will issue an English editing certificate as proof that we have edited your manuscript.\n\nI hope that this addresses your concerns.\n\nSincerely,\nScott Wysong, ELS\nSenior Language Editor\nEdanz Group Japan"
+  },
+  "comments": [
+    {
+      "comment_text": "Please be specific in defining the endpoints of the study in the study objectives.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157251-Inoue_a-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please state the exclusion criteria for the study.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157251-Inoue_a-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please check the data presented in Table 2 and their description at the end of the results section for consistency in the specific numbers. Edanz Group – Expert Scientific Review Report",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157251-Inoue_a-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include the data regarding the additional secondary endpoints (death and symptomatic intracranial hemorrhage) in Table 2.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157251-Inoue_a-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain in detail how the covariates, which were included in the multivariable logistic regression, were selected.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157251-Inoue_a-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please highlight the novelty and contribution of the study, for example by emphasizing the significance of real-world data and reiterating that the study extends the late-presenting group to 24 hours and the infarct follow up to 14 days.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-157251-Inoue_a-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please support all statements in the introduction with appropriate citations.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157251-Inoue_a-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the introduction, please indicate additional gaps in current research knowledge besides the shortage of real-world data: the fact that most previous studies have limited late-presenting case to 16 hours and/or have obtained FLAIR images near onset.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157251-Inoue_a-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide a reference for the modified Rankin scale.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157251-Inoue_a-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide information regarding the power of the study.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-157251-Inoue_a-c010",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Zoya Marinova, MD, PhD",
+    "field": null
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "id": "esr-J2203-169067-Okabe-FS",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Original Article",
+    "text": "Original Article\nClinical and economic impact of the evolution of living donor nephrectomy　through three different techniques: A Retrospective, Single-center, Inverse Probability of Treatment Weighting Analysis of 496 transplants\n\nShort running title: The Evolution of Laparoscopic Living-Donor Nephrectomy\n\nHiroshi Noguchi MD, PhD, Takanori Mei, MD, Yu Sato, MD, Keizo Kaku, MD, PhD, Yasuhiro Okabe, MD, PhD, Masafumi Nakamura, MD, PhD\n\nDepartment of Surgery and Oncology, Graduate School of Medical Sciences, Kyushu University, Fukuoka, Japan\n\nCorrespondence: Masafumi Nakamura, MD, PhD, Department of Surgery and Oncology, Graduate School of Medical Sciences, Kyushu University, 3-1-1 Maidashi, Fukuoka 812-8582, Japan.\nTel: +81-92-642-5440; Fax: +81-92-642-5457; email: mnaka@surg1.med.kyushu-u.ac.jp\n\nFunding: No funding was received for this study.\n\nReprints: Reprints will not be available from the authors.\n\nAuthor contributions\nNoguchi H designed the study and wrote the draft. Mei T and Sato Y analyzed the data. Kaku K, and Okabe Y contributed to interpretation. Nakamura M contributed to interpretation of the findings and revision of the manuscript. All authors discussed the results and commented on the manuscript.\n\n\n\n\n\n\n\n\n\n\n\n\nABSTRACT\nBackground: Few reports have compared the economic benefits to donors of several types of laparoscopic donor nephrectomy. In our institution, we changed from hand-assisted retroperitoneoscopic donor nephrectomy (HARDN) to hand-assisted laparoscopic donor nephrectomy (HALDN) and then replaced it with pure retroperitoneoscopic donor nephrectomy (PRDN). The aim of this study is to investigate the economic and clinical impact between the three techniques.\nMethods: In this retrospective, observational, single-center, inverse probability of treatment weighting analysis study, we compared the outcomes of 496 living-donor kidney transplantation(KT) procedures (213 involving HALDN from October 2015 to June 2019, and 62 involving PRDN from May 2019 to June 2020).The following variables that affected the primary outcomes were included in the inverse probability of treatment weighting analysis: donor age/sex/body mass index, incidence of right nephrectomy, donor Mayo adhesive probability score, incidence of multiple renal artery, recipient age/sex, re-transplantation, number of human leukocyte antigen mismatches, ABO-incompatibility, incidence of preoperative donor-specific antibody, and incidence of preemptive KT.\nResults: After inverse probability of treatment weighting analysis, there were 114 transplants in the HARDN group, 204 patients in the HALDN group, and 161 patients in the PRDN group. Only incidence of right nephrectomy was significantly difference among the three groups. The donors in the PRDN had the lowest serum CRP concentrations on POD1, shortest postoperative stay among the groups. Donors in the PRDN group had the lowest total cost, while they had highest hospital cost per day among the groups. The recipients in the PRDN group had warm ischemia time. There was no significant difference in delayed graft function and complication among the recipients in the groups. There were no differences between the three groups in eGFR of recipients after KT. donors in the PRDN group had the lowest incidence of the complications among the three group, while there was no difference in the incidence of complication between the HARDN and HALDN groups.　The renal artery and ureter of HARDN had the longest length among the groups. The renal vein of the PRDN had the longest length among the groups. The donors in the HALDN group had the highest cost in the “medication and injection fees”, treatment fees, “intraoperative drug and material costs” and “testing fees”.\nConclusions: PRDN is both the most minimally invasive for donors and cost-effective donor nephrectomy compared to HARDN and HALDN.\nKeywords: Laparoscopic living-donor nephrectomy; kidney transplantation\n\n\n\n\n\nINTRODUCTION\nChronic kidney disease has become a public health problem in all parts of the world. As of 2018, the number of patients whose kidney function has further declined and require dialysis therapy has reached 339841 in Japan [1]. Dialysis patients consume a huge amount of medical resources. According to the Japanese Ministry of Health, Labor and Welfare's \"Estimated National Health Care Expenditures,\" 4% of Japan's total health care costs, or 1.6 trillion yen/per year, are spent on dialysis therapy. Kidney transplantation (KT) is a curative therapy for renal failure, which not only has a better life expectancy and QOL than dialysis therapy, but can also be achieved at a lower cost [2-4].\nAccording to a report in 2007 [5], the annual medical cost of hemodialysis patients in Japan was 4.8 million yen/year/person. In Japan, where living donor kidney transplants account for about 90% of all transplants, living donor kidney transplants cost 6.7 million yen (includes donor costs)/year/patient in the first year and 1.4 million yen/year/patient in the following year; therefore, after 20 months of transplantation, the total cost of living donor kidney transplants will be lower than that of hemodialysis.\nAs the number of patients with renal failure increases, the shortage of deceased donors is becoming more serious, and there is a need to incorporate living donor KT more widely. In recent years, laparoscopic living donor nephrectomy has become a routine procedure, accounting for nearly all living donor KT performed. However, the guideline [6] does not recommend a particular procedure; various approaches, including “mini-open,” laparoscopy, and hand-assisted laparoscopy by trained surgeons are acceptable options.  Furthermore, the cost-effectiveness of donor nephrectomy techniques has not been adequately discussed.\nWe have reported that pure retroperitoneoscopic donor nephrectomy (PRDN) is less invasive and causes less harm to the donor compared to hand-assisted intra-abdominal laparoscopic donor nephrectomy (HALDN) [7]. There are few reports comparing the economic benefits to donors of PRDN and other laparoscopic donor nephrectomies. In our institution, we changed from hand-assisted retroperitoneoscopic donor nephrectomy (HARDN) to HALDN and then replaced it with PRDN. The aim of this study is to investigate the economic and clinical impact among the three techniques.\n\nMATERIALS AND METHODS\nPatients\nBetween January 2014 and December 2021, 512 living-donor KT were performed in Kyushu University Hospital. After excluding six cases in which other procedures in addition to donor nephrectomy were performed, we retrospectively reviewed the data from 496 living-donor KT. The temporal distribution of our case volume is showed in Figure 1. The study protocol was in accordance with the ethical standards of the relevant institutional and national research committees and was approved by them (IRB-No 24-54 /UMIN000008475) and in accordance with the 1964 Helsinki declaration and its later amendments or comparable ethical standards. The clinical and laboratory data were extracted from our electronic databases and the patients' medical records. The final follow‐up assessments of the 496 patients who participated in this study were performed March 2022. The cost data of hospitalization for donor nephrectomy were obtained from the Medical Division of Kyushu University Hospital. Donor parameters analyzed included operating time, estimated blood loss, warm ischemic time, total ischemic time (TIT), serum C-reactive protein (CRP) level and white blood cell count (WBC) at postoperative day (POD) 1, and days of postoperative stay. Warm ischemic time indicates the time from clamping of the renal artery to flushing of the kidney with cold solution. Assessment of recipients’ outcomes included analysis of estimated glomerular filtration rate (eGFR), delayed graft function (DGF; patients required temporally hemodialysis after transplantation within a week after KT. We calculated the eGFR using a modified three-variable equation for adults (age ≥18 years) [8] according to values for Japanese individuals, whereas we calculated the eGFR for children (age < 18 years) using the equation provided in Reference 4 [9]. We used a modification of the Clavien classification system [10] (which classifies complications related to donor procedures) to express the severity of all complications for donors. For recipients, Postoperative complications were graded in accordance with the Clavien–Dindo classification [11] with grade ≥3b indicating the presence of postoperative complications.\n\nThe surgical procedure for HARDN\nAs in our previous report [12], patient was placed in a 70-degree oblique position with the nephrectomy side up. The table was flexed to maximize the retroperitoneal space and the peritoneum was stretched. A 6-cm incision below the umbilicus was created. The anterior layer of the peritoneum was manually dissected and the preperitoneal space was widened. A hand-assisted device, GelPort™ (Applied Medical, Rancho Santa Margarita, CA, USA), was inserted into the wound. A 12-mm working port was inserted to the nephrectomy side of the hand port, and carbon dioxide was blown into the retroperitoneal space at 8 mmHg. Three additional trocars were used for the donors and their distribution is shown in Figure 1a. A 10-mm flexible fiberscope (Olympus, Tokyo, Japan) was used. The ureter was dissected down to the iliac vessels and the Gerota’s fascia was opened. The upper pole of the kidney was then dissected. The vascular pedicle was peeled off to expose the proximal renal artery. The renal arteries and veins were isolated with a vessel loop, A linear noncutting three-row stapler (Endo TA™ 30; Medtronic) was used the renal artery without administration of heparin before clamping the renal artery, and six-rows knifeless endoscopic linear stapler (Endo GIA™ Stapler; Medtronic) for the renal vein. Finally, the kidney was retrieved through the GelPort™ (Applied Medical). A drain was routinely inserted. The Incisions were closed with a running subcuticular closure using 5-0 PDS (Ethicon, Inc, Somerville, NJ, USA).\n\nThe surgical procedure for HALDN\nThe donors were placed in a 70° oblique position with the nephrectomy side up and a hand-assist port (GelPort™; Applied Medical) was inserted into a 6-cm peri-umbilical incision. Three additional trocars were used for the donors and their distribution is shown in Figure. 1b. A 10-mm, 30° rigid fiberscope (Karl Storz Endoscopy, Tuttlingen, Germany) was used. The Gerota’s fascia was cut to reach the retroperitoneal space. The distal ureter and the kidney were mobilized to expose the renal artery and vein, then the ureter was clipped and transected it distally, and the renal artery and vein were divided with Endo GIA™ Staplers (Medtronic). The kidney was retrieved through the hand-assist port. A drain was inserted routinely. Prior to the wound closure, a sodium hyaluronate-based bioresorbable membrane (Seprafilm™; Baxter, Deerfield, IL, USA) was inserted on under the peritoneum to prevent adhesion between adjacent tissue surfaces. The Incisions were closed with a running subcuticular closure using 5-0 PDS (Ethicon)\nThe surgical procedure for PRDN\nWe described the technique for the PRDN surgical procedure in detail in our previous report [7]. The donors were placed in an 80° oblique position with the nephrectomy side up. Three trocars were used, and distributions are shown in Figure 1c. A round balloon dilator (Pajunk™ balloon systems, Pajunk, Geisingen, Germany) was used the retroperitoneal space. A 10 mm-flexible endoscope (Olympus) was used. The renal arteries and veins were exposed, the ureters and kidneys were mobilized the distal ureter and kidney, a 5-cm Pfannenstiel incision was created, and the anterior vesical space was developed with finger dissection to access the kidney and ureter. A wound retractor (Alexis Wound Protector™; Applied Medical) was placed over the Pfannenstiel incision. A surgical glove was fixed to its outer ring to maintain airtightness. The ureter was sealed and cut with a bipolar vessel sealing system. The assistant cut the fingertip of the surgical glove and inserted the EndoCatch II™ (Medtronic) specimen pouch through the hole in the glove into the retroperitoneal cavity. After dividing the renal artery and vein with Endo GIA™ Staplers (Medtronic), the kidney was put into the bag and retrieved by the assistant through the Pfannenstiel incision. No drains were inserted routinely. The incision was sutured subcutaneously with 5-0 PDS (Ethicon) and then closed with 2-Octylcyanoacrylate tissue adhesive (Dermabond™, Ethicon)\nStatistical analyses\nData are presented as the mean ± SD for normally distributed variables and the median (range) for non-normally distributed variables. Categorical variables are presented as counts and percentages. For continuous variables, if a normal distribution was assumed, analysis of variance (ANOVA) was performed. Otherwise, Kruskal Wallis test was performed for comparison between the three groups. Significant differences determined by ANOVA were followed by the Tukey–Kramer post hoc test to identify which groups differed from each other. The categorical data among the three groups were compared by χ2 test with Bonferroni correction.  Time-dependent changes in eGFR after KT were evaluated by repeated measures analysis of variance (ANOVA) among the three groups. The Bonferroni correction was used to reduce type I errors because of multiple comparisons between various time points. To overcome bias caused by the different distribution of covariates among the three study groups, inverse probability of treatment weighting (IPW) was performed using logistic regression analysis to generate propensity scores for the groups of patients. The following variables that affected the primary outcomes were included in the IPW analysis: donor age/sex/body mass index, incidence of right nephrectomy, donor Mayo adhesive probability score (1 ≥ or 0), incidence of multiple renal artery (2 ≥ or 1), recipient age/sex, re-transplantation, number of human leukocyte antigen mismatches, ABO-incompatibility, incidence of preoperative donor-specific antibody, and incidence of pre-emptive KT. All tests were 2-sided, and P < 0.05 was considered significant. All statistical analyses were performed using JMP Pro 16 (SAS Institute, Cary, NC).\n\nRESULTS\nPatient Features\nTable 1 shows the baseline characteristics of each group before and after IPW analysis. Before IPW, Mayo adhesive probability score and incidence of right nephrectomy was significantly difference among the three groups. After IPW, there were 114 transplants in the HARDN group, 204 patients in the HALDN group, and 161 patients in the PRDN group. Only incidence of right nephrectomy was significantly difference among the three groups.\n\nPerioperative outcomes of donors and recipients\nTable 2 presents the perioperative outcomes of donors and recipients. Donors in the HARDN group had the shortest operative time and the most estimated blood loss. Donors in the PRDN had the lowest serum CRP concentrations, white blood cell count and maximum body temperature on POD1, shortest postoperative stay among the groups. Donors in the PRDN group had the lowest total cost, while they had highest hospital cost per day among the groups.\nRecipients in the PRDN group had warm ischemia time. There was no significant difference in delayed graft function and complication among the recipients in the groups. In repeated-measures ANOVA, there was no difference in the change in eGFR of recipients within 14 days after KT among the three groups (Figure 3).\n\nComplications of donors\nTable 3 shows the donors’ complications associated with donor nephrectomy. There were 19 modified Clavien-classifiable complications. After IPW, donors in the PRDN group had the lowest incidence of the complications among the three group, while there was no difference in the incidence of complication between the HARDN and HALDN groups.\n\nGraft outcomes of left nephrectomy\nTable 4 shows the length of vessel and weight of allograft. The renal artery and ureter of HARDN had the longest length among the groups. The renal vein of the PRDN had the longest length among the groups.\n\nThe Breakdown of hospital costs of donors\nTable 5 shows the breakdown of hospital costs of donors. The donors in the PRDN group had the lowest cost in the basic medical fees and testing fees among the groups. The donors in the HALDN group had the highest cost in the “medication and injection fees”, treatment fees, “intraoperative drug and material costs” and testing fees. Figure 4 shows temporal donor hospital costs and length of stay during the study period.\n\n\nDISCUSSION\nThis retrospective, inverse probability of treatment weighting study shows that the PRDN is the most minimally invasive and cost-effective donor technique compared to HARDN and HALDN. The current study showed the following: [i] PRDN had the lowest incidence of complications, postoperative serum CRP concentrations, postoperative white blood cell count, and lowest max body temperature, and the shortest postoperative hospital stay compared to the HARDN and HALDN procedure. [ii] PRDN had the lowest hospital cost and the highest hospital cost per day compared to HALDN and HARDN. [iii] PRDN and HARDN with retroperitoneal approach have significantly longer vessel length than HALDN with intra-abdominal approach.\nIn HARDN, manual blunt dissection for retroperitoneal cavity formation might cause significantly more bleeding and inflammatory reaction than the other two techniques, while the procedure time was faster. Whereas, HALDN involves the intra-abdominal cavity, complications of intra-abdominal origin occur at a certain rate [13]. Furthermore, although HARDN is a retroperitoneal approach, it may not be able to be completed retroperitoneally because it may involve manual manipulation outside the field of view in a tight space, often resulting in tearing of the peritoneum. In most cases, the torn peritoneum does not or cannot be repaired, and complications of intra-abdominal origin may occur as in HALDN [14]. Even in our HALDN in this study, tens of percent of patients had torn peritoneum and subsequent release of the retroperitoneum.\nRecipients in the PRDN group, which required the surgeon to put the allograft into a bag and retrieve it through a Pfannenstiel incision, had a warm ischemic time about one minute longer than those in the HARDN and HALDN groups, which allowed the surgeon to manually retrieve the allograft through a hand-assisted port. However, the difference in warm ischemic time of one minute did not affect the early graft function and did not seem to be a problem.\nThe renal arteries were longer in the retroperitoneal approaches of HARDN and PRDN than in HALDN. This may be due to that renal vein can be completely mobilized and exposed with retroperitoneoscopic approach. In right nephrectomy, it has been reported that the retroperitoneoscopic approach maximizes the length of the renal vein because the renal vein can be fully mobilized and exposed to the inferior vena cava [15]. The renal artery of HARDN was longer than that of PRDN, but this was treated with Endo TA™ 30 (Medtronic), which has a narrower cutting margin, and it has already been reported that Endo TA™ 30 (Medtronic) could take longer than Endo GIA™ (Medtronic) [16]. One possible reason for this is that in the HARDN, the renal vein was not sufficiently dissected and spread because the hand was placed in a narrow space. This is because in HARDN, the renal vein is cut from the ventral side by pushing the kidney lateral side with the surgeon’s hand (Figure S1a), whereas in PRDN, the kidney was rotated toward caudal side and the renal vein is cut from the cranial side (Figure S1b).\nNotably, in right nephrectomy with an anatomically short renal vein, the length of the right renal vein with right nephrectomy in the PRDN group was comparable to the length of the left renal vein with left nephrectomy in the HALDN group (Table S1).\nThe reason why “basic medical fees” are lower for PRDN than for the other two procedures is a result of the shorter hospital stay. As time progressed, additional fees for both “surgery and anesthesia fees” and “others” became more expensive, making PRDN the most expensive, but these differences were not decisive. Whereas in HALDN, “medication and injection fees”, “treatment fees”, and “intraoperative drug and material costs” were significantly higher than in the other two groups. This was due to intraoperative use of Seprafilm™ (Baxter), in addition to the use of more analgesics, drain management fees and wound care. Furthermore, these three subjects, \"medication and injection fees,\" \"treatment fees,\" and \"intraoperative In addition, these three items, \"medication and injection fees,\" \"treatment fees,\" and \"intraoperative drug and material costs,\" were significantly correlated with donor complications (P < .001 for the three subjects). While PRDN has the lowest overall cost, it has the highest cost per day, which may lead to more effective use of medical resources.\nPRDN is the most minimally invasive and cost-effective technique for donors compared to HARS and HALS, and has the advantages of significantly longer vessel length than those of HALDN with intraperitoneal approach. In general, urologists are more familiar with the retroperitoneal approach, whereas PRDN has not been widely adopted by general surgeons who specialize in intra-abdominal surgery. However, as previously reported [7], PRDN can be safely performed by general surgeons with proper training. In addition, according to Japanese statistics for 2020, PRDN has increased to account for 38.8% of living-donor KT nephrectomy in Japan [17], and may become the mainstream in Japan in the future.\nThere were several limitations to this study. First, it was a retrospective observational study. E even though IPW analysis was used, unmeasurable confounders may have influenced our results. Second, the surgeries were selected to replace HARDN, HALDN, and PRDN. Therefore, it is possible that this time difference affected our results. In addition, not all surgeons undertook identical training. A few surgeons transitioned from HALDN to PRDN.\nIn conclusion, our study suggested that the PRDN is the most minimally invasive for donors and cost-effective donor technique compared to HARDN and HALDN.\n\nACKNOWLEDGMENTS\nWe thank Masayuki Hirose, a statistician at Kyushu University Hospital, for his help with data analysis. We also thank Ayano Nishikawa and Yasuka Ogawa (both are Medical Assistants) for data collection.\n\nDisclosures\nThere are no conflicts of interest or financial ties to disclose. No funding was received for this study.\n\nREFERENCES\n1.  Nitta K, Goto S, Masakane I, et al.: Japanese Society for Dialysis Therapy Renal Data Registry Committee: annual dialysis data report for 2018, JSDT Renal Data Registry: survey methods, facility data, incidence, prevalence, and mortality. Ren Replace Ther. 2020, 6:41. 10.1186/s41100-020-00286-9\n2. Jensen CE, Sørensen P, Petersen KD. In Denmark kidney transplantation is more cost-effective than dialysis. DanMed J 2014; 61: A4796\n3. Haller M, Gutjahr G, Kramar R et al. Cost-effectiveness analysis of renal replacement therapy in Austria. Nephrol Dial Transplant 2011; 26: 2988–2995\n4. Couchoud C, Couillerot A-L, Dantony E et al. Economic impact ofa modification of the treatment trajectories of patients with end-stage renal disease. Nephrol Dial Transplant 2015; 30: 2054–2068\n5. Nakatani T, Uchida J, Naganuma T. Health economics of kidney transplant. Japanese J Transplantation. 2009;44(1):18-25 [Japanese].\n6. Lentine KL, Kasiske BL, Levey AS, et al. KDIGO clinical practice guideline on the evaluation and Care of Living Kidney Donors. Transplantation. 2017;101:S1-S109.\n7. Noguchi H, Hisadome Y, Sato Y, et al. Impact of the introduction of pure retroperitoneoscopic living-donor nephrectomy on perioperative donor outcomes: A propensity score matching comparison with hand-assisted laparoscopic living-donor nephrectomy. Asian J Endosc Surg. 2021;14(4):692-699.\n8. Matsuo S, Imai E, Horio M, et al. Revised equations for estimated GFR from serum creatinine in Japan. Am J Kidney Dis. 2009;53(6):982-992.\n9. Uemura O, Nagai T, Ishikura K, et al. Creatinine-based equation to estimate the glomerular filtration rate in Japanese children and adolescents with chronic kidney disease. Clin Exp Nephrol. 2014;18(4):626-633.\n10. Kocak B, Koffron AJ, Baker TB, et al. Proposed classification of complications after live donor nephrectomy. Urology. 2006;67(5):927-931\n11. Dindo D, Demartines N, Clavien PA. Classification of surgical complications: A new proposal with evaluation in a cohort of 6336 patients and results of a survey. Ann Surg. 2004;240(2):205–213\n12. Araki T, Noguchi H, Kaku K, Okabe Y, Nakamura M. Hand-assisted laparoscopic vs hand-assisted retroperitoneoscopic living-donor nephrectomy: a retrospective, single-center, propensity-score analysis of 840 transplants using 2 techniques. Transplant Proc. 2020;52(6):1655-1660.\n13. Dols LF, Kok NF, Ijzermans JN. Live donor nephrectomy: a review of evidence for surgical techniques. Transpl Int. 2010;23(2):121-130.\n14. Ou CH, Yang WH. Consequences of peritoneal tears during hand-assisted retroperitoneoscopic nephroureterectomy. Urology. 2011;77(2):350-353.\n15. Tay WK, Kesavan A, Goh YSB, Tiong HY. Right Living Donor Nephrectomies: Retroperitoneoscopic vs Laparoscopic Transperitoneal Approach. Transplant Proc. 2018;50(8):2333-2337.\n16. Bernie JE, Sundaram CP, Guise AI. Laparoscopic vascular control techniques in donor nephrectomy: Effects on vessel length. JSLS. 2006;10(2):141-144.\n17.Japanese Society for Clinical Renal Transplantation, The Japan Society for Transplantation. Annual Progress report from the Japanese renal transplant registry: number of renal transplantations in 2020 and follow-up survey. Japanese J Transplantation. 2021;56(3):195-216 [Japanese].\nFigure Legends\nFigure 1. Live-donor nephrectomy volume per year at Kyushu University. HARS, HALDN, and PRDN were performed during this period.\nFigure 2. (a) Port placement for left hand-assisted retroperitoneoscopic donor nephrectomy. (b) Port placement for left hand-assisted laparoscopic donor nephrectomy. (c) Port placement and Pfannenstiel incision for left pure retroperitoneoscopic donor nephrectomy.\nFigure 3. Estimated glomerular filtration rate (eGFR)of the recipients after transplantation. There were no significant differences in the eGFR among the three groups. Repeated-measures ANOVA did not show significant time-dependent interactions of eGFR (P = 0.169) among the three groups.\nFigure 4. Trends in donor hospital costs and length of stay\nFigure S1. (a) The left renal vein is divided with linear stapler at left hand-assisted retroperitoneoscopic donor nephrectomy. (b) The left renal vein is divided with linear stapler at left pure retroperitoneoscopic donor nephrectomy."
+  },
+  "comments": [
+    {
+      "comment_text": "Please shorten your abstract to comply with your target journal’s guidelines.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your abstract, please correct the number of PRDN cases to 162.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please change ‘economic benefits’ to ‘economic burden’ in your abstract.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your abstract, please mention the duration of performing HARDN and the number of cases.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please avoid using the term ‘laparoscopic’ as a synonym for ‘minimal access’ or ‘minimally invasive’.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide more recent expense estimates for hemodialysis and kidney transplant.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please change ‘following year’ to ‘following years’ in your statement on post-transplant expenses.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please confirm and correct the total number of living donor kidney transplants performed in your institute during the study period.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please delete the mention of reference 4 in the sentence referring to the pediatric eGFR calculation.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please correct your statement on warm ischemia time for the PRDN group in your main text as well as in your abstract.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rewrite the last sentence of the second paragraph of your discussion to make your meaning clear.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention how the costing was adjusted for inflation and other fiscal variation.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider whether cumulated skill, improved resources or confirmation bias should be mentioned as study limitations.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider deleting the term ‘evolution’ from your title.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c014",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please shorten your running title and replace the term ‘laparoscopic’ with ‘minimal access’ or an equivalent.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c015",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand CRP and POD on first usage in your abstract.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c016",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider stating expense data in an internationally recognized currency as well (e.g., USD).",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c017",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand QOL to ‘quality of life’ on first use.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c018",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please change ‘warm/total ischemic time’ to ‘warm/total ischemia time’ in your text.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c019",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please change ‘patient’ to ‘donor’ where relevant throughout your text.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c020",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please name the classification used for complications for donors in the text.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c021",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please explain that pre-emptive KT is renal transplant performed before the patient is started on dialysis.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c022",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In Table 2, entitled Outcomes for donors and recipients, please write [CD] in full to read Clavien- Dindo.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c023",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please change HARS to HARDN in your legend for Figure 1.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c024",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please be consistent in your use of terminology and acronyms to avoid confusion.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c025",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your conclusion, please change the phrase ‘most minimally invasive’ to ‘least invasive’.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2203-169067-Okabe-FS-c026",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Sushil Dawka, MBBS, MS",
+    "field": null
+  }
+}

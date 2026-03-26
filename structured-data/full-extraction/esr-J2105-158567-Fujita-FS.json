@@ -1,0 +1,102 @@
+{
+  "id": "esr-J2105-158567-Fujita-FS",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Prognostic value of procalcitonin after elective non-cardiac surgery: a cohort study",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "Please write additional information in the abstract as described above.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-158567-Fujita-FS-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add additional background information in the introduction.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-158567-Fujita-FS-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the introduction, please clearly define the study objectives and gap in the existing knowledge as described above.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-158567-Fujita-FS-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide additional background information in the methods section (surgery selection process, data collection, etc.)",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-158567-Fujita-FS-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please provide additional results as described above.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-158567-Fujita-FS-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please write additional discussion according to my comment above.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-158567-Fujita-FS-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please discuss additional study limitations.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2105-158567-Fujita-FS-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please only use MeSH terms as keywords.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2105-158567-Fujita-FS-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please write ethical considerations as a separate section.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2105-158567-Fujita-FS-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In the table legend, please also mention which statistical test was used for data presented. In the statistical analysis description section, please also mention that logistic regression was used.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2105-158567-Fujita-FS-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please describe statistical analysis in a separate section.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2105-158567-Fujita-FS-c011",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Mislav Jelakovic, MD",
+    "field": null
+  }
+}

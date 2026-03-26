@@ -1,0 +1,270 @@
+{
+  "id": "esr-J2207-173314-Hashine-Rev_a1-RF",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "Trends of radical prostatectomy between 2010 and 2020 from MICAN  （Medical Investigation Cancer Network） Study",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "Please mention Ehime Prefecture, Japan, in your title. Edanz Oncology – Expert Scientific Review Report",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention the other data sources in your title.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include a running head (short title) as required by your target journal.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please begin your abstract with a sentence providing a background to your study.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your abstract, please rephrase your conclusion to clearly state that the proportion of patients aged over 75 years (or ‘75 years and older’) undergoing surgery has increased over time.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your Introduction, please state that prostate cancer was the most common cancer in 2020.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please describe fully and sequentially the transition from open to laparoscopic to robotic surgery for prostate cancer.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c007",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please rewrite the last sentence of the first paragraph of your Introduction to better present what you mean to say.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c008",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please cite some articles on the evolution of prostate cancer surgery in Japan as indicated in your Introduction.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c009",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please state your study objectives clearly at the end of your Introduction.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c010",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please ensure that your stated study objectives align with your study conclusions on increased number of radical prostatectomies and on the relative increase of patients aged over 75 years (or ’75 years and older’) and those at high risk for prostate cancer.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c011",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please clarify the status of the MICAN study in relation to your involvement as authors or co- authors or investigators.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c012",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include any previous publications about the MICAN study in your list of references.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c013",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider replacing the term ‘age structure’ with ‘age distribution’.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c014",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please justify your use of the median age instead of the mean. Alternatively, please mention the mean instead.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c015",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please state which measure of central tendency your data on ‘age structure of surgical cases’ represents.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c016",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please include measures of dispersion or variance such as ranges, confidence intervals or standard deviations wherever relevant.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c017",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider evaluating all comparative aspects of your results for statistical significance. Edanz Oncology – Expert Scientific Review Report",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c018",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please mention the P-values of all tests of statistical significance in your results.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c019",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider replacing the term ‘surgeries’ with the specific term ‘radical prostatectomy’ (or ‘RP’) in your conclusion.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c020",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your conclusion, please state that the proportion of patients aged over 75 years (or ’75 years and older’) with prostate cancer who undergo surgery has increased.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c021",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "In your conclusion, please simply state that the number and proportion of high-risk cases undergoing RP has increased.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c022",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please correct the hyperlink in reference No. 2.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c023",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please choose key words from the MeSH list.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c024",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider shifting the Ehime Prefecture population data to your Introduction.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c025",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand ‘NCCN’ to ‘National Comprehensive Cancer Network’ and ‘PSA’ to ‘prostate specific antigen’ in your text.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c026",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand all abbreviations used in your figures.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c027",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please limit your enumeration of statistical methods to those actually used in your study.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c028",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please consider presenting numerical results in a more meaningful and comparable manner, such as in percentages and proportions.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c029",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please correct the in-text citation of van den Bergh R, et al. (2019), reference No. 7.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c030",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please correct the in-text citation of Seetharam Bhat KR et al. (2020), reference No. 18.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c031",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please expand ‘ADT’ to ‘Androgen Deprivation Therapy’ and ‘AS’ to ‘Active Surveillance’ in your text.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2207-173314-Hashine-Rev_a1-RF-c032",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Sushil Dawka, MBBS, MS",
+    "field": null
+  }
+}

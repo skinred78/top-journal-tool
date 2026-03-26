@@ -1,0 +1,70 @@
+{
+  "id": "esr-J2104-156987-Watanabe-RW",
+  "source_type": "esr",
+  "manuscript": {
+    "title": "A case of tubal cancer revealed by Anti-Yo antibody induced cerebellar ataxia.",
+    "text": ""
+  },
+  "comments": [
+    {
+      "comment_text": "The Introduction requires references to aid the readers of your manuscript. Please try to include 3 to 5 references. In addition, you should add the name of some of the other autoantibodies with a reference.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-156987-Watanabe-RW-c001",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Include an ethical statement (either explain why patient consent was not required, or state that patient consent was obtained).",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-156987-Watanabe-RW-c002",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please add information about the novelty of the case to your abstract. This requires you to add only a few sentences to the abstract. o  Please mention that there was no peritoneal dissemination. o  Please mention that the treatment you used on the patient (carboplatin and paclitaxel) did not improve the paraneoplastic syndrome (or state it was stable disease), which will add educational value for the readers. Edanz Group – Expert Scientific Review Report: Case Report",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-156987-Watanabe-RW-c003",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "in the abstract, you have stated \" Since then her condition has not worsened\", but it is not clear from this statement if you are referring to the cancer or to the paraneoplastic syndrome (ataxia). Please add a sentence to tell the reader which condition you are referring to in that sentence.",
+      "source_section": "major",
+      "severity": "major",
+      "category": null,
+      "comment_id": "esr-J2104-156987-Watanabe-RW-c004",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "A reference should be added to the introductory sentence in the Discussion section.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-156987-Watanabe-RW-c005",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Please try to cite some more recent literature on gynecological cancers and paraneoplastic syndrome. Five of your references were published more than 20 years ago.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-156987-Watanabe-RW-c006",
+      "source_type": "esr"
+    },
+    {
+      "comment_text": "Consider mentioning that the case report is a single case study so there is a limit to the conclusions that can be drawn.",
+      "source_section": "minor",
+      "severity": "minor",
+      "category": null,
+      "comment_id": "esr-J2104-156987-Watanabe-RW-c007",
+      "source_type": "esr"
+    }
+  ],
+  "metadata": {
+    "reviewer_name": "Nicole Clarke, PhD",
+    "field": null
+  }
+}
